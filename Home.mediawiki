@@ -5,9 +5,9 @@ This wiki is to help you guide with some common issues, installation instruction
 
 A listing of all our pages is below. If they are not blue, that means they have not been created yet. You should make one!
 * [https://cubecoders.com/Blog/post/2015/05/03/mcmyadmin-2-to-3-migration-guide How to: Migrating from MCMA2 to AMP/MCMA3]     
-* How to: Installing AMP     
-* How to: Configuring AMP for Minecraft     
-* How to: Configuring AMP for SRCDS (Garry's Mod, Team Fortress 2, etc)    
+* How to: Installing AMP on Windows
+* How to: Installing AMP on Linux
+* How to: Configuring AMP for x Game (Listing)      
 * Troubleshooting: AMP's instance manager won't start
 * Troubleshooting: Minecraft won't start
 * Troubleshooting: My license isn't activating (and I have IPv6)

@@ -1,12 +1,13 @@
-# Installing AMP on Linux
 ### Prerequisites
 
 In order to install AMP, you will need to install some prerequisites. The commands for doing so are as follows:
 
-CentOS/Fedora/RedHat - `sudo yum install glibc.i686 libstdc++.i686 tmux socat unzip git wget libsqlite3-dev`
+**CentOS/Fedora/RedHat**  
+`sudo yum install glibc.i686 libstdc++.i686 tmux socat unzip git wget libsqlite3-dev`
 
-Debian/Ubuntu - `sudo apt install lib32gcc1 coreutils tmux socat unzip git wget libsqlite3-dev`
-
+**Debian/Ubuntu**  
+`sudo apt install lib32gcc1 coreutils tmux socat unzip git wget libsqlite3-dev`
+***
 ### Create a user for AMP to run as:  
 **This is not an optional step.**  
 
@@ -38,8 +39,8 @@ Let's now start the instance.
 `./ampinstmgr -s ADS-Instance`  
 
 You can now access the web panel at your `<ip>:8080`, supply the username and password you used to create the instance, **you may need to add a firewall or portforward `8080` TCP**.
-
 ***
-If you are using instance manager later on, don't forget to `cd ~/AMP` after logging in as the AMP user.
-You can get a full list of commands for the Instance Manager by using.
+If you are using instance manager later on, don't forget to `cd ~/AMP` after logging in as the AMP user.  
+You can get a full list of commands for the Instance Manager by using.  
+
 `./ampinstmgr`

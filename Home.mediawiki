@@ -5,15 +5,15 @@ This wiki is to help you guide with some common issues, installation instruction
 
 A listing of all our pages is below. If they are not blue, that means they have not been created yet. You should make one!
 * [https://cubecoders.com/Blog/post/2015/05/03/mcmyadmin-2-to-3-migration-guide How to: Migrating from MCMA2 to AMP/MCMA3]     
-* How to: Installing AMP on Windows
-* [https://github.com/CubeCoders/AMP/wiki/How-to:-Installing-AMP-on-Linux How to: Installing AMP on Linux]
-* How to: Configuring AMP for x Game (Listing)      
-* Troubleshooting: AMP's instance manager won't start
-* Troubleshooting: Minecraft won't start
-* Troubleshooting: My license isn't activating (and I have IPv6)
-* Troubleshooting: My license isn't activating (and I'm sure I have IPv4 only)
-* Developers: How do I create my own module?
-* Developers: How do I start hooking with AMP's API?
+* [[How to: Installing AMP on Windows|How to: Installing AMP on Windows]]
+* [[How to: Installing AMP on Linux|How to: Installing AMP on Linux]]
+* [[How to: Configuring AMP for x Game (Listing)|How to: Configuring AMP for x Game (Listing)]]      
+* [[Troubleshooting: AMP's instance manager won't start|Troubleshooting: AMP's instance manager won't start]]    
+* [[Troubleshooting: Minecraft won't start|Troubleshooting: Minecraft won't start]] 
+* [[Troubleshooting: My license isn't activating (and I have IPv6)|Troubleshooting: My license isn't activating (and I have IPv6)]] 
+* [[Troubleshooting: My license isn't activating (and I'm sure I have IPv4 only)|Troubleshooting: My license isn't activating (and I'm sure I have IPv4 only)]] 
+* [[Developers: How do I create my own module?|Developers: How do I create my own module?]] 
+* [[Developers: How do I start hooking with AMP's API?|Developers: How do I start hooking with AMP's API?]] 
 == A Note... ==
 This wiki is very young. We might not have everything your looking for. If you see something thats missing, but know about it, help us out by making a page and contributing!
 

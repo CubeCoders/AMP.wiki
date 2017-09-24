@@ -27,7 +27,7 @@ This command creates a 'ADS' instance called 'ADS-Instance', we bind the IP to '
 
 Let's now start the instance.  
 
-`./ampinstmgr StartInstance ADS`  
+`./ampinstmgr -s ADS-Instance`  
 
 You can now access the web panel at your `<ip>:8080`, supply the username and password you used to create the instance, **you may need to add a firewall or portforward `8080` TCP**.
 

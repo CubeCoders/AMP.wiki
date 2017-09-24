@@ -1,4 +1,12 @@
 # Installing AMP on Linux
+### Prerequisites
+
+In order to install AMP, you will need to install some prerequisites. The commands for doing so are as follows:
+
+CentOS/Fedora/RedHat - `sudo yum install glibc.i686 libstdc++.i686 tmux socat unzip git wget libsqlite3-dev`
+
+Debian/Ubuntu - `sudo apt install lib32gcc1 coreutils tmux socat unzip git wget libsqlite3-dev`
+
 ### Create a user for AMP to run as:  
 **This is not an optional step.**  
 

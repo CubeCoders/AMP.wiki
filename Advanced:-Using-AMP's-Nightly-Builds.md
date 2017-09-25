@@ -5,13 +5,9 @@
 
 ### Installing AMP Instance Manager:
   
-To download the nightly version of the AMP instance manager, simply run the following commands:  
+To download the nightly version of the AMP instance manager, simply run the following string:  
 
-    mkdir ~/AMPNightly
-    cd ~/AMPNightly
-    wget http://cubecoders.com/Downloads/ampinstmgr_Nightly.zip
-    unzip ampinstmgr_Nightly.zip
-    rm -i ampinstmgr_Nightly.zip
+    mkdir ~/AMPNightly && cd ~/AMPNightly && wget http://cubecoders.com/Downloads/ampinstmgr_Nightly.zip && unzip ampinstmgr_Nightly.zip && rm -i ampinstmgr_Nightly.zip
 
  
 ### Creating your Instance:

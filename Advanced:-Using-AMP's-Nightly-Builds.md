@@ -17,7 +17,7 @@ To download the nightly version of the AMP instance manager, simply run the foll
 ### Creating your Instance:
 The command to create an instance is rather simple.  It's format is as follows:
 
-`./ampinstmgr -c <ModuleName> <InstanceName> <IP> <Port> <LicenseKey> <Password> <ProvisioningArguments>
+`./ampinstmgr -c <ModuleName> <InstanceName> <IP> <Port> <LicenseKey> <Password> <ProvisioningArguments>`
 
 An example of this command can be seen below. 
 
@@ -25,6 +25,6 @@ An example of this command can be seen below.
 
 This command creates a 'ADS' instance called 'ADS-Instance', we bind the IP to '0.0.0.0' to listen on every interface, **only change this if you know what you are doing**, set the instance port to '8080', supply our license key in place of the values currently in `<LicenseKey>` and the `<password>` and `<username>` of the default login to use for the web panel.  To create a different instance, simply run `./ampinstmgr ShowModuleList` and substitute <ModuleName> with any of the modules that command presents.  Keep in mind that instances can't share IP/Port combos or have the same instance name.  
 
-Let's now start the instance with  `./ampinstmgr -s <InstanceName>
+Let's now start the instance with  `./ampinstmgr -s <InstanceName>`
 
 Following our example, this would be the command:  `./ampinstmgr -s ADS-Instance`  

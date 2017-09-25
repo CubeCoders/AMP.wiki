@@ -1,0 +1,30 @@
+# __The Nightly builds of AMP are **only** available on Linux.__
+
+
+## This guide assumes that you've already followed the [[Installing AMP on Linux|How to: Installing AMP on Linux]] instructions and that you are already logged in under your AMP user.
+
+### Installing AMP Instance Manager:
+  
+To download the nightly version of the AMP instance manager, simply run the following commands:  
+
+`mkdir ~/AMPNightly`  
+`cd ~/AMPNightly`  
+`wget http://cubecoders.com/Downloads/ampinstmgr_Nightly.zip`  
+`unzip ampinstmgr_Nightly.zip`  
+`rm -i ampinstmgr_Nightly.zip` 
+
+ 
+### Creating your Instance:
+The command to create an instance is rather simple.  It's format is as follows:
+
+`./ampinstmgr -c <ModuleName> <InstanceName> <IP> <Port> <LicenseKey> <Password> <ProvisioningArguments>
+
+An example of this command can be seen below. 
+
+`./ampinstmgr -c ADS ADS-Instance 0.0.0.0 8080 12345678-1234-1234-1234-123456789000 strongpassword123 +Core.Login.Username myusername`  
+
+This command creates a 'ADS' instance called 'ADS-Instance', we bind the IP to '0.0.0.0' to listen on every interface, **only change this if you know what you are doing**, set the instance port to '8080', supply our license key in place of the values currently in `<LicenseKey>` and the `<password>` and `<username>` of the default login to use for the web panel.  To create a different instance, simply run `./ampinstmgr ShowModuleList` and substitute <ModuleName> with any of the modules that command presents.  Keep in mind that instances can't share IP/Port combos or have the same instance name.  
+
+Let's now start the instance with  `./ampinstmgr -s <InstanceName>
+
+Following our example, this would be the command:  `./ampinstmgr -s ADS-Instance`  

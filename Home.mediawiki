@@ -13,6 +13,7 @@ A listing of all our pages is below. If they are not blue, that means they have 
 * [[Troubleshooting: My license isn't activating (and I have no idea what I have)|Troubleshooting: My license isn't activating (and I have no idea what I have)]] 
 * [[Troubleshooting: My license isn't activating (and I have IPv6)|Troubleshooting: My license isn't activating (and I have IPv6)]] 
 * [[Troubleshooting: My license isn't activating (and I'm sure I have IPv4 only)|Troubleshooting: My license isn't activating (and I'm sure I have IPv4 only)]] 
+* [[Advanced: Using AMP's Nightly Builds|Advanced: Using AMP's Nightly Builds]]
 * [[Developers: How do I create my own module?|Developers: How do I create my own module?]] 
 * [[Developers: How do I start hooking with AMP's API?|Developers: How do I start hooking with AMP's API?]] 
 == A Note... ==

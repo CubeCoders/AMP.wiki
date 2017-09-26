@@ -34,8 +34,7 @@ It is recommended that the first instance you create is the ADS module so that y
 This command creates a 'ADS' instance called 'ADS-Instance', we bind the IP to '0.0.0.0' to listen on every interface, **only change this if you know what you are doing**, set the instance port to '8080', supply our license key instead of 
 `<LicenceKey>` and the `<password>` and `<username>` of the default login to use for the web panel.  
 
-Keep in mind that instances can't share the same IP/Port combination or have the same instance name.  
-To create a different instance, simply change `ADS` to one of the other module names which can be found in  `./ampinstmgr ShowModuleList`.
+Keep in mind that instances can't share the same IP/Port combination or have the same instance name. To create a different instance, simply change 'ADS' to one of the other module names which can be found in  `./ampinstmgr ShowModuleList`.
 
 Let's now start the instance.  
 

@@ -6,7 +6,7 @@ In order to use the API you must first have at least basic knowledge of how to s
 
 Using the AMP API is very simple and can be integrated with almost every language. API calls are made by sending a http POST request containing JSON content to an endpoint URL that varies depending on what API action you want to perform. 
 
-AMP helpfully provides a list of all possible API calls which can be found at `{YOUR PANEL URL HERE)/APIBrowser.html`
+AMP helpfully provides a list of all possible API calls which can be found at `{YOUR PANEL URL HERE}/APIBrowser.html`
 
 ### Call Format
 

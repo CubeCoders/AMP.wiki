@@ -15,7 +15,7 @@ A listing of all our pages is below. If they are not blue, that means they have 
 * [[Troubleshooting: My license isn't activating (and I'm sure I have IPv4 only)|Troubleshooting: My license isn't activating (and I'm sure I have IPv4 only)]] 
 * [[Advanced: Using AMP's Nightly Builds|Advanced: Using AMP's Nightly Builds]]
 * [[Developers: How do I create my own module?|Developers: How do I create my own module?]] 
-* [[Developers: How do I start hooking with AMP's API?|Developers: How do I start hooking with AMP's API?]] 
+* [[Developers: How do I start working with AMP's API?|Developers: How do I start working with AMP's API?]] 
 == A Note... ==
 This wiki is very young. We might not have everything your looking for. If you see something thats missing, but know about it, help us out by making a page and contributing!
 

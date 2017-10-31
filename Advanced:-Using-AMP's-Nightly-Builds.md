@@ -3,6 +3,8 @@
 
 ## This guide assumes that you've already followed the [[Installing AMP on Linux|How to: Installing AMP on Linux]] instructions and that you are already logged in under your AMP user.
 
+# WARNING! Nightly builds are not production ready and are meant to be used in a purely testing environment. Use these builds at your own risk.
+
 ### Installing AMP Instance Manager:
   
 To download the nightly version of the AMP instance manager, simply run the following string:  

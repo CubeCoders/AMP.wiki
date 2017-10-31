@@ -16,6 +16,6 @@ Before any actions using the API made you must first authenticate with it, this 
 
 The following is an example of a valid call to the API to perform the login action: `{"node":"API.Core.Login","username":"Bob","password":"IAmAFatChicken","token":"","rememberMe":"false"}' When creating calls there are two exceptions to the above-mentioned 'template'. In the above example you may notice there is no SESSIONID parameter, this is because the login method generates the session id **which must be passed with every other API call in order for it to perform it's job**. 
 
-Now we have the data that has to be sent we need to know where to send it. For each API call the API browser will give you all the information you need to call that method. For example, to call the Login method you would send the request to `{YOUR PANEL URL}/API/Core/Login'. 
+Now we have the data that has to be sent we need to know where to send it. For each API call the API browser will give you all the information you need to call that method. For example, to call the Login method you would send the request to `{YOUR PANEL URL}/API/Core/Login`. 
 
 

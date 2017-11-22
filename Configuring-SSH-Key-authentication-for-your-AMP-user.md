@@ -17,7 +17,7 @@ cat > authorized_keys
 ```
 
 * In PuTTYGen, select the public key (right click -> select all)
-* Select the PuTTY window to your server and right click once in the window (nothing will appear to happen)
+* Select the PuTTY window to your server and right click once in the window (this will paste your public key)
 * Press CTRL+D and you'll be returned to the prompt
 * Close your SSH session
 * Re-open PuTTY, and under Connection -> SSH -> Auth, pick "Private key file for authentication" and select the key file that was saved earlier from PuTTY gen

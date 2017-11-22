@@ -10,9 +10,10 @@ This tutorial assumes you're on a Windows computer with the PuTTY SSH client ins
 
 ```cd ~/
 mkdir .ssh
+chmod 700 .ssh
 cd .ssh
 touch authorized_keys
-chmod 644 authorized_keys
+chmod 600 authorized_keys
 cat > authorized_keys
 ```
 

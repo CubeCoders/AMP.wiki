@@ -10,7 +10,6 @@ This tutorial assumes you're on a Windows computer with the PuTTY SSH client ins
 
 ```cd ~/
 mkdir .ssh
-chmod 644 .ssh
 cd .ssh
 touch authorized_keys
 chmod 644 authorized_keys

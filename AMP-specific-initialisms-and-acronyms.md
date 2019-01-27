@@ -1,8 +1,9 @@
 |Initials|Meaning|Description|
 |------|-----|-----|
 |ADS|Application Deployment Service|The AMP module that is responsible for creating and managing other AMP instances.|
-|AMP|Application Management Panel|This software!|
 |AIM |AMP Instance Manager|The command-line tool `ampinstmgr` for creating and managing AMP instances on the command line.|
+|AMP|Application Management Panel|This software!|
+|APIGen|API Generator|An AMP tool that generates code for interacting with the AMP API from other applications|
 |FBP|File backup plugin|The AMP plugin that allows for creating/restoring/managing backups|
 |FM|File Manager|The AMP plugin that allows uploading/downloading files via the web interface|
 |IMP|Instance Manager Plugin|The AMP plugin that contains LIM/RIM and used by ADS/AIM|

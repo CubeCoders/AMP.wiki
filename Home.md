@@ -3,15 +3,20 @@ Welcome to the AMP wiki!
 
 You may want to take a moment to check out the [glossary of AMP specific terms](https://github.com/CubeCoders/AMP/wiki/AMP-specific-initialisms-and-acronyms).
 
-Troubleshooting
+Installation
 ---
 
- * [Diagnosing AMP issues](https://github.com/CubeCoders/AMP/wiki/Diagnosing-AMP-issues)
+ * [Setting up Git](https://github.com/CubeCoders/AMP/wiki/AMP-Dependencies---Git) for use with the Minecraft module.
 
 Configuration
 ---
 
  * [Setting up nginx as an AMP reverse proxy](https://github.com/CubeCoders/AMP/wiki/Setting-up-HTTPS-using-LetsEncrypt-and-nginx-reverse-proxy) using LetsEncrypt certificates.
+
+Troubleshooting
+---
+
+ * [Diagnosing AMP issues](https://github.com/CubeCoders/AMP/wiki/Diagnosing-AMP-issues)
 
 Developing for AMP
 ---

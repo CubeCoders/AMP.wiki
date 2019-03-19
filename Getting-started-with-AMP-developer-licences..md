@@ -27,7 +27,7 @@ Adding a developer licence to an installation
 
 You must have a licenced AMP Pro, Network or Enterprise edition instance to add a developer licence. You add the licence manually by running the following command line in the datastore directory for the instance:
 
-`ampinstmgr reactivate INSTANCENAME DEVELOPERKEY`
+    ampinstmgr reactivate INSTANCENAME DEVELOPERKEY
 
 Replacing `INSTANCENAME` with the name of the instance you want to add the developer licence too, and `DEVELOPERKEY` with your developer key obtained earlier.
 

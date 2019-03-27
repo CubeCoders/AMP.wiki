@@ -13,6 +13,7 @@ Configuration
 
  * [Setting up nginx as an AMP reverse proxy](https://github.com/CubeCoders/AMP/wiki/Setting-up-HTTPS-using-LetsEncrypt-and-nginx-reverse-proxy) using LetsEncrypt certificates.
  * [Backup Exclusions](https://github.com/CubeCoders/AMP/wiki/Backup-Exclusions) to omit unwanted files or directories from AMP backups.
+ * [Relocating your datastore](https://github.com/CubeCoders/AMP/wiki/Relocating-the-AMP-Datastore) after installation if you need to change after the fact.
 
 Troubleshooting
 ---

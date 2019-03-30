@@ -15,6 +15,11 @@ Configuration
  * [Backup Exclusions](https://github.com/CubeCoders/AMP/wiki/Backup-Exclusions) to omit unwanted files or directories from AMP backups.
  * [Relocating your datastore](https://github.com/CubeCoders/AMP/wiki/Relocating-the-AMP-Datastore) after installation if you need to change after the fact.
 
+Using AMP
+---
+
+ * [Why am I being asked for Steam login details](https://github.com/CubeCoders/AMP/wiki/Why-is-AMP-asking-for-my-Steam-login-details%3F) when I install/update some applications?
+
 Troubleshooting
 ---
 

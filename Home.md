@@ -24,6 +24,7 @@ Troubleshooting
 ---
 
  * [Diagnosing AMP issues](https://github.com/CubeCoders/AMP/wiki/Diagnosing-AMP-issues)
+ * [Diagnosing connectivity issues](https://github.com/CubeCoders/AMP/wiki/Diagnosing-Connectivity-Issues)
 
 Developing for AMP
 ---

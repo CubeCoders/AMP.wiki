@@ -1,5 +1,13 @@
 If you've set up a game server in AMP but are having issues connecting, there are a handful of things you should check.
 
+# What error are you getting?
+
+When failing to connect, the two most common errors will be "Connection Refused", or "Connection Timed Out".
+
+_Connection Refused_ means that the other party explicitly refused the connection, and commonly means the application you're trying to connect to isn't running. It does however usually mean that your firewall rules are indeed set up correctly for that port.
+
+_Connection Timed Out_ means that the other party simply didn't answer the request. There's no way to know exactly why, as a party that deliberately declines to answer is indistinguishable from say a completely turned off system.
+
 # Is the server listening?
 
 You can use the `netstat` utility to see which ports are currently listening on your system.

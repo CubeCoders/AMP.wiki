@@ -37,4 +37,4 @@ Developing for AMP
 Security
 ---
 
- * [Configuring hidepid](Configuring-'hidepid'-for-Linux-systems) to limit information leakage.
+ * [Configuring hidepid](Configuring-'hidepid'-for-Linux-systems) to limit information leakage on Linux systems.

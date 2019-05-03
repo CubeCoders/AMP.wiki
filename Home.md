@@ -6,7 +6,9 @@ You may want to take a moment to check out the [glossary of AMP specific terms](
 Installation
 ---
 
+ * [Installing AMP](https://cubecoders.com/AMPInstall) for the first time.
  * [Setting up Git](AMP-Dependencies---Git) for use with the Minecraft module.
+ * [Migrating from McMyAdmin 2 to AMP](Migrating-from-McMyAdmin-2-to-AMP) for existing McMyAdmin 2 users.
 
 Configuration
 ---

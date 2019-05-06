@@ -1,8 +1,3 @@
-7 Days to Die
----
-
-This module can update, start and configure the server - but has no event tracking, so the joining/leaving of players is not yet tracked.
-
 Space Engineers
 ---
 

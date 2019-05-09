@@ -31,7 +31,7 @@ Troubleshooting
 Developing for AMP
 ---
 
- * [Getting started with AMPs JSON API](https://github.com/CubeCoders/AMP/wiki/Developers%58-How-do-I-start-working-with-AMP's-API%3F) to communicate with AMP and issue instructions remotely.
+ * [Getting started with AMPs JSON API](https://github.com/CubeCoders/AMP/wiki/Developers:-How-do-I-start-working-with-AMP's-API%3F) to communicate with AMP and issue instructions remotely.
  * [Getting started with Development Licences](Getting-started-with-AMP-developer-licences) to build your own AMP plugins.
 
 Security

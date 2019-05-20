@@ -6,9 +6,9 @@
 |ARK: Survival Evolved|✅|✅||
 |ARMA III|✅|✅|No 64 bit version on Linux|
 |Cube World|✅|❌||
-|Factorio|✅*|✅|Not supported on CentOS 7, requires a newer version of GlibC|
+|Factorio|✅|✅*|Not supported on CentOS 7, requires a newer version of GlibC|
 |Minecraft Java Edition|✅|✅|Requires Java|
-|Minecraft Bedrock Edition|✅*|✅|Not supported on CentOS 7, requires a newer version of GlibC|
+|Minecraft Bedrock Edition|✅|✅*|Not supported on CentOS 7, requires a newer version of GlibC|
 |Rust|✅|✅||
 |Space Engineers|✅|❌|Limited configuration at this time|
 |Starbound|✅|✅||

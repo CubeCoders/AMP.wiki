@@ -1,0 +1,45 @@
+# Applications with dedicated modules
+
+|Application|Windows|Linux|Notes|
+|:------|:-----|:-----|:-----|
+|7 Days to Die|✅|✅||
+|ARK: Survival Evolved|✅|✅||
+|ARMA III|✅|✅|No 64 bit version on Linux|
+|Cube World|✅|❌||
+|Factorio|✅*|✅|Not supported on CentOS 7, requires a newer version of GlibC|
+|Minecraft Java Edition|✅|✅|Requires Java|
+|Minecraft Bedrock Edition|✅*|✅|Not supported on CentOS 7, requires a newer version of GlibC|
+|Rust|✅|✅||
+|Space Engineers|✅|❌|Limited configuration at this time|
+|Starbound|✅|✅||
+|The Forest|✅|❌||
+
+# Applications running under the srcds module
+
+|Application|Windows|Linux|Notes|
+|:------|:-----|:-----|:-----|
+|Alien Swarm|✅|✅||
+|Counter-Strike 1.6|✅|✅||
+|Counter-Strike Global Offensive|✅|✅||
+|Counter-Strike: Condition Zero|✅|✅||
+|Counter-Strike: Source|✅|✅||
+|Day of Defeat|✅|✅||
+|Day of Defeat: Source|✅|✅||
+|Deathmatch Classic|✅|✅||
+|Dota 2|✅|✅||
+|Dystopia|✅|✅||
+|E.Y.E|✅|✅||
+|Garry's Mod|✅|✅||
+|Half-Life Deathmatch: Source|✅|✅||
+|Half-Life: Opposing Force|✅|✅||
+|Insurgency|✅|✅||
+|Insurgency 2014|✅|✅||
+|Just Cause 2 Multiplayer|✅|✅||
+|Left 4 Dead|✅|✅||
+|Left 4 Dead 2|✅|✅||
+|Nuclear Dawn|✅|✅||
+|Ricochet|✅|✅||
+|Team Fortress 2|✅|✅||
+|Team Fortress Classic|✅|✅||
+|The Ship|✅|✅||
+|Zombie Panic Source|✅|✅||

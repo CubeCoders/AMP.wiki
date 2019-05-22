@@ -3,7 +3,7 @@
 |Application|Windows|Linux|Notes|
 |:------|:-----|:-----|:-----|
 |7 Days to Die|✅|✅||
-|ARK: Survival Evolved|✅|✅|No graceful shutdown. ARK doesn't respond properly to requests to save and exit over RCON.|
+|ARK: Survival Evolved|✅|✅|No graceful shutdown. ARK doesn't respond properly to requests to save and exit over RCON. Recommend using Linux instead of Windows.|
 |ARMA III|✅|✅|No 64 bit version on Linux|
 |Cube World|✅|❌||
 |Factorio|✅|✅*|Not supported on CentOS 7, requires a newer version of GlibC. Windows version requires Steam account.|

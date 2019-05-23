@@ -4,7 +4,7 @@ AMP downloads most applications via [SteamCMD](https://developer.valvesoftware.c
 
 ## Will AMP store my login details?
 
-AMP itself does not store the login details you provide, it simply sends them straight through to SteamCMD which itself will store a token to remember your login same as the desktop application.
+AMP itself does not store the login details you provide, it simply sends them straight through to SteamCMD which itself will store a token to remember your login same as the desktop application. Your username, password and steam guard tokens are never stored or logged.
 
 ## Why am I being asked for a Steam Guard code?
 

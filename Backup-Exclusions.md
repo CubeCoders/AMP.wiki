@@ -1,3 +1,5 @@
+Note: As of AMP 1.8 backup exclusions can be configured via the file manager GUI.
+
 Backup exclusion files allow you to specify files or folders to be excluded from backups. The file is always named `.backupExclude` and needs to be placed in each directory for which you wish exclusions to apply.
 
 If you place such a file in a directory, and that file is completely empty - that entire directory and all its contents will be ignored.

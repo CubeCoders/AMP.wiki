@@ -19,6 +19,7 @@ You can use the `netstat` utility to see which ports are currently listening on 
 ### Windows
 
     netstat -an | find "LISTENING"
+    netstat -anp UDP
 
 Ensure that the port you're expecting the game server to be using is shown by the netstat output. If it's not then it's not listening or has failed to start, and you should consult its log file for more information on why.
 

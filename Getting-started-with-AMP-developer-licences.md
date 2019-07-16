@@ -5,7 +5,7 @@ To develop AMP plugins, you must meet the following prerequisites:
 
 * You must own AMP Professional, Network or Enterprise licence.
 * Windows 8.1 64-bit OS or newer (The SDK is not available for Linux at this time)
-* Visual Studio 2017 (The [free community edition](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx) is supported) - 2015 and older is not supported as AMP uses C# 7 features.
+* Visual Studio 2017/2019 (The [free community edition](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx) is supported) - 2015 and older is not supported as AMP uses C# 7 features.
 * Experience with both C# and Javascript
 
 Obtaining a developer licence

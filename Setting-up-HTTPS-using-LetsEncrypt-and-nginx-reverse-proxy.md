@@ -23,4 +23,6 @@ server {
 }
 ```
 
-For an Ubuntu server LetsEncrypt and nginx is described  [here](https://www.nginx.com/blog/using-free-ssltls-certificates-from-lets-encrypt-with-nginx/). After those steps have been performed find `/etc/nginx/sites-available/default` find the server{ entry for SSL (the one that contains the automatically generated certificates) and replace location by the one described above.
+
+For an Ubuntu server LetsEncrypt and nginx is described  [here](https://www.nginx.com/blog/using-free-ssltls-certificates-from-lets-encrypt-with-nginx/). 
+After those steps have been performed find: `/etc/nginx/sites-available/default` find the `server{ `entry for SSL (the one that contains the automatically generated certificates) and replace `location{..}` by the one described above.

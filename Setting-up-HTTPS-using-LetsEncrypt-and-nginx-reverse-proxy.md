@@ -1,3 +1,4 @@
+How to use nginx with LetsEncrypt is described [here](https://www.nginx.com/blog/using-free-ssltls-certificates-from-lets-encrypt-with-nginx/).
 ```
 server {
         listen                          443 http2;

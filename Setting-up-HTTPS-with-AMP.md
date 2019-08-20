@@ -7,8 +7,8 @@ This is a work in progress page that requires expanding.
 * Default Auth Server URL in ADSModule configuration
 * AuthServerURL in any existing instances via ReconfigureMultiple
 
-**Instructions for Ubuntu (tested 18.04) and LetsEncrypt**
-Login as root:
+**Instructions for Ubuntu (tested 18.04) and LetsEncrypt**<br/>
+Login as root:<br/>
 `sudo -s`
 
 Go to (replace {YOUR DOMAIN} with the domain that has your SSL certificates):<br/>

@@ -38,6 +38,9 @@ Webserver.CertificatePath=./certificate.pfx
 Webserver.CertificatePassword={PASSWORD}
 ```
 
+Edit ADSModule.kvp:<br/>
+`nano ADSModule.kvp`
+
 Modify (change http to https):<br/>
 `Defaults.DefaultAuthServerURL=https://your_domain.com:8080`
 

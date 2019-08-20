@@ -11,25 +11,25 @@ This is a work in progress page that requires expanding.
 Login as root:
 `sudo -s`
 
-Go to (replace {YOUR DOMAIN} with the domain that has your SSL certificates):
+Go to (replace {YOUR DOMAIN} with the domain that has your SSL certificates):<br/>
 `/etc/letsencrypt/live/{YOUR DOMAIN}`
 
-Create the PFX file containing both public and private keys (replace {PASSWORD} with any password of your choosing):
+Create the PFX file containing both public and private keys (replace {PASSWORD} with any password of your choosing):<br/>
 `openssl pkcs12 -export -out certificate.pfx -inkey privkey.pem -in cert.pem -certfile chain.pem -password pass:{PASSWORD}`
 
-Move the generated PFX file towards AMP ADS instance (replace ADS01 if your ADS instances has a different name):
+Move the generated PFX file towards AMP ADS instance (replace ADS01 if your ADS instances has a different name):<br/>
 `mv certificate.pfx /home/AMP/.ampdata/instances/ADS01`
 
-Go to (replace ADS01 if your ADS instances has a different name):
+Go to (replace ADS01 if your ADS instances has a different name):<br/>
 `cd /home/AMP/.ampdata/instances/ADS01`
 
-Change the owner of the generated certificate.pfx file to AMP:
+Change the owner of the generated certificate.pfx file to AMP:<br/>
 `chown AMP:AMP certificate.pfx`
 
-Set the correct permissions for the generated certificate.pfx file:
+Set the correct permissions for the generated certificate.pfx file:<br/>
 `chmod 0755 certificate.pfx`
 
-Edit AMPConfig.conf:
+Edit AMPConfig.conf:<br/>
 `nano AMPConfig.conf`
 
 Modify (change {PASSWORD} to the password you've choosen:
@@ -38,15 +38,15 @@ Webserver.CertificatePath=./certificate.pfx
 Webserver.CertificatePassword={PASSWORD}
 ```
 
-Modify (change http to https):
+Modify (change http to https):<br/>
 `Defaults.DefaultAuthServerURL=https://your_domain.com:8080`
 
 Follow the last instruction in General Instructions (I didn't need this)
 
-Switch back to the AMP user:
+Switch back to the AMP user:<br/>
 `su -l AMP`
 
-Restart all instances:
+Restart all instances:<br/>
 `ampinstmgr restartall`
 
 If all done correctly, the AMP Application Manager web interface should now work on https 

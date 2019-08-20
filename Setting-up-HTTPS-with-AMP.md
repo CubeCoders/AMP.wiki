@@ -12,7 +12,7 @@ Login as root:<br/>
 `sudo -s`
 
 Go to (replace {YOUR DOMAIN} with the domain that has your SSL certificates):<br/>
-`/etc/letsencrypt/live/{YOUR DOMAIN}`
+`cd /etc/letsencrypt/live/{YOUR DOMAIN}`
 
 Create the PFX file containing both public and private keys (replace {PASSWORD} with any password of your choosing):<br/>
 `openssl pkcs12 -export -out certificate.pfx -inkey privkey.pem -in cert.pem -certfile chain.pem -password pass:{PASSWORD}`

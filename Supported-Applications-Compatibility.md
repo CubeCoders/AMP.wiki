@@ -7,7 +7,7 @@
 |ARMA III|✅|✅|No 64 bit version on Linux|
 |Cube World|✅|❌||
 |Factorio|✅|✅*|Not supported on CentOS 7, requires a newer version of GlibC. Windows version requires Steam account.|
-|~~FiveM~~|✅|✅|Early development, not available to public. Cannot be used with AMP Enterprise.|
+|FiveM|✅|❌|In development, available soon. Cannot be used with AMP Enterprise.|
 |Minecraft Java Edition|✅|✅|Requires Java 8 - Ideally the `openjdk-8-jre-headless` package. Newer versions of Java may cause the server not to start or to not function correctly when using mods/plugins.|
 |Minecraft Bedrock Edition|✅|✅*|Not supported on CentOS 7, requires a newer version of GlibC|
 |Rust|✅|✅||

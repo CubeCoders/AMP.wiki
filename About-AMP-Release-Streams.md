@@ -10,7 +10,7 @@ FastTrack releases are weekly, they're a roll-up of the most recent weeks change
 
 # Nightly
 
-These builds are produced at 3AM every night. They receive no manual testing and only go through the automated test suites. These builds may randomly break and are generally not suitable for use except to try out specific new features or fixes.
+These builds are produced at 3AM every night. They receive no manual testing and only go through the automated test suites, these builds may randomly break and are generally not suitable for use except to try out specific new features or fixes.
 
 # Bleeding (CI)
 

@@ -10,7 +10,14 @@ Available Flags
 * --advanced      : Show advanced operations when using the help command
 * -version        : Display the version and exit
 
-Available Operations
+Specifying Provision Settings
+---
+
+Commands such as `createinstance` and `reconfiguremultiple` will accept provisioning settings. These will apply any settings to the affected AMP instances. They take the format of `+Area.Setting.Key Value` - for example, 
+
+    ampinstmgr reconfiguremultiple * +Core.Login.AuthServerURL http://localhost:8080
+
+Available Operations (The -- is optional)
 ---
 
 ```
@@ -72,10 +79,10 @@ Available Operations
    Display a list of available modules
 
  --StartAllInstances, -a (Instances) (Delay)
-   Start all AMP instances
+   Start all AMP instances. Delay is in milliseconds between instances to wait before moving onto the next.
 
  --StartBoot, -b (Delay)
-   Start boot-time AMP instances.
+   Start boot-time AMP instances. Delay is in milliseconds between instances to wait before moving onto the next.
 
  --StartInstance, -s [Instance Name]
    Start an existing AMP instance
@@ -87,7 +94,7 @@ Available Operations
    Stop a running AMP instance
 
  --UpgradeAll, -p (Restart Running Instances) (Mainline Instances Only)
-   Upgrade all AMP instances
+   Upgrade all AMP instances. If Restart Running Instances is True, then any running instances will be automatically be restart (default behaviour). If Mainline Instances Only is 'True' then only instances whose current release stream is set to Mainline will be upgraded.
 
  --UpgradeInstance, -u [Instance Name]
    Upgrade an existing AMP instance in-place
@@ -96,5 +103,5 @@ Available Operations
    Display the version
 
  --View [Instance Name] (Force)
-   View the console of a running AMP instance
+   View the console of a running AMP instance. A Force value of 'True' will attempt to attach to the console of an instance even if it doesn't look like it's running.
 ```

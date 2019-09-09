@@ -8,7 +8,11 @@ Available Flags
 
 * --nocache       : When creating/updating instances, do not use an existing cached copy of AMP
 * --advanced      : Show advanced operations when using the help command
+* --shared        : (Linux Only, Experimental Feature) When creating instances, created as 'shared' instances that lack their own copy of AMP. Saves disk space, but means that all instances are always the latest version as included in the main AMP package.
 * -version        : Display the version and exit
+* --sync-certs    : (Linux Only) sync against the system certificate store. Normally performed automatically.
+* --log-sensitive : Include sensitive arguments (passwords, etc) in the main log. Use with care.
+* --docker        : (Linux Only) When creating instances, create inside Docker containers (requires that your AMP user is a member of the 'docker' group)
 
 Specifying Provision Settings
 ---

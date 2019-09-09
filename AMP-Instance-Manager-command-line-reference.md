@@ -13,6 +13,7 @@ Available Flags
 * --sync-certs    : (Linux Only) sync against the system certificate store. Normally performed automatically.
 * --log-sensitive : Include sensitive arguments (passwords, etc) in the main log. Use with care.
 * --docker        : (Linux Only) When creating instances, create inside Docker containers (requires that your AMP user is a member of the 'docker' group)
+* --strict        : Errors out if a parameter is missing. For use in non-interactive scripts.
 
 Specifying Provision Settings
 ---

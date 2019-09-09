@@ -21,6 +21,7 @@ Configuration
 Using AMP
 ---
 
+ * [AMP Instance Manager](AMP-Instance-Manager-command-line-reference) (ampinstmgr) command-line reference.
  * [Why am I being asked for Steam login details](Why-is-AMP-asking-for-my-Steam-login-details%3F) when I install/update some applications?
 
 Troubleshooting

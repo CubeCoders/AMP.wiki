@@ -7,7 +7,7 @@ Installation
 ---
 
  * [Installing AMP](https://cubecoders.com/AMPInstall) for the first time.
- * [Setting up Git](AMP-Dependencies---Git) for use with the Minecraft module.
+ * [Setting up Git](AMP-Dependencies---Git) for use with the Minecraft and FiveM modules.
  * [Migrating from McMyAdmin 2 to AMP](Migrating-from-McMyAdmin-2-to-AMP) for existing McMyAdmin 2 users.
  * [Application compatibility list](Supported-Applications-Compatibility) for AMP modules.
 

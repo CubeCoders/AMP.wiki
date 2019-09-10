@@ -8,7 +8,7 @@ Why does AMP need it?
 
 ### Minecraft Module
 
-AMP needs Git in order to install both Spigot and CraftBukkit. The reason for this is that due to DMCA requests against the developers of Spigot and Craftbukkit - a complete, built version of either Spigot or CraftBukkit cannot be distributed. So anyone that wants to use either must build their own local copy. This requires that you are able to retrieve a copy of the source code for Spigot/CraftBukkit via Git so that it can be built locally. AMP largely automates this process.
+AMP needs Git in order to install both Spigot and CraftBukkit. The reason for this is that due to DMCA requests against the developers of Spigot and Craftbukkit - a complete, built version of either Spigot or CraftBukkit cannot be distributed. So anyone that wants to use either must build their own local copy. This requires that you are able to retrieve a copy of the source code for Spigot/CraftBukkit via Git so that it can be built locally. AMP automates this process.
 
 ### FiveM Module
 

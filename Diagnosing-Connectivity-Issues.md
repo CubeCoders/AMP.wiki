@@ -10,7 +10,11 @@ _Connection Timed Out_ means that the other party simply didn't answer the reque
 
 # Is the server listening?
 
-You can use the `netstat` utility to see which ports are currently listening on your system.
+First thing to check is that the application you're trying to connect to is actually running, listening and accepting connections.
+
+You can run `ampinstmgr ports INSTANCENAME` on the command line to check if a given instance and the given application are currently listening and accepting connections.
+
+Alternatively, You can use the `netstat` utility to see which ports are currently listening on your system.
 
 ### Linux
 
@@ -33,7 +37,7 @@ If another computer on the same network cannot connect after you've verified tha
 
 On Windows systems you should use the "Windows Defender Firewall with Advanced Security" control panel and add an exception for the specific port number. Don't add rules based on the executable.
 
-For Linux you may need to consult your distributions documentation for the specific command required to allow a port. Generally speaking it'll be via either `ufw`, `firewalld` or `iptables` (root access required)
+For Linux you may need to consult your distributions documentation for the specific command required to allow a port. Generally speaking it'll be via either `ufw`, `firewalld`, `firewall-cmd` or `iptables` (root access required)
 
 # Port Forwarding (Home users only)
 

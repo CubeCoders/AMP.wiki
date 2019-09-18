@@ -27,8 +27,6 @@ Alternatively, You can use the `netstat` utility to see which ports are currentl
 
 Ensure that the port you're expecting the game server to be using is shown by the netstat output. If it's not then it's not listening or has failed to start, and you should consult its log file for more information on why.
 
-You can check what ports AMP is expecting an instance to be using by running `ampinstmgr ports`.
-
 # Firewall rules
 
 Most systems by default ship with their firewall configured to not allow incoming connections. If you're on a Home network, then a good test is to try connecting to the server from another computer on the same network.

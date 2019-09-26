@@ -8,7 +8,7 @@
 |Cube World|✅|❌|Only the original Alpha. The Beta does not include a standalone headless server at this time.|
 |Factorio|✅|✅*|Not supported on CentOS 7, requires a newer version of GlibC. Windows version requires Steam account.|
 |FiveM|✅|✅|Recently Released. Cannot be used with AMP Enterprise.|
-|Minecraft Java Edition|✅|✅|Requires Java 8 - Ideally the `openjdk-8-jre-headless` package. Newer versions of Java may cause the server not to start or to not function correctly when using mods/plugins.|
+|Minecraft Java Edition|✅|✅|Requires Java 8 - Ideally the `openjdk-8-jre-headless` (Debian/Ubuntu) or `java-1.8.0-openjdk-headless` (CentOS/Fedora) package. Newer versions of Java may cause the server not to start or to not function correctly when using mods/plugins.|
 |Minecraft Bedrock Edition|✅|✅*|Not supported on CentOS 7, requires a newer version of GlibC|
 |Rust|✅|✅||
 |Space Engineers|✅|❌|Limited configuration at this time|

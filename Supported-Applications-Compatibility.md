@@ -5,7 +5,7 @@
 |7 Days to Die|✅|✅||
 |ARK: Survival Evolved|✅|✅|No graceful shutdown. ARK doesn't respond properly to requests to save and exit over RCON. Recommend using Linux instead of Windows.|
 |ARMA III|✅|✅|No 64 bit version on Linux|
-|Cube World|✅|❌||
+|Cube World|✅|❌|Only the original Alpha. The Beta does not include a standalone headless server at this time.|
 |Factorio|✅|✅*|Not supported on CentOS 7, requires a newer version of GlibC. Windows version requires Steam account.|
 |FiveM|✅|✅|Recently Released. Cannot be used with AMP Enterprise.|
 |Minecraft Java Edition|✅|✅|Requires Java 8 - Ideally the `openjdk-8-jre-headless` package. Newer versions of Java may cause the server not to start or to not function correctly when using mods/plugins.|

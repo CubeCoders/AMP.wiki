@@ -19,10 +19,10 @@ This is met if the default resolvable/discoverable name for the server is 'frien
 ### Automated Deployment
 Some hosts provide a way for us to share automated deployment scripts. This means you don't even need to touch SSH to set up AMP and you can have a server with it pre-installed and ready to go.
 
-Provider|GetAMP Validated|Resolvable Name|Name Discovery|Friendly Names|Automated Deployment|Referral Link
----|---|---|---|---|---|---
-DigitalOcean|✅|❌|❌|❌|❌|[DigitalOcean.com](https://m.do.co/c/4386f346ce72)<br/>Link includes $50 free credit
-Hetzner|✅|✅|✅|❌|❌|[Hetzner.com](https://hetzner.com)
-Linode|✅|✅|✅|✅|✅|[Linode.com](https://www.linode.com/?r=63176147ac4aab18cc7635e99c3c992f85f6de25)<br/>Use code APPSTORIES2019 for $20 free credit
-OVH|✅|✅|❌|✅|❌|[OVH.com](https://ovh.com)
-Scaleway|✅|✅|✅|❌|❌|[Scaleway.com](https://scaleway.com)
+Provider / Referral Link|GetAMP Validated|Resolvable Name|Name Discovery|Friendly Names|Automated Deployment
+---|---|---|---|---|---
+[DigitalOcean](https://m.do.co/c/4386f346ce72)<br/>Link includes $50 free credit|✅|❌|❌|❌|❌
+[Hetzner](https://hetzner.com)|✅|✅|✅|❌|❌
+[Linode](https://www.linode.com/?r=63176147ac4aab18cc7635e99c3c992f85f6de25)<br/>Use code APPSTORIES2019 for $20 free credit|✅|✅|✅|✅|✅
+[OVH](https://ovh.com)|✅|✅|❌|✅|❌
+[Scaleway](https://scaleway.com)|✅|✅|✅|❌|❌

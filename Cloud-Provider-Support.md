@@ -1,7 +1,7 @@
 We've validated AMP on a number of cloud providers to see which features are available out-of-the box. All of the listed providers are able to run AMP, but certain features make the setup process easier.
 
 ### GetAMP Validated
-Meeting this requirement means that without making any changes to the server, the GetAMP script could be run and completed successfully.
+Meeting this requirement means that without making any changes to the server, the GetAMP script could be run and completed successfully out of the box without running a single command before running GetAMP.
 
 ### Resolvable Name
 Hosts that provide this facility include a usable domain name that points to the server/VPS. They may be a bit unsightly sometimes but they allow you to setup HTTPS without buying a domain.

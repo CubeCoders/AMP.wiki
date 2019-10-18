@@ -1,6 +1,4 @@
-We've validated AMP on a number of cloud providers to see which features are available out-of-the box.
-
-All of the below providers are able to run AMP, but certain features make the setup process easier:
+We've validated AMP on a number of cloud providers to see which features are available out-of-the box. All of the listed providers are able to run AMP, but certain features make the setup process easier.
 
 ### GetAMP Validated
 Meeting this requirement means that without making any changes to the server, the GetAMP script could be run and completed successfully.
@@ -18,6 +16,8 @@ This is met if the default resolvable/discoverable name for the server is 'frien
 
 ### Automated Deployment
 Some hosts provide a way for us to share automated deployment scripts. This means you don't even need to touch SSH to set up AMP and you can have a server with it pre-installed and ready to go.
+
+---
 
 Provider / Referral Link|GetAMP Validated|Resolvable Name|Name Discovery|Friendly Names|Automated Deployment
 ---|---|---|---|---|---

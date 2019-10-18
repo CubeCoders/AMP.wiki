@@ -26,3 +26,7 @@ Provider / Referral Link|GetAMP Validated|Resolvable Name|Name Discovery|Friendl
 [Linode](https://www.linode.com/?r=63176147ac4aab18cc7635e99c3c992f85f6de25)<br/>Use code APPSTORIES2019 for $20 free credit|✅|✅|✅|✅|✅
 [OVH](https://ovh.com)|✅|✅|✅|❌|❌
 [Scaleway](https://scaleway.com)|✅|✅|✅|❌|❌
+
+### What about Provider X?
+
+We will validate GetAMP for any provider upon request, we simply require a set of login details to a typical instance running a stock Debian 10 image, simply contact us via the email address on the cubecoders.com front pag.

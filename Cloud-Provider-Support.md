@@ -11,7 +11,7 @@ Meeting this requirement means that the GetAMP script is able to work out what t
 Name discovery can be provided by configuring the reverse IP lookup for the servers primary external IP address, but for this chart we're just looking at the default out-of-the-box configuration.
 
 ### Friendly Names
-This is met if the resolvable name for the server is 'friendly' in some way, for example by not being excessively long, containing the servers IP as the name, etc.
+This is met if the default resolvable/discoverable name for the server is 'friendly' in some way, for example by not being excessively long, containing the servers IP as the name, etc.
 
 ### Automated Deployment
 Some hosts provide a way for us to share automated deployment scripts. This means you don't even need to touch SSH to set up AMP and you can have a server with it pre-installed and ready to go.

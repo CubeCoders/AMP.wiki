@@ -14,12 +14,12 @@ Name discovery can be provided by configuring the reverse IP lookup for the serv
 ### Friendly Names
 This is met if the default resolvable/discoverable name for the server is 'friendly' in some way, for example by not being excessively long, containing the servers IP as the name, etc.
 
-### Automated Deployment
-Some hosts provide a way for us to share automated deployment scripts. This means you don't even need to touch SSH to set up AMP and you can have a server with it pre-installed and ready to go.
+### One-click Deployment
+Some hosts provide a way for us to share automated deployment scripts. This means you don't even need to touch SSH to set up AMP and you can have a server with it pre-installed and ready to go without doing any setup yourself.
 
 ---
 
-Provider / Referral Link|GetAMP Validated|Resolvable Name|Name Discovery|Friendly Names|Automated Deployment
+Provider / Referral Link|GetAMP Validated|Resolvable Name|Name Discovery|Friendly Names|One-click Deployment
 ---|---|---|---|---|---
 [DigitalOcean](https://m.do.co/c/4386f346ce72)<br/>Link includes $50 free credit|✅|❌|❌|❌|❌
 [Hetzner](https://hetzner.com)|✅|✅|✅|❌|❌

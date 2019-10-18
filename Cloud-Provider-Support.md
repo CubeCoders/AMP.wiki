@@ -8,6 +8,8 @@ Hosts that provide this facility include a usable domain name that points to the
 ### Name Discovery
 Meeting this requirement means that the GetAMP script is able to work out what the server/VPSs domain name is without the user having to supply it, making it even more suitable for mass deployments.
 
+Name discovery can be provided by configuring the reverse IP lookup for the servers primary external IP address, but for this chart we're just looking at the default out-of-the-box configuration.
+
 ### Friendly Names
 This is met if the resolvable name for the server is 'friendly' in some way, for example by not being excessively long, containing the servers IP as the name, etc.
 

@@ -1,3 +1,5 @@
+Bellow is now not required and has been abandoned, installation of https and certificates is now automated in the AMP quick start.
+
 This tutorial is a work In Progress
 
 With thanks to Dries Dokter who laid the foundations for this tutorial.

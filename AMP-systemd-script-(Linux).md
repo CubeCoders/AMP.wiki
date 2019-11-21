@@ -20,7 +20,7 @@ Running `systemctl restart ampinstmgr.service` will re-start any boot time insta
 ampfirewall.timer
 ---
 
-This unit is used by AMP to automatically apply new firewall rules for your AMP instances as you create them. **It runs `ampinstmgr updatefirewall amp` as the `root` user every 5 minutes**. It only considers instances owned by the `amp` system user.
+This unit is used by AMP to automatically apply new firewall rules for your AMP instances as you create them. **It runs `ampinstmgr --silent updatefirewall amp` as the `root` user every 5 minutes**. It only considers instances owned by the `amp` system user.
 
 This unit is enabled automatically when you install AMP using GetAMP, but is not enabled by default when using the deb/rpm repository.
 

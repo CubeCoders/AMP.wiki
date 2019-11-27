@@ -40,7 +40,7 @@ After hitting Create you will be taken to your new instances dashboard.
 * Find the 'Reverse DNS' field, where you will see your server name.
 * Browse to the address shown in your browser (hint: You can select the text, right click it and select 'Go to ...'
 
-![Go to server](https://github.com/CubeCoders/AMP/blob/master/WikiContent/LinodeTutorial/RightClickGoTo.png)
+![Go to server](https://github.com/CubeCoders/AMP/blob/master/WikiContent/LinodeTutorial/RightClickToGoTo.png)
 
 You may find after browsing to this address that you see a "AMP is not currently running" page - this is normal and just means that AMP is still setting itself up in the background. Simply wait on this page, it will automatically refresh when everything is ready.
 

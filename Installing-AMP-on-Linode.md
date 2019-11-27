@@ -20,7 +20,7 @@ If you're a new user, consider using our [referral code](https://cubecoders.com/
 ![Configure AMP](https://github.com/CubeCoders/AMP/blob/master/WikiContent/LinodeTutorial/Configure.png)
 
 * Enter your desired username and password that you will later use to log into AMP itself.
-* Under 'Select an Image' you may pick any of the operating systems that we've enabled support for with the StackScript (If you're unsure or have no preference then select "Debian 10). Then scroll down to the next section.
+* Under 'Select an Image' you may pick any of the operating systems that we've enabled support for with the StackScript (If you're unsure or have no preference then select "Debian 10"). Then scroll down to the next section.
 
 ## Select region and plan
 
@@ -36,7 +36,7 @@ If you're a new user, consider using our [referral code](https://cubecoders.com/
 
 After hitting Create you will be taken to your new instances dashboard. 
 
-* Select the 'Networking'
+* Select the 'Networking' tab
 * Find the 'Reverse DNS' field, where you will see your server name.
 * Browse to the address shown in your browser (hint: You can select the text, right click it and select 'Go to ...'
 

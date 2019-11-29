@@ -7,6 +7,7 @@ Installation
 ---
 
  * [Installing AMP](https://cubecoders.com/AMPInstall) for the first time.
+ * [Installing AMP on Linode](https://github.com/CubeCoders/AMP/wiki/Installing-AMP-on-Linode).
  * [Setting up Git](AMP-Dependencies---Git) for use with the Minecraft and FiveM modules.
  * [Migrating from McMyAdmin 2 to AMP](Migrating-from-McMyAdmin-2-to-AMP) for existing McMyAdmin 2 users.
  * [Application compatibility list](Supported-Applications-Compatibility) for AMP modules.

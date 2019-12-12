@@ -1,4 +1,6 @@
-As of version 1.9.1.0 - AMP includes an integrated FTP server. It's not enabled by default.
+As of version 1.9.1.0 - AMP includes an integrated FTP server. It's not enabled by default. When enabled you will be able to connect with standard FTP clients such as Filezilla using your AMP login details.
+
+Note that like the file manager, there's no fine-grain permissions yet - so users have full access to the instances files when using this. The FTP gives the exact same level of access as the in-browser file manager.
 
 # Basic Setup
 

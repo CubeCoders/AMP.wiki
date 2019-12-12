@@ -25,7 +25,7 @@ FTPServer.FTPIPBinding=0.0.0.0
 
 ## Linux
 
-AMP requires a certificate in PFX format with a passphrase. You can use `ampinstmgr convertcertificate` to convert a standard .cert + .key file pair into a PFX on Linux systems.
+AMP requires a certificate in PFX format with a passphrase. You can use `ampinstmgr convertcertificate` to convert a standard .cert + .key file pair into a PFX on Linux systems. If you're running on Linux and use letsencrypt you can convert your existing keypair and use this with FTP.
 
 Once you've obtained a PFX certificate, you should add the following lines to your `FileManager.kvp`
 

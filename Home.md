@@ -18,6 +18,10 @@ Configuration
  * [Setting up secure HTTP (HTTPS)](Setting-up-secure-HTTP-with-AMP) and using LetsEncrypt on Linux
  * [Configuring FTP in AMP](Configuring-FTP-in-AMP) and optionally securing via TLS for FTPS.
  * [Backup Exclusions](Backup-Exclusions) to omit unwanted files or directories from AMP backups.
+
+Deployment
+---
+ * [Using deployment overlays](AMP-Deployment-Overlays) to automatically add content to newly created instances.
  * [Relocating your datastore](Relocating-the-AMP-Datastore) after installation if you need to change after the fact.
 
 Using AMP

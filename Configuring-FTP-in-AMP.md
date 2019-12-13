@@ -9,14 +9,14 @@ To enable it, stop the instance you want to be able to connect to, and edit your
 Add the following line:
 
 ```
-FTPServer.FTPEnabled=true
+FTP.FTPEnabled=true
 ```
 
 You can also change the IP/port binding by adding:
 
 ```
-FTPServer.FTPPortNumber=21
-FTPServer.FTPIPBinding=0.0.0.0
+FTP.FTPPortNumber=21
+FTP.FTPIPBinding=0.0.0.0
 ```
 
 # Securing via TLS
@@ -30,9 +30,9 @@ AMP requires a certificate in PFX format with a passphrase. You can use `ampinst
 Once you've obtained a PFX certificate, you should add the following lines to your `FileManager.kvp`
 
 ```
-FTPServer.UseTLS=true
-FTPServer.FTPSCertificatePath=/path/to/some/pfx/file.pfx
-FTPServer.FTPSCertificatePassword=y0urc0mplexpa5$word
+FTP.UseTLS=true
+FTP.FTPSCertificatePath=/path/to/some/pfx/file.pfx
+FTP.FTPSCertificatePassword=y0urc0mplexpa5$word
 ```
 
 ## Windows
@@ -40,6 +40,6 @@ FTPServer.FTPSCertificatePassword=y0urc0mplexpa5$word
 Install the certificate to your system into the local machine store, and then view the certificate to get its serial number. Once you've done this add the following lines to your `FileManager.kvp` file.
 
 ```
-FTPServer.UseTLS=true
-FTPServer.FTPSCertificateSerial=CERTIFICATESERIALNUMBERGOESHERE
+FTP.UseTLS=true
+FTP.FTPSCertificateSerial=CERTIFICATESERIALNUMBERGOESHERE
 ```

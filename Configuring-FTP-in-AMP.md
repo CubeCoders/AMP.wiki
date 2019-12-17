@@ -19,6 +19,8 @@ FTP.FTPPortNumber=21
 FTP.FTPIPBinding=0.0.0.0
 ```
 
+**Linux Users: Linux requires root access for ports below 1024 - so you must change from port 21 to a port higher than 1024**
+
 # Securing via TLS
 
 **Note that TLS for FTP is mandatory with AMP Enterprise Edition.**

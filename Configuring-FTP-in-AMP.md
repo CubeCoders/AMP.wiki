@@ -15,7 +15,7 @@ FTP.FTPEnabled=true
 You can also change the IP/port binding by adding:
 
 ```
-FTP.FTPPortNumber=21
+FTP.FTPPortNumber=2121
 FTP.FTPIPBinding=0.0.0.0
 ```
 

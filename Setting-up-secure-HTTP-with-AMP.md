@@ -27,6 +27,10 @@ Webserver.CertificatePath=/path/to/your/certificate.pfx
 Webserver.CertificatePassword=y0urc0mplexpa5$word
 ```
 
+Once you have done that, all existing instances other than ADS01 will need their authentication server updated to https://yourdomain.com:8080/ 
+
+Additionally, make sure to update your authentication server in your ADSinstance.kvp Respectively, changing your authentication server using the format provided above. 
+
 ## Windows
 
 Install the certificate to your system into the local machine store, and then view the certificate to get its serial number. Once you've done this edit the following lines to your `AMPConfig.conf` file for ADS:

@@ -42,7 +42,7 @@ Login.LDAPAuthDomain=
 Additionally, make sure to update your authentication server in your ADSinstance.kvp Respectively, changing your authentication server using the format provided above. 
 
 ```
-Defaults.DefaultAuthServerURL=https//darkstormservers.com:8080/
+Defaults.DefaultAuthServerURL=https://domain.com:8080/
 ```
 
 ## Windows

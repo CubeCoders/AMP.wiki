@@ -27,7 +27,9 @@ Webserver.CertificatePath=/path/to/your/certificate.pfx
 Webserver.CertificatePassword=y0urc0mplexpa5$word
 ```
 
-Once you have done that, all existing instances other than ADS01 will need their authentication server updated to https://yourdomain.com:8080/. Here's how it should look in your AMPConfig.conf of each existing interface
+Once you have done that, all existing instances other than ADS01 will need their authentication server updated to https://yourdomain.com:8080/. This is located in [b]/home/amp/.ampdata/instances/srcds01/AMPConfig.conf[b] if you are on a Debian variant such as Ubuntu. Change srcds01 accordingly for each instance you need to modify. 
+
+Here's how it should look in your AMPConfig.conf of each existing interface. 
 ```
 ################################
 # Login
@@ -39,7 +41,8 @@ Login.LDAPAllowAuthOnAnyDomain=False
 Login.LDAPAuthDomain=
 ```
 
-Additionally, make sure to update your authentication server in your ADSinstance.kvp Respectively, changing your authentication server using the format provided above. 
+Additionally, make sure to update your authentication server in your ADSinstance.kvp Respectively, changing your authentication server using the format provided above. This is located in [b]/home/amp/.ampdata/instances/srcds01/ADSModule.kvp[b] if you are on a Debian variant such as Ubuntu. Change srcds01 accordingly for each instance you need to modify. 
+
 
 ```
 Defaults.DefaultAuthServerURL=https://domain.com:8080/

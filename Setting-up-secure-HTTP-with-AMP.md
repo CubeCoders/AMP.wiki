@@ -18,9 +18,10 @@ AMP has built in support for HTTPS with its internal application server. AMP req
 
 The main advantage is that no additional software is required, however it's not suitable for use with LetsEncrypt as AMP has to be restarted to swap out the certificate.
 
-## Linux
+## Linux Manual Configuration
+This method is optimal if you already have your certificate in use with another webserver already. 
 
-Open `AMPConfig.conf` while ADS is stopped and edit the following lines:
+Open **/home/amp/.ampdata/instances/ADS01/AMPConfig.conf** while ADS is stopped and edit the following lines:
 
 ```
 Webserver.CertificatePath=/path/to/your/certificate.pfx

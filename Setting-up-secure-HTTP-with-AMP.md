@@ -27,9 +27,11 @@ Webserver.CertificatePath=/path/to/your/certificate.pfx
 Webserver.CertificatePassword=y0urc0mplexpa5$word
 ```
 
-Once you have done that, all existing instances other than ADS01 will need their authentication server updated to https://yourdomain.com:8080/. This is located in [b]/home/amp/.ampdata/instances/srcds01/AMPConfig.conf[b] if you are on a Debian variant such as Ubuntu. Change srcds01 accordingly for each instance you need to modify. 
+Once you have done that, all existing instances other than ADS01 will need their authentication server updated to https://yourdomain.com:8080/. 
 
-Here's how it should look in your AMPConfig.conf of each existing interface. 
+The first file we need to edit is located in **/home/amp/.ampdata/instances/srcds01/AMPConfig.conf** if you are on a Debian variant such as Ubuntu. Change srcds01 accordingly for each instance you need to modify. 
+
+Here's how it should look, make sure to change domain.com to your vanity domain. 
 ```
 ################################
 # Login
@@ -41,7 +43,7 @@ Login.LDAPAllowAuthOnAnyDomain=False
 Login.LDAPAuthDomain=
 ```
 
-Additionally, make sure to update your authentication server in your ADSinstance.kvp Respectively, changing your authentication server using the format provided above. This is located in [b]/home/amp/.ampdata/instances/srcds01/ADSModule.kvp[b] if you are on a Debian variant such as Ubuntu. Change srcds01 accordingly for each instance you need to modify. 
+Additionally, make sure to update your authentication server in your ADSinstance.kvp Respectively, changing your authentication server using the format provided above. This is located in **/home/amp/.ampdata/instances/srcds01/ADSModule.kvp** if you are on a Debian variant such as Ubuntu. Change srcds01 accordingly for each instance you need to modify. 
 
 
 ```

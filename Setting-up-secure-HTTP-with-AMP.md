@@ -27,9 +27,23 @@ Webserver.CertificatePath=/path/to/your/certificate.pfx
 Webserver.CertificatePassword=y0urc0mplexpa5$word
 ```
 
-Once you have done that, all existing instances other than ADS01 will need their authentication server updated to https://yourdomain.com:8080/ 
+Once you have done that, all existing instances other than ADS01 will need their authentication server updated to https://yourdomain.com:8080/. Here's how it should look in your AMPConfig.conf of each existing interface
+```
+################################
+# Login
+################################
+Login.UseAuthServer=True
+# Login.AuthServerURL - The URL for the ADS instance providing authentication when using UseAuthServer
+Login.AuthServerURL=https://darkstormservers.com:8080/
+Login.LDAPAllowAuthOnAnyDomain=False
+Login.LDAPAuthDomain=
+```
 
 Additionally, make sure to update your authentication server in your ADSinstance.kvp Respectively, changing your authentication server using the format provided above. 
+
+```
+Defaults.DefaultAuthServerURL=https//darkstormservers.com:8080/
+```
 
 ## Windows
 

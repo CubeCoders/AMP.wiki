@@ -34,7 +34,7 @@ Once you have done that, all existing instances other than ADS01 will need their
 ################################
 Login.UseAuthServer=True
 # Login.AuthServerURL - The URL for the ADS instance providing authentication when using UseAuthServer
-Login.AuthServerURL=https://darkstormservers.com:8080/
+Login.AuthServerURL=https://domain.com:8080/
 Login.LDAPAllowAuthOnAnyDomain=False
 Login.LDAPAuthDomain=
 ```

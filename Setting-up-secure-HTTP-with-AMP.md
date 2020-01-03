@@ -28,29 +28,6 @@ Webserver.CertificatePath=/path/to/your/certificate.pfx
 Webserver.CertificatePassword=y0urc0mplexpa5$word
 ```
 
-Once you have done that, all existing instances other than ADS01 will need their authentication server updated to https://yourdomain.com:8080/. 
-
-The first file we need to edit is located in **/home/amp/.ampdata/instances/srcds01/AMPConfig.conf** if you are on a Debian variant such as Ubuntu. Change srcds01 accordingly for each instance you need to modify. 
-
-Here's how it should look, make sure to change domain.com to your vanity domain. 
-```
-################################
-# Login
-################################
-Login.UseAuthServer=True
-# Login.AuthServerURL - The URL for the ADS instance providing authentication when using UseAuthServer
-Login.AuthServerURL=https://domain.com:8080/
-Login.LDAPAllowAuthOnAnyDomain=False
-Login.LDAPAuthDomain=
-```
-
-Additionally, make sure to update your authentication server in your ADSinstance.kvp Respectively, changing your authentication server using the format provided above. This is located in **/home/amp/.ampdata/instances/srcds01/ADSModule.kvp** if you are on a Debian variant such as Ubuntu. Change srcds01 accordingly for each instance you need to modify. 
-
-
-```
-Defaults.DefaultAuthServerURL=https://domain.com:8080/
-```
-
 ## Windows
 
 Install the certificate to your system into the local machine store, and then view the certificate to get its serial number. Once you've done this edit the following lines to your `AMPConfig.conf` file for ADS:
@@ -58,3 +35,21 @@ Install the certificate to your system into the local machine store, and then vi
 ```
 Webserver.CertificateSerial=CERTIFICATESERIALNUMBERGOESHERE
 ```
+
+# Re-configuring existing instances
+
+All existing instances **other than ADS01** will need their authentication server updated to your ADS installations new URL.
+
+Your login section for AMPConfig.conf for each instance should look like this, make sure to change ads.somedomain.com to your chosen domain.
+```
+################################
+# Login
+################################
+Login.UseAuthServer=True
+# Login.AuthServerURL - The URL for the ADS instance providing authentication when using UseAuthServer
+Login.AuthServerURL=https://ads.somedomain.com/
+Login.LDAPAllowAuthOnAnyDomain=False
+Login.LDAPAuthDomain=
+```
+
+Also in ADS, under Configuration -> New Instance Defaults you need to update the Default Auth Server URL to be the new URL of your ADS installation.

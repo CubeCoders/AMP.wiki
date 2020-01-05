@@ -13,7 +13,7 @@ As of time of writing there is no free licence tier for users previously on McMy
 By and large AMP has fairly modest system requirements similar to McMyAdmin 2, however there are two caveats:
 
  * AMP only runs on 64 bit systems. It has zero support for 32 bit systems.
- * AMP does not support Mac OS. It runs on Windows 2012 R2 or newer, or any reasonably modern Linux distribution (Ubuntu 18.04+, CentOS 7, Debian 8+, etc)
+ * AMP does not support Mac OS. It runs on Windows 2012 R2 or newer, or any reasonably modern Linux distribution (Ubuntu 18.04+, CentOS 7, Debian 8+, etc). The recommended migration path for Mac OS users is to run AMP inside a virtual machine or docker container.
 
 # Security
 

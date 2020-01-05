@@ -2,11 +2,19 @@ While AMP is an entirely different product to McMyAdmin, it does provide an upgr
 
 # Licencing
 
+## McMyAdmin Personal Users
+
+As of time of writing there is no free licence tier for users previously on McMyAdmin Personal. The upgrade path for Personal Edition users is to upgrade to AMP Professional.
+
+## McMyAdmin Professional Users
+
 Users with an McMyAdmin 2 Professional licence may use it in AMP. However these licences are restricted such that they can only be used for running Minecraft servers.
 
 Within AMP there is a 'McMyAdmin' module. This is actually simply an alias of the standard 'Minecraft' module but allows the use of McMyAdmin 2 licence keys. There's no difference in behaviour or functionality other than this.
 
-As of time of writing there is no free licence tier for users previously on McMyAdmin Personal.
+## McMyAdmin Enterprise Users
+
+AMP will accept McMyAdmin 2 Enterprise keys as if they were AMP Enterprise keys and allows all commercial usage functionality.
 
 # System Requirements
 

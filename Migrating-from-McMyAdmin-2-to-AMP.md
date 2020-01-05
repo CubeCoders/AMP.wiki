@@ -18,9 +18,10 @@ AMP will accept McMyAdmin 2 Enterprise keys as if they were AMP Enterprise keys 
 
 # System Requirements
 
-By and large AMP has fairly modest system requirements similar to McMyAdmin 2, however there are two caveats:
+By and large AMP has fairly modest system requirements similar to McMyAdmin 2, however there are some caveats:
 
- * AMP only runs on 64 bit systems. It has zero support for 32 bit systems.
+ * AMP only runs on 64 bit x86 (AMD/Intel) systems. It has zero support for 32 bit systems.
+ * AMP will not run on non-x86 hardware such as ARM based platforms like the Raspberry Pi (however there is a goal to support 64 bit ARM systems)
  * AMP does not support Mac OS. It runs on Windows 2012 R2 or newer, or any reasonably modern Linux distribution (Ubuntu 18.04+, CentOS 7, Debian 8+, etc). The recommended migration path for Mac OS users is to run AMP inside a virtual machine or docker container.
 
 # Security

@@ -10,7 +10,7 @@ If you use the default GetAMP.sh setup script, this is handled for you automatic
 ampinstmgr setupnginx my.domain.com 8080
 ```
 
-Where 8080 is the port that ADS is currently bound to. This will automatically configure nginx and run certbot to secure the domain.
+Where 8080 is the port that ADS is currently bound to. This will automatically configure nginx and run certbot to secure the domain. Before running the command ensure that the packages `nginx`, `certbot` and `python-certbot-nginx` are installed, otherwise the command will fail.
 
 # Internal HTTPS implementation
 

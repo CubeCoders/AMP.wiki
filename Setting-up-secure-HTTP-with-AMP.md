@@ -12,6 +12,8 @@ ampinstmgr setupnginx my.domain.com 8080
 
 Where 8080 is the port that ADS is currently bound to. This will automatically configure nginx and run certbot to secure the domain. Before running the command ensure that the packages `nginx`, `certbot` and `python-certbot-nginx` are installed, otherwise the command will fail.
 
+Also, you need port 80 forwarded and allowed through any firewall for certbot to be able to install the certificate. And of course port 443 must be forwarded and allowed through any firewall to access AMP externally via HTTPS, when this method is used.
+
 # Internal HTTPS implementation
 
 AMP has built in support for HTTPS with its internal application server. AMP requires a certificate in PFX format with a passphrase. You can use `ampinstmgr convertcertificate` to convert a standard .cert + .key file pair into a PFX on Linux systems.

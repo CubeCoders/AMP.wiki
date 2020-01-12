@@ -38,9 +38,9 @@ Install the certificate to your system into the local machine store, and then vi
 Webserver.CertificateSerial=CERTIFICATESERIALNUMBERGOESHERE
 ```
 
-# Re-configuring existing instances
+## Re-configuring existing instances
 
-All existing instances **other than ADS01** will need their authentication server updated to your ADS installations new URL.
+When using AMP’s built in HTTPS support, all existing instances **other than ADS01** will need their authentication server updated to your ADS installations new URL.
 
 Your login section for AMPConfig.conf for each instance should look like this, make sure to change ads.somedomain.com to your chosen domain.
 ```

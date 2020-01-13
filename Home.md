@@ -23,6 +23,7 @@ Deployment
 ---
  * [Using deployment overlays](AMP-Deployment-Overlays) to automatically add content to newly created instances.
  * [Relocating your datastore](Relocating-the-AMP-Datastore) after installation if you need to change after the fact.
+ * [Importing an existing Minecraft server](How-to-import-an-existing-Minecraft-server-into-AMP) into AMP and migrate the configuration automatically.
 
 Using AMP
 ---

@@ -49,9 +49,9 @@ Your login section for AMPConfig.conf for each instance should look like this, m
 ################################
 Login.UseAuthServer=True
 # Login.AuthServerURL - The URL for the ADS instance providing authentication when using UseAuthServer
-Login.AuthServerURL=https://ads.somedomain.com/
+Login.AuthServerURL=https://ads.somedomain.com:8080/
 Login.LDAPAllowAuthOnAnyDomain=False
 Login.LDAPAuthDomain=
 ```
 
-Also in ADS, under Configuration -> New Instance Defaults you need to update the Default Auth Server URL to be the new URL of your ADS installation.
+Where 8080 is the port that ADS is currently bound to. Also in ADS, under Configuration -> New Instance Defaults you need to update the Default Auth Server URL to be the new URL of your ADS installation.

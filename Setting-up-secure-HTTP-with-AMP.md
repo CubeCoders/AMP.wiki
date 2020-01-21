@@ -14,6 +14,8 @@ Where 8080 is the port that ADS is currently bound to. This will automatically c
 
 Also, you need port 80 forwarded and allowed through any firewall for certbot to be able to install the certificate. And of course port 443 must be forwarded and allowed through any firewall to access AMP externally via HTTPS, when this method is used.
 
+If possible, it's highly desirable to let AMP set up the nginx reverse proxy for you. However, if your use case does not support that, see the manual setup instructions below.
+
 # Internal HTTPS implementation
 
 AMP has built in support for HTTPS with its internal application server. AMP requires a certificate in PFX format with a passphrase. You can use `ampinstmgr convertcertificate` to convert a standard .cert + .key file pair into a PFX on Linux systems.
@@ -55,3 +57,75 @@ Login.LDAPAuthDomain=
 ```
 
 Where 8080 is the port that ADS is currently bound to. Also in ADS, under Configuration -> New Instance Defaults you need to update the Default Auth Server URL to be the new URL of your ADS installation.
+
+# Manual nginx reverse proxy setup (advanced)
+
+You may have a use case where you want to use an nginx reverse proxy but would prefer that AMP not set it up for you - for example, where you already have a certificate for your domain (such as a wildcard), or you prefer to use a tool other than certbot (such as `acme.sh`) to manage your certificates. In that case, you can configure things manually.
+
+## nginx configuration
+
+The following nginx virtual host configuration is based on what AMP and certbot would generate. It can be included as `/etc/nginx/conf.d/EXAMPLE.DOMAIN.COM.conf`, or alternatively (on Debian and Ubuntu hosts) in `/etc/nginx/sites-available` and symlinked to `/etc/nginx/sites-enabled`. Either way, ensure that the relevant directory has an `include` directive in `/etc/nginx/nginx.conf`.
+
+```
+server {
+    listen 80;
+    listen [::]:80;
+    
+    server_name EXAMPLE.DOMAIN.COM;
+
+    return 301 https://$host$request_uri;
+}
+
+server {
+    listen 443 ssl http2;
+    listen [::]:443 ssl http2;
+
+    server_name EXAMPLE.DOMAIN.COM;
+
+    # Replace the below as appropriate according to certificate locations and
+    # whatever SSL settings you want. The below reflects a standard cerbot
+    # configuration
+    ssl_certificate /etc/letsencrypt/live/EXAMPLE.DOMAIN.COM/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/EXAMPLE.DOMAIN.COM/privkey.pem;
+    include /etc/letsencrypt/options-ssl-nginx.conf;
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem;
+    
+    location / {
+        proxy_pass http://localhost:8080;  # Or whatever port ADS is listening on
+        proxy_set_header        Host $host;
+        proxy_set_header        X-Real-IP $remote_addr;
+        proxy_set_header        X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header        Upgrade $http_upgrade;
+        proxy_set_header        Connection "Upgrade";
+        proxy_set_header        X-AMP-Scheme $scheme;
+        proxy_read_timeout      86400s;
+        proxy_send_timeout      86400s;
+        proxy_http_version      1.1;
+        proxy_redirect          off;
+        proxy_buffering         off;
+        client_max_body_size    10240M;
+        error_page 502 /NotRunning.html;
+
+        location = /NotRunning.html {
+            root /opt/cubecoders/amp/shared/WebRoot;
+            internal;
+        }
+    }
+}
+```
+
+## AMP configuration changes
+
+The ADS must be stopped before making the following changes.
+
+First (as the `amp` user):
+
+```
+ampinstmgr reconfigure ADS01 +Core.Webserver.UsingReverseProxy True
+```
+
+Then, if the nginx reverse proxy is **not** on the same host as the ADS, set the right IP (eg `10.1.1.1`):
+
+```
+ampinstmgr reconfigure ADS01 +Core.Webserver.ReverseProxyHost INSERT_IP
+```

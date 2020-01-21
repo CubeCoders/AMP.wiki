@@ -6,10 +6,10 @@ List of applications/games supported by AMP and their support on each platform.
 |:------|:-----|:-----|:-----|
 |7 Days to Die|✅|✅||
 |ARK: Survival Evolved|✅|✅||
-|ARMA III|✅|✅|No 64 bit version on Linux|
+|ARMA III|✅|✅|No 64 bit version on Linux. RCON/Console unreliable on Linux due to bug in the game server itself.|
 |Cube World|✅|❌|Only the original Alpha. The Beta does not include a standalone headless server at this time.|
 |Factorio|✅|✅*|Not supported on CentOS 7, requires a newer version of GlibC. Windows version requires Steam account. Possible issues on Windows Server 2019|
-|FiveM|✅|✅|Recently Released. Cannot be used with AMP Enterprise.|
+|FiveM/RedM|✅|✅|Recently Released. Cannot be used with AMP Enterprise.|
 |Minecraft Java Edition|✅|✅|Requires Java 8 - Ideally the `openjdk-8-jre-headless` (Debian/Ubuntu) or `java-1.8.0-openjdk-headless` (CentOS/Fedora) package. Newer versions of Java may cause the server not to start or to not function correctly when using mods/plugins.|
 |Minecraft Bedrock Edition|✅|✅*|Not supported on CentOS 7, requires a newer version of GlibC|
 |Rust|✅|✅||

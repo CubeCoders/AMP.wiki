@@ -10,7 +10,7 @@ This document is a series of short bullet-point issues that game developers and 
  * Data about the currently available version(s) should be made available in a machine readable format. Ideally JSON or similar. A running server should also expose its current version.
  * Neither of the above should be behind any actions that require manual human interaction (such as Cloudflare challenges)
  * Binaries should be available for both Windows and Linux, and ideally ship with a sample batch/shell script that can start a minimally functional server as-is.
- * On Linux, you should publish a formal list of dependencies, and ideally stick to those that come as standard with modern distros or those commonly used on servers. Avoid requiring use of a custom LD_LIBRARY_PATH if possible by statically compiling any libraries as this can be a security hazard.
+ * On Linux, you should publish a formal list of dependencies, and ideally stick to those that come as standard with modern distros or those commonly used on servers. Avoid requiring use of a custom LD_LIBRARY_PATH if possible by statically linking any libraries as this can be a security hazard.
 
 ## Configuring the server
 

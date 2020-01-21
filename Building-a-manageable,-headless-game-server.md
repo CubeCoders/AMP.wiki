@@ -23,7 +23,7 @@ This document is a series of short bullet-point issues that game developers and 
 
  * The server must be able to operate headless with zero graphical output.
  * The server should write its log to standard output if possible. Avoid direct console buffer writes (especially on Windows!) - if this is unavoidable then a robust remote management system is critical. If possible it should also read commands from standard input.
- * Implementing a standard/common remote administration protocol is essential. Source RCON is well documented, and widely supported. Log output should be piped out to connected remote admin clients (in the case of Source RCON, you can send packets out with an ID of 0)
+ * Implementing a standard/common remote administration protocol is essential. Source RCON is well documented, and widely supported. Log output should be piped out to connected remote admin clients (in the case of Source RCON, you can send packets out with an ID of 0) Careful with line ending differences. Recommending accepting \n and ignoring any \r characters.
  * Log output should be in a consistent format regardless of the message so that it can be parsed reliably.
  * Server should log as a minimum:
  * * Once startup has completed, including information on listening sockets.

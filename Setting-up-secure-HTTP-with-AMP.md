@@ -73,7 +73,11 @@ server {
     
     server_name EXAMPLE.DOMAIN.COM;
 
-    return 301 https://$host$request_uri;
+    if ($host = EXAMPLE.DOMAIN.COM) {
+        return 301 https://$host$request_uri;
+    }
+
+    return 404;
 }
 
 server {

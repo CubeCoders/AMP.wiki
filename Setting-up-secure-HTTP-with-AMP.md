@@ -14,7 +14,7 @@ Where 8080 is the port that ADS is currently bound to. This will automatically c
 
 Also, you need port 80 forwarded and allowed through any firewall for certbot to be able to install the certificate. And of course port 443 must be forwarded and allowed through any firewall to access AMP externally via HTTPS, when this method is used.
 
-If possible, it's highly desirable to let AMP set up the nginx reverse proxy for you. However, if your use case does not support that, see the manual setup instructions below.
+If possible, it's highly desirable to let AMP set up the nginx reverse proxy for you. However, if your use case does not support that, see the [manual setup instructions](https://github.com/CubeCoders/AMP/wiki/Setting-up-secure-HTTP-with-AMP#manual-nginx-reverse-proxy-setup-advanced) below.
 
 # Internal HTTPS implementation
 

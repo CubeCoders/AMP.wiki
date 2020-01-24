@@ -128,7 +128,7 @@ First (as the `amp` user):
 ampinstmgr reconfigure ADS01 +Core.Webserver.UsingReverseProxy True
 ```
 
-Then, if the nginx reverse proxy is **not** on the same host as the ADS, set the right IP (eg `10.1.1.1`):
+Then, if the nginx reverse proxy is **not** on the same host as the ADS, set the right IP (eg `10.1.1.10`):
 
 ```
 ampinstmgr reconfigure ADS01 +Core.Webserver.ReverseProxyHost INSERT_IP

@@ -1,6 +1,8 @@
 The Generic module in AMP allows you to run applications for which no specific AMP module already exists. It takes a lot of configuration to tell it how to update, start and monitor the application.
 
-Note that this module isn't fully implemented at this time.
+You can find existing configurations here: [Generic module templates](https://github.com/CubeCoders/AMP/tree/master/GenericModuleTemplates)
+
+Note that this module isn't fully implemented at this time. Only SteamCMD updating is supported.
 
 You'll need to edit GenericModule.kvp with a text editor such as Notepad++. The configuration is split into two sections: Application and Console
 

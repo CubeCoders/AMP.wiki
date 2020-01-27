@@ -25,6 +25,7 @@ You'll need to edit GenericModule.kvp with a text editor such as Notepad++. The 
 |MaxUsers|The maximum number of users supported by the application|
 |AdminMethod|How AMP will interact with the application to provide a console. Must be one of the following:<br/><br/>• STDIO<br/>• SourceRCON<br/>• TelnetRCON<br/>• QuakeRCON<br/>• BattlEyeRCON<br/>• PinballWizard (Application is deaf, dumb and blind)|
 |UpdateSource|How AMP will update the application. Must be one of the following:<br/><br/>• None<br/>• FetchURL - Downloads from a fixed URL set by UpdateSourceData to the RootDir<br/>• CopyFilePath - Copies a file or a directory to the RootDir.<br/>• SteamCMD - Downloads an application whose app ID is set in UpdateSourceData into the RootDir|
+|SteamUpdateAnonymousLogin|true/false - whether or not the application can be downloaded anonymously when using SteamCMD|
 |UnzipUpdateSource|If the update source is FetchURL or CopyFilePath, AMP will unzip the target file after downloading/copying it|
 
 # Console

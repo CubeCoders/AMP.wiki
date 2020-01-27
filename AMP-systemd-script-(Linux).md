@@ -1,5 +1,7 @@
 AMP has two systemd units that allow it to perform various tasks automatically.
 
+You can find copies of these systemd units at https://github.com/CubeCoders/AMP/tree/master/systemd
+
 `ampinstmgr.service`
 ---
 

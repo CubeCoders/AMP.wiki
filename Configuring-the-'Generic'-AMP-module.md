@@ -23,6 +23,7 @@ You'll need to edit GenericModule.kvp with a text editor such as Notepad++. The 
 |ApplicationPort2|The second port that the application needs to use. AMP will reserve both TCP and UDP|
 |RemoteAdminPort|When using RCON based Admin Methods, this is the port AMP will connect to the appplication on|
 |RemoteAdminPassword|Password used for RCON connections|
+|UseRandomAdminPassword|If set to true, a randomly generated admin password will be used each start, replacing the value in RandomAdminPassword - recommended for insecure protocols|
 |MaxUsers|The maximum number of users supported by the application|
 |AdminMethod|How AMP will interact with the application to provide a console. Must be one of the following:<br/><br/>• STDIO<br/>• SourceRCON<br/>• TelnetRCON<br/>• QuakeRCON<br/>• BattlEyeRCON<br/>• PinballWizard (Application is deaf, dumb and blind)|
 |UpdateSource|How AMP will update the application. Must be one of the following:<br/><br/>• None<br/>• FetchURL - Downloads from a fixed URL set by UpdateSourceData to the RootDir<br/>• CopyFilePath - Copies a file or a directory to the RootDir.<br/>• SteamCMD - Downloads an application whose app ID is set in UpdateSourceData into the RootDir|

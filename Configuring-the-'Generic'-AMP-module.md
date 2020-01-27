@@ -10,7 +10,8 @@ You'll need to edit GenericModule.kvp with a text editor such as Notepad++. The 
 |-----|-----|
 |DisplayName|The name of the application as is displayed in AMP|
 |RootDir|The root direction that the application is to be run from|
-|Executable|The filename that is to be started. It can either be a relative path from RootDir or an absolute path|
+|ExecutableWin|The filename that is to be started if the OS is Windows. It can either be a relative path from RootDir or an absolute path|
+|ExecutableLinux|The filename that is to be started if the OS is Linux. It can either be a relative path from RootDir or an absolute path|
 |CommandLineArgs|The command line arguments to be used. Extra values from CommandLineVars can be substituted in by enclosing their names in double-curly braces. E.g. `-Map {{Map}}` - Settings from this table may be included by prefixing their name with a $ E.g. `-MaxPlayers {{$MaxUsers}} -Port {{$ApplicationPort1}}`|
 |CommandLineVars|A JSON formatted dictionary of variable names and their values. E.g. `{"MaxPlayers": 4, "Port": 27100}`
 |ExitMethod|Determines how to stop the application. Must be one of the following:<br/><br/>• Kill - Kills the process outright<br/>• EndStream - Closes the standard input stream<br/>• CtrlC - Sends a CTRL+C to the standard input stream<br/>• CtrlD - Sends a CTRL+D to the standard input stream<br/>• Esc - Sends an escape character to the standard input stream<br/>• String - Sends the value of the ExitString setting to standard input.<br/>• SIGTERM - Sends a SIGTERM signal to the process (Linux Only)<br/>• SIGKILL - Sends a SIGKILL signal to the process (Linux Only)|

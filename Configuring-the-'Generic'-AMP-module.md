@@ -10,6 +10,7 @@ You'll need to edit GenericModule.kvp with a text editor such as Notepad++. The 
 |-----|-----|
 |DisplayName|The name of the application as is displayed in AMP|
 |RootDir|The root direction that the application is to be run from|
+|WorkingDir|The working directory to be used by the executable.  It can either be a relative path from RootDir or an absolute path|
 |ExecutableWin|The filename that is to be started if the OS is Windows. It can either be a relative path from RootDir or an absolute path|
 |ExecutableLinux|The filename that is to be started if the OS is Linux. It can either be a relative path from RootDir or an absolute path|
 |CommandLineArgs|The command line arguments to be used. Extra values from CommandLineVars can be substituted in by enclosing their names in double-curly braces. E.g. `-Map {{Map}}` - Settings from this table may be included by prefixing their name with a $ E.g. `-MaxPlayers {{$MaxUsers}} -Port {{$ApplicationPort1}}`|

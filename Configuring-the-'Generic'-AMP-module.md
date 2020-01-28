@@ -4,7 +4,7 @@ You can find existing configurations here: [Generic module templates](https://gi
 
 Note that this module isn't fully implemented at this time. Only SteamCMD updating is supported.
 
-You'll need to edit `GenericModule.kvp` with a text editor such as Notepad++. The configuration is split into two sections: Application and Console
+You'll need to edit `GenericModule.kvp` with a text editor such as Notepad++. The configuration is split into three sections: Application, Console and Meta
 
 ## Information about using SteamCMD to update
 
@@ -51,3 +51,14 @@ AMP uses regular expressions to match incoming messages. All such expressions mu
 |UserJoinRegex|A regex that indicates when a user has joined. Must use named capture groups, supplying at a minimum a username. Also accepts a userid and a endpoint.|
 |UserLeaveRegex||
 |UserChatRegex|Regex needs 'username' and 'message' capture groups.|
+
+## Meta
+
+These settings 
+
+|Field|Description|
+|-|-|
+|DisplayName|The name of the configuration is it will appear in lists of modules.|
+|OS|Which OSs are supported, 1 for Windows, 2 for Linux, 3 for both.|
+|Author|The name of the author/organisation that produced the configuration|
+|URL|A link to an address with further information about the configuration|

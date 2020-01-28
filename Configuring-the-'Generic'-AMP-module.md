@@ -4,7 +4,7 @@ You can find existing configurations here: [Generic module templates](https://gi
 
 Note that this module isn't fully implemented at this time. Only SteamCMD updating is supported.
 
-You'll need to edit GenericModule.kvp with a text editor such as Notepad++. The configuration is split into two sections: Application and Console
+You'll need to edit `GenericModule.kvp` with a text editor such as Notepad++. The configuration is split into two sections: Application and Console
 
 ## Information about using SteamCMD to update
 

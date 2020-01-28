@@ -6,6 +6,6 @@ On Windows, the datastore location is specified during setup. By default this wi
 
 ## How do I reset my login information?
 
-This can be done by running `ampinstmgr resetlogin ADS01` on the command line (both Windows and Linux)
+This can be done by running `ampinstmgr resetlogin ADS01` on the command line (both Windows and Linux) as your amp user.
 
 Note that this will not reset any per-instance users created within individual instances.

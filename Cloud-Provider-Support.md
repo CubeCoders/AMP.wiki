@@ -23,7 +23,7 @@ Provider / Referral Link|GetAMP Validated|Resolvable Name|Name Discovery|Friendl
 ---|---|---|---|---|---
 [DigitalOcean](https://m.do.co/c/4386f346ce72)<br/>Link includes $50 free credit|✅|❌|❌|❌|❌
 [Hetzner](https://hetzner.com)|✅|✅|✅|❌|❌
-[Linode](https://www.linode.com/?r=63176147ac4aab18cc7635e99c3c992f85f6de25)<br/>Use code APPSTORIES2019 for $20 free credit|✅|✅|✅|✅|✅
+[Linode](https://www.linode.com/?r=63176147ac4aab18cc7635e99c3c992f85f6de25)<br/>Use code APPSTORIES2019 for $20 free credit<br/>[Install Guide](https://github.com/CubeCoders/AMP/wiki/Installing-AMP-on-Linode)|✅|✅|✅|✅|✅
 [OVH](https://ovh.com)|✅|✅|✅|❌|❌
 [Scaleway](https://scaleway.com)|✅|✅|✅|❌|❌
 

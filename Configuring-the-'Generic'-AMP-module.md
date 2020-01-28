@@ -6,7 +6,17 @@ Note that this module isn't fully implemented at this time. Only SteamCMD updati
 
 You'll need to edit GenericModule.kvp with a text editor such as Notepad++. The configuration is split into two sections: Application and Console
 
-# Application
+## Information about using SteamCMD to update
+
+The SteamCMD plugin will place the actual downloaded server data in a directory whose name is the app ID. This means you'll need to include this in your working directory and executable filenames.
+
+## Regular Expressions
+
+AMP uses regular expressions to match incoming messages. All such expressions must capture the entire string to be valid, so they must always start with a `^` and end with a `$`. AMP uses the Javascript Regex flavour and so supports (and in cases requires) the use of named capture groups. For example `^(?<username>.+?) has joined\.$` creates a capture group called `username` that contains any text from the start of the line up until the first space.
+
+[Regex101](https://regex101.com) is an excellent tool for writing and testing regular expressions.
+
+## Application
 
 |Field|Description|
 |-----|-----|
@@ -33,7 +43,7 @@ You'll need to edit GenericModule.kvp with a text editor such as Notepad++. The 
 |SteamUpdateAnonymousLogin|true/false - whether or not the application can be downloaded anonymously when using SteamCMD|
 |UnzipUpdateSource|If the update source is FetchURL or CopyFilePath, AMP will unzip the target file after downloading/copying it|
 
-# Console
+## Console
 
 |Field|Description|
 |-|-|

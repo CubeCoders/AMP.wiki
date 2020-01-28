@@ -42,6 +42,7 @@ AMP uses regular expressions to match incoming messages. All such expressions mu
 |UpdateSource|How AMP will update the application. Must be one of the following:<br/><br/>• None<br/>• FetchURL - Downloads from a fixed URL set by UpdateSourceData to the RootDir<br/>• CopyFilePath - Copies a file or a directory to the RootDir.<br/>• SteamCMD - Downloads an application whose app ID is set in UpdateSourceData into the RootDir|
 |SteamUpdateAnonymousLogin|true/false - whether or not the application can be downloaded anonymously when using SteamCMD|
 |UnzipUpdateSource|If the update source is FetchURL or CopyFilePath, AMP will unzip the target file after downloading/copying it|
+|OverwriteExistingFiles|If the update source is FetchURL or CopyFilePath, existing files will be overwritten if this is set to true|
 
 ## Console
 

@@ -14,7 +14,7 @@ The SteamCMD plugin will place the actual downloaded server data in a directory 
 
 AMP uses regular expressions to match incoming messages. All such expressions must capture the entire string to be valid, so they must always start with a `^` and end with a `$`. AMP uses the Javascript Regex flavour and so supports (and in cases requires) the use of named capture groups. For example `^(?<username>.+?) has joined\.$` creates a capture group called `username` that contains any text from the start of the line up until the first space.
 
-[Regex101](https://regex101.com) is an excellent tool for writing and testing regular expressions.
+[Regex101](https://regex101.com) is an excellent in-browser tool for writing and testing regular expressions.
 
 ## Application
 

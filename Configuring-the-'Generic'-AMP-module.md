@@ -54,7 +54,7 @@ AMP uses regular expressions to match incoming messages. All such expressions mu
 
 ## Meta
 
-These settings 
+These settings don't affect the modules behaviour and are used purely for informational purposes.
 
 |Field|Description|
 |-|-|

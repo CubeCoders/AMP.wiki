@@ -15,6 +15,7 @@ List of applications/games supported by AMP and their support on each platform.
 |Rust|✅|✅||
 |Space Engineers|✅|❌|Limited configuration at this time|
 |Starbound|✅|✅||
+|Terraria|✅|✅|Work in progress, can be used with Generic module|
 |The Forest|✅|❌||
 
 # Applications running under the srcds module

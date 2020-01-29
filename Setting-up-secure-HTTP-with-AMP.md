@@ -10,7 +10,17 @@ If you use the default GetAMP.sh setup script, this is handled for you automatic
 ampinstmgr setupnginx my.domain.com 8080
 ```
 
-Where 8080 is the port that ADS is currently bound to. This will automatically configure nginx and run certbot to secure the domain. Before running the command ensure that the packages `nginx`, `certbot` and `python-certbot-nginx` are installed, otherwise the command will fail.
+Where 8080 is the port that ADS is currently bound to. This will automatically configure nginx and run certbot to secure the domain.
+
+Before running the command ensure that the required dependencies are installed:
+
+* for distros that use APT as the package manager, you need `nginx`, `certbot` and `python-certbot-nginx`
+* for distros that use YUM as the package manager, you need `epel-release` and `nginx`. You also need to manually install `certbot-auto` by running as root:
+
+```
+wget -P /usr/local/bin https://dl.eff.org/certbot-auto
+chmod +x /usr/local/bin/certbot-auto
+```
 
 Also, you need port 80 forwarded and allowed through any firewall for certbot to be able to install the certificate. And of course port 443 must be forwarded and allowed through any firewall to access AMP externally via HTTPS, when this method is used.
 

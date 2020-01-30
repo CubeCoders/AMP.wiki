@@ -2,20 +2,26 @@ If you need to relocate the AMP datastore, the best way to do this on both platf
 
 ## Linux
 
-**Currently the method below does not appear to work correctly. Do not follow this method until the issue has been investigated and the instructions updated**
+**Currently symlinking AMP on Linux only appears to work correctly if the symlinking occurs at the instance directory level, eg `/home/amp/.ampdata/instances/ADS01` or `/home/amp/.ampdata/instances/Minecraft01`. The instructions below reflect that. A possible future update will allow a different location to be specified for the entire datastore.**
 
-1. As root or sudoer, make a new directory for the datastore in the new PATH (eg in `/mnt` or `/srv`, or wherever you want the datastore to be moved to) - substitute the full path for 'PATH' in the commands below:
+1. As root or sudoer, make a new directory for the instance(s) in the new PATH (eg in `/mnt` or `/srv`, or wherever you want the instance(s) to be moved to) - substitute the full path for 'PATH' in the commands below:
 ```
-sudo mkdir -p PATH/amp
-sudo chown amp.amp PATH/amp
-sudo chmod 755 PATH/amp
+sudo mkdir -p PATH/ampinstances
+sudo chown amp.amp PATH/ampinstances
+sudo chmod 775 PATH/ampinstances
 ```
-2. Switch to the `amp` user, stop AMP, move the datastore to the new location, and create a symlink in its place. Then restart AMP (if you want to start all instances, not just boot-time instances, then use `ampinstmgr -a`):
+2. Switch to the `amp` user and stop AMP:
 ```
 sudo su -l amp
 ampinstmgr -o
-mv /home/amp/.ampdata PATH/amp/
-ln -s PATH/amp/.ampdata /home/amp/
+```
+3. Then, for each instance that you want to relocate, move the instance directory (referred to as 'INSTANCEXX' below) to the new location, and create a symlink in its place:
+```
+mv /home/amp/.ampdata/instances/INSTANCEXX PATH/ampinstances/
+ln -s PATH/ampinstances/INSTANCEXX /home/amp/.ampdata/instances/
+```
+4. Then restart AMP (if you want to start all instances, not just boot-time instances, then use `ampinstmgr -a`):
+```
 ampinstmgr -b
 exit
 ```

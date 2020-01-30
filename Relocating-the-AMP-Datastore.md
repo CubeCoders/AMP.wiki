@@ -4,7 +4,7 @@ If you need to relocate the AMP datastore, the best way to do this on both platf
 
 **Currently symlinking AMP on Linux only appears to work correctly if the symlinking occurs at the instance directory level, eg `/home/amp/.ampdata/instances/ADS01` or `/home/amp/.ampdata/instances/Minecraft01`. The instructions below reflect that. A possible future update will allow a different location to be specified for the entire datastore.**
 
-1. As root or sudoer, make a new directory for the instance(s) in the new /PATH (eg in `/mnt` or `/srv`, or wherever you want the instance(s) to be moved to) - substitute the full path for '/PATH' in the commands below:
+1. As root or sudoer, make a new directory (call it whatever you want) for the instance(s) in the new /PATH (eg in `/mnt` or `/srv`, or wherever you want the instance(s) to be moved to) - substitute the full path for '/PATH' in the commands below:
 ```
 sudo mkdir -p /PATH/ampinstances
 sudo chown amp.amp /PATH/ampinstances

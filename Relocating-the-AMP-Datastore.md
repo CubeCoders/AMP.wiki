@@ -25,6 +25,7 @@ ln -s PATH/ampinstances/INSTANCEXX /home/amp/.ampdata/instances/
 ampinstmgr -b
 exit
 ```
+Note that if an instance is symlinked, and then later deleted through AMP, only the symlink is removed. The actual data directory to which it was symlinked will remain, and needs to be manually deleted.
 
 ## Windows
 

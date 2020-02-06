@@ -27,7 +27,7 @@ Network Standard Licences have a 50 instance limit, and are a one-time cost. Lik
 
 ### Premium
 
-Premium Licences are technically unlimited in how many instances may be created, *however they ship with a 50 instance limit as standard. This can be increased on-demand by contacting CubeCoders. The limitation and requirement for contact is to help protect against licence abuse and to discourage attempts to use it commercially against the licence terms.
+Premium Licences require an ongoing monthly subscription and remain valid only so long as that subscription is paid up (with a small grace period to allow for billing issues/delays to be resolved). These licences are technically unlimited in how many instances may be created, *however they ship with a 50 instance limit as standard. This can be increased on-demand by contacting CubeCoders. The limitation and requirement for contact is to help protect against licence abuse and to discourage attempts to use it commercially against the licence terms.
 
 ## Enterprise
 

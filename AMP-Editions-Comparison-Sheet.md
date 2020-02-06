@@ -16,6 +16,8 @@
 
 AMP Professional Edition is the recommended licence for users self-hosting a small number (Typically less than 10) of game servers on their own hardware. Each licence allows 5 AMP instances, and these licences stack automatically. So if you either purchase two at once or purchase two separate licences on different occasions you'll have a single licence key good for 10 instances.
 
+The licence for Professional Edition prohibits commercial usage of AMP itself. You can still accept financial contributions or monetise your players (in line with the EULA of the respective game servers being used) - but you may not act as a server host, accepting money to host servers and allowing users to access AMP as a means of managing them.
+
 ## Network
 
 The two Network Editions are bulk licencing for enthusiasts and medium/large game server network operators. They have a higher initial limit, and also allow users to create up to 10 game servers instances to which they may give friends or family direct access (So long as they are not being charged for this)

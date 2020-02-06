@@ -8,6 +8,7 @@
 |Enterprise|As-priced|✅|✅|✅|
 |Black|50|✅|✅|❌|
 |Platinum|Unlimited|✅|✅|✅|
+|Developer|N/A|N/A|N/A|N/A|
 
 # About AMP Editions
 
@@ -39,4 +40,8 @@ Black edition is an invitation-only licence. It is functionally the same as AMP 
 
 ## Platinum
 
-Platinum edition is a high cost licence made available by invitation only. It is equivalent to Enterprise Edition but has no monthly cost after the initial membership fee .
+Platinum edition is a high cost licence made available by invitation only. It is equivalent to Enterprise Edition but has no monthly cost after the initial membership fee.
+
+## Developer
+
+Developer licences are added on as a secondary licence to an instance licenced with any other licence type. These licences allow the instance to load and run unsigned modules/plugins during development. These are currently freely available to all users who have any kind of paid AMP licence.

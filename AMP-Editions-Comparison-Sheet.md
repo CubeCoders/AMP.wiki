@@ -36,11 +36,11 @@ Enterprise Edition is for hosting companies who wish to sell Game Servers with A
 
 ## Black
 
-Black edition is an invitation-only licence. It is functionally the same as AMP Network Standard, but does not require an additional developer licence to be added to load unsigned development plugins/modules.
+Black edition is made available by invitation only to existing users who have made significant contributions to the AMP community. It is functionally the same as AMP Network Standard, but does not require an additional developer licence to be added to load unsigned development plugins/modules.
 
 ## Platinum
 
-Platinum edition is a high cost licence made available by invitation only. It is equivalent to Enterprise Edition but has no monthly cost after the initial membership fee.
+Platinum edition is a high cost licence made available by invitation only to existing high-profile users. It is equivalent to Enterprise Edition but has no monthly cost after the initial membership fee.
 
 ## Developer
 

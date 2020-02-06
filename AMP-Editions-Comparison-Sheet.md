@@ -42,7 +42,7 @@ Black edition is made available by invitation only to existing users who have ma
 
 ## Platinum
 
-Platinum edition is a high cost licence made available by invitation only to existing high-profile users. It is equivalent to Enterprise Edition but has no monthly cost after the initial membership fee.
+Platinum edition is a high cost licence made available by invitation only to existing high-usage, high-profile users. It is equivalent to Enterprise Edition but has no monthly cost after the initial membership fee.
 
 ## Developer
 

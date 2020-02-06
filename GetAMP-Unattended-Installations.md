@@ -10,3 +10,4 @@ This is achieved by specifying a number of environment variables that the GetAMP
 |ANSWER_INSTALLJAVA|Set to `y` to specify that you'd like an appropriate Java version to be installed for running Minecraft|
 |ANSWER_INSTALLSRCDSLIBS|Set to `y` to specify that you'd like 32-bit C++ libraries and other dependencies of Source Dedicated Servers to be installed|
 |ANSWER_EMAIL|The email address to be used for LetsEncrypt certificate warnings (Optional)|
+|SKIP_INSTALL|Set to `y` to install the AMP Instance Manager and dependencies, but do not create the ADS instance or set up a reverse proxy. Useful for Docker scripts|

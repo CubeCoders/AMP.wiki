@@ -6,7 +6,7 @@
 |Network Standard|50|✅|✅|❌|
 |Network Premium|Unlimited*|✅|✅|❌|
 |Enterprise|As-priced|✅|✅|✅|
-|Black|50|✅|✅|❌|
+|Black|20|✅|✅|❌|
 |Platinum|Unlimited|✅|✅|✅|
 |Developer|N/A|N/A|N/A|N/A|
 

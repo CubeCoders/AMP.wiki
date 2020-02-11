@@ -1,6 +1,6 @@
 When AMP experiences an error from which it cannot recover and can no longer continue, then if permitted AMP may submit an automated error report to CubeCoders for analysis to help us track down the issue and prevent it from happening in future versions.
 
-In this event, the following data may be securely sent to CubeCoders:
+In this event, the following data may be securely sent to CubeCoders (this is an exhaustive list):
 
 * A unique, random ID for the crash report.
 * The type of Operating System (Windows/Linux).

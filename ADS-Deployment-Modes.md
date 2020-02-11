@@ -16,7 +16,7 @@ Communication between the controller and remote targets/instances is two way, so
 
 # Target
 
-ADS Targets can create and provide information about local instances under the instruction of a remote controller. They are dependent on the target for authentication and management services.
+ADS Targets can create and provide information about local instances under the instruction of a remote controller. They are dependent on the controller they are registered with for authentication and management services.
 
 # Hybrid
 

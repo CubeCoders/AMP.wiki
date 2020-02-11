@@ -19,7 +19,7 @@ FTP.FTPPortNumber=2121
 FTP.FTPIPBinding=0.0.0.0
 ```
 
-**Linux Users: Linux requires root access for ports below 1024**
+**Linux Users: Linux requires root access for ports below 1024. You must change the FTP port to be above this.**
 
 # Securing via TLS
 

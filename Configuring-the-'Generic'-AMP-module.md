@@ -39,7 +39,9 @@ AMP uses regular expressions to match incoming messages. All such expressions mu
 |UseRandomAdminPassword|If set to true, a randomly generated admin password will be used each start, replacing the value in RandomAdminPassword - recommended for insecure protocols|
 |MaxUsers|The maximum number of users supported by the application|
 |AdminMethod|How AMP will interact with the application to provide a console. Must be one of the following:<br/><br/>• STDIO<br/>• SourceRCON<br/>• TelnetRCON<br/>• QuakeRCON<br/>• BattlEyeRCON<br/>• PinballWizard (Application is deaf, dumb and blind)|
-|UpdateSource|How AMP will update the application. Must be one of the following:<br/><br/>• None<br/>• FetchURL - Downloads from a fixed URL set by UpdateSourceData to the RootDir<br/>• CopyFilePath - Copies a file or a directory to the RootDir.<br/>• SteamCMD - Downloads an application whose app ID is set in UpdateSourceData into the RootDir|
+|UpdateSource|How AMP will update the application. Must be one of the following:<br/><br/>• None<br/>• FetchURL - Downloads from a fixed URL set by UpdateSourceData to the RootDir<br/>• CopyFilePath - Copies a file or a directory from UpdateSourceData to the RootDir.<br/>• SteamCMD - Downloads an application whose app ID is set in UpdateSourceData into the RootDir|
+|UpdateSourceData|The data used by the UpdateSource method as described above|
+|UpdateSourceVersion|Additional version information for update sources. Used as the 'beta' tag if the UpdateSource is SteamCMD|
 |SteamUpdateAnonymousLogin|true/false - whether or not the application can be downloaded anonymously when using SteamCMD|
 |UnzipUpdateSource|If the update source is FetchURL or CopyFilePath, AMP will unzip the target file after downloading/copying it|
 |OverwriteExistingFiles|If the update source is FetchURL or CopyFilePath, existing files will be overwritten if this is set to true|

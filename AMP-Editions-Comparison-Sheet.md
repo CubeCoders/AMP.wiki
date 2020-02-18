@@ -1,6 +1,6 @@
 # Feature Comparison
 
-|Edition|Instances per Licence|Friends+Family|Instance Templates|Commercial Usage|Customizable Branding|
+|Edition|Instances per Licence|Friends+Family Hosting|Instance Templates|Commercial Usage|Customizable Branding|
 |-|-|-|-|-|-|
 |Professional|5|❌|❌|❌|❌|
 |Network Standard|50|✅|✅|❌|✅|

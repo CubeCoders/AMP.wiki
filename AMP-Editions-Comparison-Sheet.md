@@ -1,14 +1,14 @@
 # Feature Comparison
 
-|Edition|Instances per Licence|Friends+Family|Instance Templates|Commercial Usage|
+|Edition|Instances per Licence|Friends+Family|Instance Templates|Commercial Usage|Customizable Branding
 |-|-|-|-|-|
-|Professional|5|❌|❌|❌|
-|Network Standard|50|✅|✅|❌|
-|Network Premium|Unlimited*|✅|✅|❌|
-|Enterprise|As-priced|✅|✅|✅|
-|Black|20|✅|✅|❌*|
-|Platinum|Unlimited|✅|✅|✅|
-|Developer|N/A|N/A|N/A|N/A|
+|Professional|5|❌|❌|❌|❌|
+|Network Standard|50|✅|✅|❌|✅|
+|Network Premium|Unlimited*|✅|✅|❌|✅|
+|Enterprise|As-priced|✅|✅|✅|✅|
+|Black|20|✅|✅|❌*|✅|
+|Platinum|Unlimited|✅|✅|✅|✅|
+|Developer|N/A|N/A|N/A|N/A|N/A|
 
 # About AMP Editions
 

@@ -2,30 +2,41 @@ If you need to relocate the AMP datastore, the best way to do this on both platf
 
 ## Linux
 
-**Currently symlinking AMP on Linux only appears to work correctly if the symlinking occurs at the instance directory level, eg `/home/amp/.ampdata/instances/ADS01` or `/home/amp/.ampdata/instances/Minecraft01`. The instructions below reflect that. A possible future update will allow a different location to be specified for the entire datastore.**
+**Starting with AMP v1.9.6.2, you have the option on Linux of symlinking the entire datastore, or instead individual instances.**
 
-1. As root or sudoer, make a new directory (call it whatever you want) for the instance(s) in the new /PATH (eg in `/mnt` or `/srv`, or wherever you want the instance(s) to be moved to) - substitute the full path for '/PATH' in the commands below:
+**Before AMP v1.9.6.2, the only option was to symlink individual instances.**
+
+1. As root or sudoer, make a new directory (call it whatever you want) for the datastore or instance(s) in the new /PATH (eg in `/mnt` or `/srv`, or wherever you want the datastore or instance(s) to be moved to) - substitute the full path for '/PATH' in the commands below:
 ```
-sudo mkdir -p /PATH/ampinstances
-sudo chown amp.amp /PATH/ampinstances
-sudo chmod 775 /PATH/ampinstances
+sudo mkdir -p /PATH/amp
+sudo chown amp.amp /PATH/amp
+sudo chmod 775 /PATH/amp
 ```
 2. Switch to the `amp` user and stop AMP:
 ```
 sudo su -l amp
 ampinstmgr -o
 ```
-3. Then, for each instance that you want to relocate, move the instance directory (referred to as 'INSTANCEXX' below) to the new location, and create a symlink in its place:
+3. Then do *either* of the following:
+
+*Option 1 - If you are using AMP v1.9.6.2 or later and want to move the entire datastore*
 ```
-mv /home/amp/.ampdata/instances/INSTANCEXX /PATH/ampinstances/
-ln -s /PATH/ampinstances/INSTANCEXX /home/amp/.ampdata/instances/
+mv /home/amp/.ampdata /PATH/amp/
+ln -s /PATH/amp/.ampdata /home/amp/
+```
+*Option 2 - If you are using AMP v1.9.6.0 or earlier, or just want to move individual instances*
+
+For each instance that you want to relocate (referred to as 'INSTANCEXX' below):
+```
+mv /home/amp/.ampdata/instances/INSTANCEXX /PATH/amp/
+ln -s /PATH/amp/INSTANCEXX /home/amp/.ampdata/instances/
 ```
 4. Then restart AMP (if you want to start all instances, not just boot-time instances, then use `ampinstmgr -a`):
 ```
 ampinstmgr -b
 exit
 ```
-Note that if an instance is symlinked, and then later deleted through AMP, only the symlink is removed. The actual data directory to which it was symlinked will remain, and needs to be manually deleted.
+Note that if an instance is symlinked using AMP v1.9.6.0 or earlier, and then later deleted through AMP, only the symlink is removed. The actual data directory to which it was symlinked will remain, and needs to be manually deleted.
 
 ## Windows
 

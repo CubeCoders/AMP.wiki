@@ -97,7 +97,7 @@ server {
     server_name EXAMPLE.DOMAIN.COM;
 
     # Replace the below as appropriate according to certificate locations and
-    # whatever SSL settings you want. The below reflects a standard cerbot
+    # whatever SSL settings you want. The below reflects a standard certbot
     # configuration
     ssl_certificate /etc/letsencrypt/live/EXAMPLE.DOMAIN.COM/fullchain.pem;
     ssl_certificate_key /etc/letsencrypt/live/EXAMPLE.DOMAIN.COM/privkey.pem;
@@ -105,7 +105,7 @@ server {
     ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem;
     
     location / {
-        proxy_pass http://localhost:8080;  # Or whatever port ADS is listening on
+        proxy_pass http://localhost:8080;  # Or whatever local IP and port ADS is listening on
         proxy_set_header        Host $host;
         proxy_set_header        X-Real-IP $remote_addr;
         proxy_set_header        X-Forwarded-For $proxy_add_x_forwarded_for;
@@ -118,8 +118,9 @@ server {
         proxy_redirect          off;
         proxy_buffering         off;
         client_max_body_size    10240M;
-        error_page 502 /NotRunning.html;
 
+        # The following five lines will only work if nginx and AMP are on the same host
+        error_page 502 /NotRunning.html;
         location = /NotRunning.html {
             root /opt/cubecoders/amp/shared/WebRoot;
             internal;

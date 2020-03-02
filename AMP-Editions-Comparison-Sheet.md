@@ -1,6 +1,6 @@
 # Feature Comparison
 
-|Edition|Instances Per Licence|Friends+Family Instances|Instance Templates|Commercial Usage|Custom Branding|CI Build Access|
+|Edition|Instances Per Licence|Friends + Family Instances|Instance Templates|Commercial Usage|Custom Branding|CI Build Access|
 |-|-|-|-|-|-|-|
 |Professional|5|❌|❌|❌|❌|❌|
 |Network Standard|50|✅|❌|❌|✅|✅|

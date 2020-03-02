@@ -1,14 +1,15 @@
 # Feature Comparison
 
-|Edition|Instances Per Licence|Friends+Family Instances|Instance Templates|Commercial Usage|Customizable Branding|
-|-|-|-|-|-|-|
-|Professional|5|❌|❌|❌|❌|
-|Network Standard|50|✅|✅|❌|✅|
-|Network Premium|Unlimited*|✅|✅|❌|✅|
-|Enterprise|As-priced|✅|✅|✅|✅|
-|Black|20|✅|✅|❌*|✅|
-|Platinum|Unlimited|✅|✅|✅|✅|
-|Developer|N/A|N/A|N/A|N/A|N/A|
+|Edition|Instances Per Licence|Friends+Family Instances|Instance Templates|Commercial Usage|Customizable Branding|CI Build Access|
+|-|-|-|-|-|-|-|
+|Professional|5|❌|❌|❌|❌|❌|
+|Network Standard|50|✅|✅|❌|✅|✅|
+|Network Premium|Unlimited*|✅|✅|❌|✅|✅|
+|[Patreon](https://patreon.com/cubecoders)|30|❌|✅|❌|✅|✅|
+|Enterprise|As-priced|✅|✅|✅|✅|✅|
+|Black|20|✅|✅|❌*|✅|✅|
+|Platinum|Unlimited|✅|✅|✅|✅|✅|
+|Developer|N/A|N/A|N/A|N/A|N/A|N/A|
 
 # About AMP Editions
 
@@ -23,6 +24,10 @@ The licence for Professional Edition prohibits commercial usage of AMP itself. Y
 The two Network Editions are bulk licencing for enthusiasts and medium/large game server network operators. They have a higher initial limit, and also allow users to create up to 10 game servers instances to which they may give friends or family direct access (So long as they are not being charged for this)
 
 Both network editions expressly prohibit commercial usage of AMP itself. You can still accept financial contributions or monetise your players (in line with the EULA of the respective game servers being used) - but you may not act as a server host, accepting money to host servers and allowing users to access AMP as a means of managing them.
+
+### [Patreon](https://patreon.com/cubecoders)
+
+These licences are issued to backers of our [Patreon campaign](https://patreon.com/cubecoders). They become permanent after 6 months of backing. Functionally they are similar to the Network Editions, but don't include Friends/Family instances. These licences also come with other perks such as the ability to vote in additional votes/polls that determine AMPs future and access backer-only sections of the CubeCoders Discord.
 
 ### Standard
 

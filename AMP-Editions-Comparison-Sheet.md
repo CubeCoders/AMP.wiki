@@ -3,9 +3,9 @@
 |Edition|Instances Per Licence|Friends+Family Instances|Instance Templates|Commercial Usage|Customizable Branding|CI Build Access|
 |-|-|-|-|-|-|-|
 |Professional|5|❌|❌|❌|❌|❌|
-|Network Standard|50|✅|✅|❌|✅|✅|
+|Network Standard|50|✅|❌|❌|✅|✅|
 |Network Premium|Unlimited*|✅|✅|❌|✅|✅|
-|[Patreon](https://patreon.com/cubecoders)|30|❌|✅|❌|✅|✅|
+|[Patreon](https://patreon.com/cubecoders)|30|❌|❌|❌|✅|✅|
 |Enterprise|As-priced|✅|✅|✅|✅|✅|
 |Black|20|✅|✅|❌*|✅|✅|
 |Platinum|Unlimited|✅|✅|✅|✅|✅|

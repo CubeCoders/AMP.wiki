@@ -1,6 +1,6 @@
 # About Passthru Mode
 
-RCON passthru mode allows you to use a standard RCON client in situations where AMP has taken over a servers standard RCON.
+RCON passthru mode allows you to use a standard RCON client with a fixed password in situations where AMP has taken over a servers standard RCON.
 
 AMP takes control over RCON because it is an insecure protocol with no means of tracking which actions were performed by which user. AMPs passthru mode allows you to know which user performed what actions.
 

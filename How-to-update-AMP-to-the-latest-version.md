@@ -15,9 +15,17 @@ On Linux, The AMP instance manager (ampinstmgr) is updated via your distribution
     sudo apt update
     sudo apt upgrade
 
+This will update all packages on your system. If you want to only update AMP then replace the second command with:
+
+    sudo apt upgrade ampinstmgr
+
 ### CentOS/Fedora/Red Hat/rpm-based
 
     sudo yum update
+
+This will update all packages on your system. If you want to only update AMP then run:
+
+    sudo yum update ampinstmgr
 
 # Updating your AMP instances
 

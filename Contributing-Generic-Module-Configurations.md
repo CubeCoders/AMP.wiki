@@ -1,6 +1,6 @@
 Sharing your generic module configurations allows other users to enjoy running the same application within AMP.
 
-We're interested in sharing templates for games or applications for which AMP doesn't already have a dedicated module, or for which no generic template has already been made. For the first 10 accepted templates we're offering up 2 AMP instance as a small reward for those users.
+We're interested in sharing templates for games or applications for which AMP doesn't already have a dedicated module, or for which no generic template has already been made. For the first 10 accepted templates we're offering up 2 AMP instances as a small reward for those users.
 
 If you've produced your own module configuration, you can contribute in one of two ways:
 

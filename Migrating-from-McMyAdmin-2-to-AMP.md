@@ -1,5 +1,7 @@
 While AMP is an entirely different product to McMyAdmin, it does provide an upgrade path for users currently on McMyAdmin 2 who wish to keep up to date. There are a few important differences that users will need to be aware of before migrating. If you are considering moving you should carefully examine this guide before continuing.
 
+For new users, it is *strongly* recommended that you install AMP rather than McMyAdmin.
+
 # Licencing
 
 ## McMyAdmin Personal Users

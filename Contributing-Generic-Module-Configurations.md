@@ -1,5 +1,7 @@
 Sharing your generic module configurations allows other users to enjoy running the same application within AMP.
 
+We're interested in sharing templates for games or applications for which AMP doesn't already have a dedicated module, or for which no generic template has already been made. For the first 10 submitted templates we're offering up 2 AMP instance as a small reward for those users.
+
 If you've produced your own module configuration, you can contribute in one of two ways:
 
 # By pull-request (preferred method)
@@ -9,3 +11,4 @@ To do this, clone the CubeCoders/AMP repository and then check out your clone. O
 # By creating an issue
 
 If you're unfamiliar with Git, you can create an issue containing your configuration as its contents and we will merge in the contents for you after reviewing them.
+

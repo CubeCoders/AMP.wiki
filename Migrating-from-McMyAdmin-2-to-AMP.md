@@ -20,9 +20,8 @@ AMP will accept McMyAdmin 2 Enterprise keys as if they were AMP Enterprise keys 
 
 By and large AMP has fairly modest system requirements similar to McMyAdmin 2, however there are some caveats:
 
- * AMP only runs on 64 bit x86 (AMD/Intel) systems. It has zero support for 32 bit systems.
- * AMP will not run on non-x86 hardware such as ARM based platforms like the Raspberry Pi (however there is a goal to support 64 bit ARM systems)
- * AMP does not support Mac OS. It runs on Windows 2012 R2 or newer, or any reasonably modern Linux distribution (Ubuntu 18.04+, CentOS 7, Debian 8+, etc). The recommended migration path for Mac OS users is to run AMP inside a virtual machine or docker container.
+ * AMP only runs on 64 bit x86 (AMD/Intel) and aarch64 systems. It has zero support for 32 bit systems.
+ * AMP does not support Mac OS or BSD based operating systems. It runs on Windows 2012 R2 or newer, or any reasonably modern Linux distribution (Ubuntu 18.04+, CentOS 7, Debian 8+, etc). The recommended migration path for Mac OS/BSD users is to run AMP inside a virtual machine or docker container.
 
 # Security
 
@@ -42,11 +41,7 @@ If you are migrating from McMyAdmin 2 to AMP for an existing server, it's strong
 
 # Moving your data over
 
-Within AMP there is a file manager. It's more advanced than the one found in McMyAdmin 2 and is capable of moving files around, editing them, and performing archive operations.
-
-The easiest way to move from McMyAdmin 2 to AMP once your Minecraft instance is created is to make a .zip file from your entire Minecraft directory, then drag and drop the zip into the File Manager within AMP, right click it and extract it in place.
-
-Your settings for Minecraft itself will need to be re-applied via AMPs user interface. There is no means at this time to automatically re-import the server.properties file and AMP will overwrite it on start.
+See [How to import an existing Minecraft server into AMP](How-to-import-an-existing-Minecraft-server-into-AMP) - this procedure applies for MCMA2 migrations as well as new installations.
 
 # Server Types
 

@@ -20,7 +20,7 @@ If you've just updated AMP and the web interface no longer works or throws an er
 Enable AMPs 'Debug Logging' mode to obtain additional information about what it's doing to aid in diagnostics.
 In AMPConfig.conf you will find a setting called `Monitoring.LogLevel` - change it's value to `0` to enable debug logging.
 
-With that done, check AMPs most recent log file. Every AMP instance creates a log file as soon as it starts up. This can be found in the AMP_LOGS directory for that specific instance in the datastore. Under Linux the default datastore directory is `/home/amp/.ampdata/Instances`, under Windows you can right click on an instance in the Instance Manager and hit 'browse datastore'. The log files are ordered by date and time, so make sure you're picking the most recent.
+With that done, check AMPs most recent log file. Every AMP instance creates a log file as soon as it starts up. This can be found in the AMP_LOGS directory for that specific instance in the datastore. Under Linux the default datastore directory is `/home/amp/.ampdata/instances`, under Windows you can right click on an instance in the Instance Manager and hit 'browse datastore'. The log files are ordered by date and time, so make sure you're picking the most recent.
 
 Skip to the end of the log file. If AMP knows exactly what went wrong then it'll show you a diagnostics message, explaining what the problem is and possibly how to fix it.
 

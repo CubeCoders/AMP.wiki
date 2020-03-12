@@ -29,4 +29,4 @@ Provider / Referral Link|GetAMP Validated|Resolvable Name|Name Discovery|Friendl
 
 ### What about Provider X?
 
-We will validate GetAMP for any provider upon request, we simply require a set of login details to a typical instance running a stock Debian 10 image, simply contact us via the email address on the cubecoders.com front pag.
+We will validate GetAMP for any provider upon request, we simply require a set of login details to a typical instance running a stock Debian 10 image, simply contact us via the email address on the cubecoders.com front page.

@@ -55,6 +55,7 @@ AMP uses regular expressions to match incoming messages. All such expressions mu
 |UserJoinRegex|A regex that indicates when a user has joined. Must use named capture groups, supplying at a minimum a username. Also accepts a userid and a endpoint.|
 |UserLeaveRegex||
 |UserChatRegex|Regex needs 'username' and 'message' capture groups.|
+|ThrowawayMessageRegex|If matched, lines matching this will simply be disposed of, and will not show up in the console or log.|
 
 ## Meta
 

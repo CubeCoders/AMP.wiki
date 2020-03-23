@@ -79,4 +79,4 @@ The other option is to rebind the Minecraft instance from `127.0.0.1` to `0.0.0.
 
 ## Application instance level
 
-If you create the user at the Minecraft instance level, then you have the two options immediately above (discussed under [Login approach 2](login-approach-2---login-directly-to-the-minecraft-instance)) to allow them to log in (ie provide them a specific URL for the Minecraft instance or rebind the instance).
+If you create the user at the Minecraft instance level, then you have the two options immediately above (discussed under [Login approach 2](Managing-user-permissions-in-AMP/#login-approach-2---login-directly-to-the-minecraft-instance)) to allow them to log in (ie provide them a specific URL for the Minecraft instance or rebind the instance).

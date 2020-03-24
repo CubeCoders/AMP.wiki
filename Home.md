@@ -20,7 +20,7 @@ Configuration
  * [Configuring FTP in AMP](Configuring-FTP-in-AMP) and optionally securing via TLS for FTPS.
  * [Backup Exclusions](Backup-Exclusions) to omit unwanted files or directories from AMP backups.
  * [Configuring the Generic module](Configuring-the-'Generic'-AMP-module) to run applications that AMP does not have specific modules for.
-* [Managing user permissions in AMP](Managing-user-permissions-in-AMP) to control what users can do what things
+* [Managing user permissions in AMP](Managing-user-permissions-in-AMP) to control what users can do
 
 Deployment
 ---

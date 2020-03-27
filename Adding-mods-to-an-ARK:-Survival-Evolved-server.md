@@ -33,7 +33,7 @@ ModIDS=680481868
 
 ## Recommended approach
 
-It appears that the ARK:SE launch parameter option that is meant to automate the process of downloading, installing and updating mods works for Windows servers without significant manual intervention. 
+On Windows servers, the ARK:SE launch parameter option that is meant to automate the process of downloading, installing and updating mods works, without the need for significant manual intervention. 
 
 To use this option:
 1. Add `-automanagedmods` as a Custom Flag for the ARK instance under Configuration->Server.

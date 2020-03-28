@@ -25,7 +25,7 @@ To use this option:
 ```
 INSTANCE=ARK01  # Replace ARK01 with your ARK instance name
 ln -s ~/.ampdata/instances/${INSTANCE}/arkSE/ ~/.ampdata/instances/${INSTANCE}/arkSE/376030/Engine/Binaries/ThirdParty/SteamCMD/Linux
-ln -s ~/Steam/steamapps/ ~/.ampdata/instances/${INSTANCE}/arkSE/376030/Engine/Binaries/ThirdParty/SteamCMD/Linux/steamapps
+ln -s ~/Steam/steamapps/ ~/.ampdata/instances/${INSTANCE}/arkSE/steamapps
 ```
 2. Add `-automanagedmods` as a Custom Flag for the ARK instance under Configuration->Server.
 3. In `arkSE/376030/ShooterGame/Saved/Config/LinuxServer/Game.ini`,* add a `[ModInstaller]` section with each mod listed on a separate line, for example:

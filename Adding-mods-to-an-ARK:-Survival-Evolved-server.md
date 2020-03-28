@@ -32,7 +32,7 @@ ln -s ~/Steam/steamapps/ ~/.ampdata/instances/${INSTANCE}/arkSE/376030/Engine/Bi
 ModIDS=731604991
 ModIDS=680481868
 ```
-4. Follow Step 3 in the "Recommended approach" above to activate the mods for the server.
+4. Follow Step 3 in the "Manual upload approach" above to activate the mods for the server.
 
 # Windows
 

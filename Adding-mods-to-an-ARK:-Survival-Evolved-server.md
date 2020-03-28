@@ -12,7 +12,9 @@ As a result, to manually upload mods to an ARK:SE server on Linux:
 2. Upload the resulting mod directory and associated `.mod` file to the server. Place them in the `arkSE/376030/ShooterGame/Content/Mods` directory.
 3. To activate the mod for the server, either:
 * add `GameModIDs` as a Custom Setting key for the ARK instance under Configuration->Server, with the number of the mod as the value. You need a separate entry for each mod; or
-* add `ActiveMods=` with comma-separated numbers for the mods in `arkSE/376030/ShooterGame/Saved/Config/LinuxServer/GameUserSettings.ini`, in the `[ServerSettings]` section. For example, `ActiveMods=731604991,680481868`
+* add `ActiveMods=` with comma-separated numbers for the mods in `arkSE/376030/ShooterGame/Saved/Config/LinuxServer/GameUserSettings.ini`,* in the `[ServerSettings]` section. For example, `ActiveMods=731604991,680481868`
+
+\* Note this file is only generated after the server is started for the first time
 
 ## Automatic download approach
 
@@ -26,13 +28,15 @@ ln -s ~/.ampdata/instances/${INSTANCE}/arkSE/ ~/.ampdata/instances/${INSTANCE}/a
 ln -s ~/Steam/steamapps/ ~/.ampdata/instances/${INSTANCE}/arkSE/376030/Engine/Binaries/ThirdParty/SteamCMD/Linux/steamapps
 ```
 2. Add `-automanagedmods` as a Custom Flag for the ARK instance under Configuration->Server.
-3. In `arkSE/376030/ShooterGame/Saved/Config/LinuxServer/Game.ini` add a `[ModInstaller]` section with each mod listed on a separate line, for example:
+3. In `arkSE/376030/ShooterGame/Saved/Config/LinuxServer/Game.ini` * add a `[ModInstaller]` section with each mod listed on a separate line, for example:
 ```
 [ModInstaller]
 ModIDS=731604991
 ModIDS=680481868
 ```
 4. Follow Step 3 in the "Manual upload approach" above to activate the mods for the server.
+
+\* Note this file is only generated after the server is started for the first time
 
 # Windows
 
@@ -42,7 +46,7 @@ On Windows servers, the ARK:SE launch parameter option that is meant to automate
 
 To use this option:
 1. Add `-automanagedmods` as a Custom Flag for the ARK instance under Configuration->Server.
-2. In `arkSE\376030\ShooterGame\Saved\Config\WindowsServer\Game.ini` add a `[ModInstaller]` section with each mod listed on a separate line, for example:
+2. In `arkSE\376030\ShooterGame\Saved\Config\WindowsServer\Game.ini` * add a `[ModInstaller]` section with each mod listed on a separate line, for example:
 ```
 [ModInstaller]
 ModIDS=731604991
@@ -50,7 +54,9 @@ ModIDS=680481868
 ```
 3. To activate the mod for the server, either:
 * add `GameModIDs` as a Custom Setting key for the ARK instance under Configuration->Server, with the number of the mod as the value. You need a separate entry for each mod; or
-* add `ActiveMods=` with comma-separated numbers for the mods in `arkSE\376030\ShooterGame\Saved\Config\WindowsServer\GameUserSettings.ini`, in the `[ServerSettings]` section. For example, `ActiveMods=731604991,680481868`
+* add `ActiveMods=` with comma-separated numbers for the mods in `arkSE\376030\ShooterGame\Saved\Config\WindowsServer\GameUserSettings.ini`,* in the `[ServerSettings]` section. For example, `ActiveMods=731604991,680481868`
+
+\* Note this file is only generated after the server is started for the first time
 
 ## Alternative approach
 

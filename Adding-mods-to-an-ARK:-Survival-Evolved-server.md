@@ -28,7 +28,7 @@ ln -s ~/.ampdata/instances/${INSTANCE}/arkSE/ ~/.ampdata/instances/${INSTANCE}/a
 ln -s ~/Steam/steamapps/ ~/.ampdata/instances/${INSTANCE}/arkSE/376030/Engine/Binaries/ThirdParty/SteamCMD/Linux/steamapps
 ```
 2. Add `-automanagedmods` as a Custom Flag for the ARK instance under Configuration->Server.
-3. In `arkSE/376030/ShooterGame/Saved/Config/LinuxServer/Game.ini` * add a `[ModInstaller]` section with each mod listed on a separate line, for example:
+3. In `arkSE/376030/ShooterGame/Saved/Config/LinuxServer/Game.ini`,* add a `[ModInstaller]` section with each mod listed on a separate line, for example:
 ```
 [ModInstaller]
 ModIDS=731604991
@@ -46,7 +46,7 @@ On Windows servers, the ARK:SE launch parameter option that is meant to automate
 
 To use this option:
 1. Add `-automanagedmods` as a Custom Flag for the ARK instance under Configuration->Server.
-2. In `arkSE\376030\ShooterGame\Saved\Config\WindowsServer\Game.ini` * add a `[ModInstaller]` section with each mod listed on a separate line, for example:
+2. In `arkSE\376030\ShooterGame\Saved\Config\WindowsServer\Game.ini`,* add a `[ModInstaller]` section with each mod listed on a separate line, for example:
 ```
 [ModInstaller]
 ModIDS=731604991

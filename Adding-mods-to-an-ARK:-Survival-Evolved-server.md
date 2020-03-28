@@ -2,11 +2,11 @@
 
 Currently some manual intervention is required to install mods on ARK:SE servers on Linux.
 
-## Recommended approach
+## Manual upload approach
 
-While it is possible to download Steam workshop items, including mods, on Linux servers via AMP, steamcmd does not install them in the correct directory, and therefore they need to be manually moved. In addition, in the case of ARK:SE servers, the required `.mod` file is not created at all.
+While it is possible to download Steam workshop items, including mods, on Linux servers via AMP (via Configuration->Steam Workshop), steamcmd does not install them in the correct directory, and therefore they need to be manually moved. In addition, in the case of ARK:SE servers, the required `.mod` file is not created at all when this method is used.
 
-As a result, currently the recommended method to add mods to an ARK:SE server on Linux is as follows:
+As a result, to manually upload mods to an ARK:SE server on Linux:
 
 1. Install the mod on your client and run the client. 
 2. Upload the resulting mod directory and associated `.mod` file to the server. Place them in the `arkSE/376030/ShooterGame/Content/Mods` directory.
@@ -14,12 +14,17 @@ As a result, currently the recommended method to add mods to an ARK:SE server on
 * add `GameModIDs` as a Custom Setting key for the ARK instance under Configuration->Server, with the number of the mod as the value. You need a separate entry for each mod; or
 * add `ActiveMods=` with comma-separated numbers for the mods in `arkSE/376030/ShooterGame/Saved/Config/LinuxServer/GameUserSettings.ini`, in the `[ServerSettings]` section. For example, `ActiveMods=731604991,680481868`
 
-## Alternative approach
+## Automatic download approach
 
-ARK:SE comes with a launch parameter option that is meant to automate the process of downloading, installing and updating mods. Unfortunately it does not work on Linux systems without significant manual intervention.
+ARK:SE comes with a launch parameter option that is meant to automate the process of downloading, installing and updating mods. Unfortunately it does not work on Linux systems without manual intervention.
 
 To use this option:
-1. Follow the steps outlined at https://ark.gamepedia.com/Talk:244.3.
+1. Run the following commands as the `amp` user:
+```
+INSTANCE=ARK01  # Replace ARK01 with your ARK instance name
+ln -s ~/.ampdata/instances/${INSTANCE}/arkSE/ ~/.ampdata/instances/${INSTANCE}/arkSE/376030/Engine/Binaries/ThirdParty/SteamCMD/Linux
+ln -s ~/Steam/steamapps/ ~/.ampdata/instances/${INSTANCE}/arkSE/376030/Engine/Binaries/ThirdParty/SteamCMD/Linux/steamapps
+```
 2. Add `-automanagedmods` as a Custom Flag for the ARK instance under Configuration->Server.
 3. In `arkSE/376030/ShooterGame/Saved/Config/LinuxServer/Game.ini` add a `[ModInstaller]` section with each mod listed on a separate line, for example:
 ```
@@ -33,7 +38,7 @@ ModIDS=680481868
 
 ## Recommended approach
 
-On Windows servers, the ARK:SE launch parameter option that is meant to automate the process of downloading, installing and updating mods works, without the need for significant manual intervention. 
+On Windows servers, the ARK:SE launch parameter option that is meant to automate the process of downloading, installing and updating mods works, without the need for manual intervention. 
 
 To use this option:
 1. Add `-automanagedmods` as a Custom Flag for the ARK instance under Configuration->Server.

@@ -25,10 +25,6 @@ The two Network Editions are bulk licencing for enthusiasts and medium/large gam
 
 Both network editions expressly prohibit commercial usage of AMP itself. You can still accept financial contributions or monetise your players (in line with the EULA of the respective game servers being used) - but you may not act as a server host, accepting money to host servers and allowing users to access AMP as a means of managing them.
 
-### [Patreon](https://patreon.com/cubecoders)
-
-These licences are issued to backers of our [Patreon campaign](https://patreon.com/cubecoders). They become permanent after 6 months of backing. Functionally they are similar to the Network Editions, but don't include Friends/Family instances. These licences also come with other perks such as the ability to vote in additional votes/polls that determine AMPs future and access backer-only sections of the CubeCoders Discord.
-
 ### Standard
 
 Network Standard Licences have a 50 instance limit, and are a one-time cost. Like AMP Professional, these licences can be stacked - however we may impose a limit on how many may be purchased by a single person.
@@ -36,6 +32,10 @@ Network Standard Licences have a 50 instance limit, and are a one-time cost. Lik
 ### Premium
 
 Premium Licences require an ongoing monthly subscription and remain valid only so long as that subscription is paid up (with a small grace period to allow for billing issues/delays to be resolved). These licences are technically unlimited in how many instances may be created, *however they ship with a 50 instance limit as standard. This can be increased on-demand by contacting CubeCoders. The limitation and requirement for contact is to help protect against licence abuse and to discourage attempts to use it commercially against the licence terms.
+
+## [Patreon](https://patreon.com/cubecoders)
+
+These licences are issued to backers of our [Patreon campaign](https://patreon.com/cubecoders). They become permanent after 6 months of backing. Functionally they are similar to the Network Editions, but don't include Friends/Family instances. These licences also come with other perks such as the ability to vote in additional votes/polls that determine AMPs future and access backer-only sections of the CubeCoders Discord.
 
 ## Enterprise
 

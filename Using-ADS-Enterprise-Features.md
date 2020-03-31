@@ -2,7 +2,7 @@
 
 When running in Enterprise Mode, the following requirements apply:
 
- * AMP must be served over HTTPS, either using the internal implementation or using a reverse proxy.
+ * AMP must be [served over HTTPS](Setting-up-secure-HTTP-with-AMP), either using a reverse proxy (recommended, supports LetsEncrypt) or with the internal implementation (PFX certificate required)
  * On Linux systems, [hidepid](Configuring-'hidepid'-for-Linux-systems) must be configured. Without it AMP will not create instances.
 
 # Activating ADS

@@ -4,12 +4,15 @@ When running in Enterprise Mode, the following requirements apply:
 
  * AMP must be [served over HTTPS](Setting-up-secure-HTTP-with-AMP), either using a reverse proxy (recommended, supports LetsEncrypt) or with the internal implementation (PFX certificate required)
  * On Linux systems, [hidepid](Configuring-'hidepid'-for-Linux-systems) must be configured. Without it AMP will not create instances.
- * Using 'Docker' mode is recommended. Optionally using Traefik mode allows each instance to be accessible from their own subdomain (instancename.mydomain.com)
  * Official support is only offered (initially) for running Enterprise Edition on Ubuntu 18.04+ or Debian 8+ - support for other distributions and operating systems will follow.
+
+Additionally the following changes are recommended:
+
+ * Using 'Docker' mode is recommended. Optionally using Traefik mode allows each instance to be accessible from their own subdomain (instancename.mydomain.com)
 
 # Activating ADS
 
-By default ADS can't be activated, and won't accept a key. To enable AMPs Enterprise features you need to set it up to allow activation, then activate it with your key.
+By default ADS can't be activated, and won't accept a key. To enable AMPs Enterprise features you need to set it up to allow activation, then activate it with your key. This will cause ADS to consume an activation same as an application instance.
 
 At time of writing, an AMP Patreon Edition licence can be used to unlock the Enterprise features for testing - but **this does not entitle you to use AMP commercially.**
 

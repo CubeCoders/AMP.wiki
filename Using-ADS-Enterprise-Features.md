@@ -11,7 +11,7 @@ By default ADS can't be activated, and won't accept a key. To enable AMPs Enterp
 
 At time of writing, an AMP Patreon Edition licence can be used to unlock the Enterprise features for testing - but **this does not entitle you to use AMP commercially.**
 
-Run the following commands:
+Run the following commands (Applies on any platform):
 
 ```bash
 ampinstmgr reconfigure ADS01 +Core.AMP.RequireActivation True

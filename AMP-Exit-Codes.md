@@ -17,3 +17,4 @@
 |146|Mandatory Update|
 |256|Restart Requested|
 |2457|Emergency Shutdown|
+|65537|Insufficient Arguments|

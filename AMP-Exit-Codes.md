@@ -12,6 +12,7 @@
 |65|Missing Prerequisite|
 |80|Cannot run as root/admin|
 |81|Root/admin required|
+|85|User identity mismatch|
 |144|Update Requested|
 |146|Mandatory Update|
 |256|Restart Requested|

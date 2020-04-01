@@ -67,11 +67,11 @@ This approach could be desired, for example, if the user is intended to manage s
 
 **At the ADS level**, at a minimum you need to allow the role to 'manage' the Minecraft instance - you can find this under the All Instances list.
 
-Then, **at the Minecraft instance level**, give the role the other desired permissions. *Do this by 'managing' the Minecraft instance as an admin, and then setting the role permissions for the user in the Configuration menu that appears in that instance's web panel.*
+Then, **at the Minecraft instance level**, give the role the other desired permissions. *Do this by 'managing' the Minecraft instance as an admin, and then setting the role permissions in the Configuration menu that appears in that instance's web panel.*
 
 ### Login approach 2 - Login directly to the Minecraft instance
 
-Under this approach, you just need to give the role permissions **at the Minecraft instance level**. *Do this by 'managing' the Minecraft instance as an admin, and then setting the role permissions for the user in the Configuration menu that appears in that instance's web panel.*
+Under this approach, you just need to give the role permissions **at the Minecraft instance level**. *Do this by 'managing' the Minecraft instance as an admin, and then setting the role permissions in the Configuration menu that appears in that instance's web panel.*
 
 Then, to allow the user to log in, you have two options. The easiest option is to provide the user with a specific URL for that instance. You can get this URL by right clicking on the instance, and selecting 'Manage in a new tab'. You will see in the new tab's broswer bar the URL for your AMP installation, followed by `/?instance=xxxxxxx` (with `xxxxxxx` being a sequence of numbers and letters). This is the URL for the Minecraft instance. The user can use that URL to log in.
 

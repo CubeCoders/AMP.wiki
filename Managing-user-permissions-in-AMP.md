@@ -13,7 +13,7 @@ Users and roles created at the ADS level are available to be configured at the A
 
 Users and roles created at a particular application instance level can only be configured at that level.
 
-Users are managed under the Configuration -> User Management submenu, and roles are managed under the Configuration -> Role Management submenu.
+Users are managed under the Configuration -> User Management submenu, and roles are managed under the Configuration -> Role Management submenu. These submenus appear at both the ADS level (main AMP panel showing all instances) and at each individual instance level (AMP panel that is reached by 'managing' the instance).
 
 Logically, the types of permissions available to be configured depend on the level being configured.
 
@@ -21,7 +21,7 @@ At the ADS level, the permissions cover those things that can be done at that le
 
 At a particular application instance level, the permissions relate to the things that can be done at that level. This includes, for example, stopping and starting the application (eg Minecraft), scheduling tasks that affect the application, backing up the application, and so on.
 
-This means that, depending on what a particular user should be able to do, configuration may be required at both the ADS level and the application instance level.
+This means that, depending on what a particular user should be able to do, configuration may be required at **both** the ADS level and the application instance level.
 
 # Default user and role
 
@@ -57,7 +57,7 @@ You have a two main options:
 
 2. You can create that user and role only at the Minecraft instance level. This would then allow that user and role only to be used for that Minecraft instance - no other instance.
 
-## ADS level
+## User created at ADS level
 
 If you create the user at the ADS level, you have a couple of options for how that user logs in to AMP:
 
@@ -65,18 +65,18 @@ If you create the user at the ADS level, you have a couple of options for how th
 
 This approach could be desired, for example, if the user is intended to manage several instances, or if you want the user to be able to do other things at the ADS level (such as upgrade or restart instances).
 
-At a minimum you need to allow the role to 'manage' the Minecraft instance - you can find this under the All Instances list.
+**At the ADS level**, at a minimum you need to allow the role to 'manage' the Minecraft instance - you can find this under the All Instances list.
 
-Then give the role the other desired permissions at the Minecraft instance level.
+Then, **at the Minecraft instance level**, give the role the other desired permissions. *Do this by 'managing' the Minecraft instance as an admin, and then setting the role permissions for the user in the Configuration menu that appears in that instance's web panel.*
 
 ### Login approach 2 - Login directly to the Minecraft instance
 
-Under this approach, you just need to give the role permissions at the Minecraft instance level.
+Under this approach, you just need to give the role permissions **at the Minecraft instance level**. *Do this by 'managing' the Minecraft instance as an admin, and then setting the role permissions for the user in the Configuration menu that appears in that instance's web panel.*
 
 Then, to allow the user to log in, you have two options. The easiest option is to provide the user with a specific URL for that instance. You can get this URL by right clicking on the instance, and selecting 'Manage in a new tab'. You will see in the new tab's broswer bar the URL for your AMP installation, followed by `/?instance=xxxxxxx` (with `xxxxxxx` being a sequence of numbers and letters). This is the URL for the Minecraft instance. The user can use that URL to log in.
 
 The other option is to rebind the Minecraft instance from `127.0.0.1` to `0.0.0.0`, using the command `ampinstmgr rebind`. This will allow the instance to be reached on the IP of the machine running AMP and the specific port of the Minecraft instance (eg 8081).
 
-## Application instance level
+## User created at application instance level
 
 If you create the user at the Minecraft instance level, then you have the two options immediately above (discussed under [Login approach 2](Managing-user-permissions-in-AMP/#login-approach-2---login-directly-to-the-minecraft-instance)) to allow them to log in (ie provide them a specific URL for the Minecraft instance or rebind the instance).

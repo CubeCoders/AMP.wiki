@@ -3,6 +3,7 @@
 When running in Enterprise Mode, the following requirements apply:
 
  * AMP must be [served over HTTPS](Setting-up-secure-HTTP-with-AMP), either using a reverse proxy (recommended, supports LetsEncrypt) or with the internal implementation (PFX certificate required)
+ * If FTP is enabled, it must be configured with a PFX certificate to enable FTPS.
  * On Linux systems, [hidepid](Configuring-'hidepid'-for-Linux-systems) must be configured. Without it AMP will not create instances.
  * Official support is only offered (initially) for running Enterprise Edition on Ubuntu 18.04+ or Debian 8+ - support for other distributions and operating systems will follow.
 

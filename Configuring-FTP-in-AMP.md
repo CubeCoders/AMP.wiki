@@ -19,6 +19,8 @@ FTP.FTPPortNumber=2121
 FTP.FTPIPBinding=0.0.0.0
 ```
 
+By default AMP allows for 16 FTP clients, you will need to allow port 2121 through your firewall as well as the 16 ports immediately above that (2121 thru 2138)
+
 **Linux Users: Linux requires root access for ports below 1024. You must change the FTP port to be above this.**
 
 # Securing via TLS

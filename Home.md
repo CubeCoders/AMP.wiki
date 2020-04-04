@@ -21,6 +21,7 @@ Configuration
  * [Backup Exclusions](Backup-Exclusions) to omit unwanted files or directories from AMP backups.
  * [Configuring the Generic module](Configuring-the-'Generic'-AMP-module) to run applications that AMP does not have specific modules for.
 * [Managing user permissions in AMP](Managing-user-permissions-in-AMP) to control what users can do
+* [Reconfiguring the Auth Server URL](Reconfiguring-the-Auth-Server-URL)
 
 Deployment
 ---

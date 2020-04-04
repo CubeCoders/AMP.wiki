@@ -14,13 +14,13 @@ To change one instance's configuration on the command line, use the following as
 ```
 ampinstmgr reconfigure INSTANCENAME +Core.Login.AuthServerURL http://ADS_IP:ADS_PORT
 ```
-Substitute the relevant INSTANCENAME, ADS_IP and ADS_PORT as appropriate. For Standalone instances, and for local instances on a Hybrid installation, use `localhost` as the ADS_IP. If you are using AMP's internal HTTPS (rather than HTTPS through a reverse proxy), the URL should be `https://ADS_DOMAIN:ADS_PORT` (substituting ADS_DOMAIN and ADS_PORT as appropriate).
+Substitute the relevant INSTANCENAME, ADS_IP and ADS_PORT as appropriate. For Standalone instances, and for local instances on a Hybrid installation, use `localhost` as the ADS_IP (except if those instances are in Docker). If you are using AMP's internal HTTPS (rather than HTTPS through a reverse proxy), the URL should be `https://ADS_DOMAIN:ADS_PORT` (substituting ADS_DOMAIN and ADS_PORT as appropriate).
 
 To change multiple instances at once on the command line, use the following as the relevant AMP user (eg `amp` on Linux or `AMP` on Windows):
 ```
 ampinstmgr reconfiguremultiple * +Core.Login.AuthServerURL http://ADS_IP:ADS_PORT
 ```
-Substitute the relevant INSTANCENAME, ADS_IP and ADS_PORT as appropriate. Again, for Standalone instances, and for local instances on a Hybrid installation, use `localhost` as the ADS_IP. If you are using AMP's internal HTTPS (rather than HTTPS through a reverse proxy), the URL should be `https://ADS_DOMAIN:ADS_PORT` (substituting ADS_DOMAIN and ADS_PORT as appropriate).
+Substitute the relevant INSTANCENAME, ADS_IP and ADS_PORT as appropriate. Again, for Standalone instances, and for local instances on a Hybrid installation, use `localhost` as the ADS_IP (except if those instances are in Docker). If you are using AMP's internal HTTPS (rather than HTTPS through a reverse proxy), the URL should be `https://ADS_DOMAIN:ADS_PORT` (substituting ADS_DOMAIN and ADS_PORT as appropriate).
 
 ## Updating new instances
 

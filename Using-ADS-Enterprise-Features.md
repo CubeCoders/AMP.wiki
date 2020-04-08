@@ -9,7 +9,7 @@ When running in Enterprise Mode, the following requirements apply:
 
 Additionally the following changes are recommended:
 
- * Using 'Docker' mode is recommended. Optionally using Traefik mode allows each instance to be accessible from their own subdomain (instancename.mydomain.com)
+<!-- * Using 'Docker' mode is recommended. Optionally using Traefik mode allows each instance to be accessible from their own subdomain (instancename.mydomain.com) -->
  * New instances should be bound to 0.0.0.0 (or an explicit IP) rather than localhost if you want to allow users to access their instances directly instead of logging in via ADS.
  * Your auth server URL should be a fully-qualified URL as HTTPS is mandatory for the auth server URL in Enterprise mode.
 

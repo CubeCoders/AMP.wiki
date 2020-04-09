@@ -125,6 +125,10 @@ server {
             root /opt/cubecoders/amp/shared/WebRoot;
             internal;
         }
+
+        location /shared/ {
+            alias /opt/cubecoders/amp/shared/WebRoot/;
+        }
     }
 }
 ```

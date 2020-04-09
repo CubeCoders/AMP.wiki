@@ -36,6 +36,7 @@ Using AMP
  * [Why am I being asked for Steam login details](Why-is-AMP-asking-for-my-Steam-login-details%3F) when I install/update some applications?
  * [Using RCON Passthru Mode](Using-RCON-Passthru-mode-to-access-RCON-with-a-static-password) to access a servers RCON with a constant password safely.
  * [Using ADS Enterprise Features](Using-ADS-Enterprise-Features) for commercial deployments.
+ * [How to reset your AMP login details](How-to-reset-your-AMP-login-details) if you lose or forget them.
 
 Troubleshooting
 ---

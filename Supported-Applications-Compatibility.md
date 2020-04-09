@@ -1,6 +1,12 @@
+# Using the Generic Module
+
+Using the [Generic Module](Configuring-the-'Generic'-AMP-module), AMP can be configured to run any application. It's able to handle connecting via RCON or using other admin methods to give you access to the console, track when players join/leave and handle updates and crash recovery.
+
 # Applications with dedicated modules
 
-List of applications/games supported by AMP and their support on each platform.
+Dedicated modules allow applications to have additional functionality, for example the Minecraft module has extra features for managing installed plugins.
+
+## List of applications/games supported by AMP and their support on each platform.
 
 |Application|Windows|Linux|Notes|
 |:------|:-----|:-----|:-----|

@@ -119,7 +119,7 @@ server {
         proxy_buffering         off;
         client_max_body_size    10240M;
 
-        # The following five lines will only work if nginx and AMP are on the same host
+        # The following nine lines will only work if nginx and AMP are on the same host
         error_page 502 /NotRunning.html;
         location = /NotRunning.html {
             root /opt/cubecoders/amp/shared/WebRoot;

@@ -1,0 +1,1 @@
+It's a Shitty Software Dont Buy It

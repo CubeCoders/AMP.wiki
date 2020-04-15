@@ -7,7 +7,7 @@ If the IP or port of the Auth Server ADS is changed (eg if the ADS's port is cha
 ## Updating existing instances
 
 The configuration of existing instances can be updated either:
-* manually by editing `instances.json` and `AMPConfig.conf` for each instance; or
+* manually by editing `instances.json` and each instance's `AMPConfig.conf`; or
 * preferably, by using the command line (in the case of Docker instances, manual updating may be required, particularly if you are not using host networking). You can use the command line to update instances individually, or all at once.
 
 ### Updating an individual instance

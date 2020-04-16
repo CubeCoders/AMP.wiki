@@ -69,6 +69,10 @@ This approach could be desired, for example, if the user is intended to manage s
 
 Then, **at the Minecraft instance level**, give the role the other desired permissions. *Do this by 'managing' the Minecraft instance as an admin, and then setting the role permissions in the Configuration menu that appears in that instance's web panel.*
 
+The user will then be able to log in through the main ADS page and manage the Minecraft instance from there.
+
+You also have the two options immediately below (discussed under [Login approach 2](Managing-user-permissions-in-AMP/#login-approach-2---login-directly-to-the-minecraft-instance)) to allow them to log into the instance directly (ie provide them a specific URL for the Minecraft instance or rebind the instance).
+
 ### Login approach 2 - Login directly to the Minecraft instance
 
 Under this approach, you just need to give the role permissions **at the Minecraft instance level**. *Do this by 'managing' the Minecraft instance as an admin, and then setting the role permissions in the Configuration menu that appears in that instance's web panel.*

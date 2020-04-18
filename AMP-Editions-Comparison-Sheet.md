@@ -3,7 +3,7 @@
 |Edition|Instances Per Licence|Friends & Family Instances|Instance Templates|Commercial Usage|Custom Branding|[CI Build](AMP-Release-Streams) Access|
 |-|-|-|-|-|-|-|
 |Professional|5|❌|❌|❌|❌|❌|
-|Network Standard|50|✅|❌|❌|✅|✅|
+|Network Standard|50|✅|❌|❌|✅|❌|
 |Network Premium|Unlimited*|✅|✅|❌|✅|✅|
 |[Patreon](https://patreon.com/cubecoders)|30|❌|❌|❌|✅|✅|
 |Enterprise|As-priced|✅|✅|✅|✅|✅|

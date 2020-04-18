@@ -4,7 +4,7 @@ There are a number of methods that can be used to set up secure HTTP (HTTPS) wit
 
 # Reverse proxy via nginx (Recommended, Linux only)
 
-If you use the default GetAMP.sh setup script, this is handled for you automatically. If you need to do this after the fact, then you simply run the following as root:
+If you use the default GetAMP.sh setup script, this is handled for you automatically if you select the option to set up HTTPS when running that script. If you need to do this after the fact, then you simply run the following as root:
 
 ```
 ampinstmgr setupnginx my.domain.com 8080

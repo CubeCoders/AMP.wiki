@@ -1,3 +1,5 @@
+### _This page was contributed by a member of the AMP community_
+
 # Overview
 
 AMP has a well-developed permissions system that allows fine-grained control of what different users can do in AMP.

@@ -1,3 +1,5 @@
+### _This page was contributed by a member of the AMP community_
+
 # Linux
 
 Currently some manual intervention is required to install mods on ARK:SE servers on Linux.

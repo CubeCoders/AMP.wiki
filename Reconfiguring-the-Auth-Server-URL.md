@@ -14,7 +14,7 @@ The configuration of existing instances can be updated either:
 
 The following commands should be run as the relevant AMP user, eg `amp` on Linux or `AMP` on Windows.
 
-To change one instance's configuration on the command line, first stop ADS and the relevant instance (using `ampinstmgr stop INSTANCENAME`, substituting INSTANCENAME with `ADS01` or the instance’s name as appropriate). Then use the following:
+To change one instance's configuration on the command line, first stop ADS and the relevant instance (using `ampinstmgr stop ADS` and `ampinstmgr stop INSTANCENAME`, substituting INSTANCENAME as appropriate). Then use the following:
 ```
 ampinstmgr reconfigure INSTANCENAME +Core.Login.AuthServerURL http://ADS_IP:ADS_PORT
 ```

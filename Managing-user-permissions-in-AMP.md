@@ -25,6 +25,8 @@ At a particular application instance level, the permissions relate to the things
 
 This means that, depending on what a particular user should be able to do, configuration may be required at **both** the ADS level and the application instance level.
 
+See the [example below](Managing-user-permissions-in-AMP#example---configure-a-user-to-manage-an-application-instance) for an example of giving a user permissions for a particular application instance.
+
 # Default user and role
 
 By default, AMP creates a user (usually called `admin`) that is assigned the role of Super Admins. This user can control everything in AMP, at both the ADS level and each other instance level.

@@ -1,3 +1,5 @@
+### _This page was contributed by a member of the AMP community_
+
 On a standard AMP installation, there is one ADS instance that is the "Auth Server" - that is, it provides login authentication for all managed instances, both local and remote.
 
 On a Standalone installation, that is the local ADS instance. On a Target installation, that is the Controller ADS.

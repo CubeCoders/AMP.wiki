@@ -6,24 +6,24 @@ Note that like the file manager, there's no fine-grain permissions yet - so user
 
 # Basic Setup
 
-To enable it, stop the instance you want to be able to connect to, and edit your `FileManager.kvp` file.
+To enable it, stop the instance you want to be able to connect to, and edit your `FileManagerPlugin.kvp` file (on AMP versions before 1.9.9.0 it was called `FileManager.kvp`).
 
-Add the following line:
+Modify (or if needed add) the following line to read:
 
 ```
-FTP.FTPEnabled=true
+FTP.FTPEnabled=True
 ```
 
-You can also change the IP/port binding by adding:
+You can also change the IP/port binding by modifying (or if needed adding) the following lines:
 
 ```
 FTP.FTPPortNumber=2121
 FTP.FTPIPBinding=0.0.0.0
 ```
 
-By default AMP allows for 16 FTP clients, you will need to allow port 2121 through your firewall as well as the 16 ports immediately above that (2121 thru 2138)
+By default AMP allows for 16 FTP clients, you will need to allow port 2121 through your firewall as well as the 16 ports immediately above that (2121 thru 2137).
 
-**Linux Users: Linux requires root access for ports below 1024. You must change the FTP port to be above this. You cannot use the default FTP port of 21.**
+**Linux Users: Linux requires root access for ports below 1024. You must ensure the FTP port is above this. You cannot use the standard FTP port of 21.**
 
 # Securing via TLS
 
@@ -31,21 +31,21 @@ By default AMP allows for 16 FTP clients, you will need to allow port 2121 throu
 
 ## Linux
 
-AMP requires a certificate in PFX format with a passphrase. You can use `ampinstmgr convertcertificate` to convert a standard .cert + .key file pair into a PFX on Linux systems. If you're running on Linux and use letsencrypt you can convert your existing keypair and use this with FTP.
+AMP requires a certificate in PFX format with a passphrase. You can use `ampinstmgr convertcertificate` to convert a standard .cert + .key file pair into a PFX on Linux systems. If you're running on Linux and use Let's Encrypt you can convert your existing keypair and use this with FTP.
 
-Once you've obtained a PFX certificate, you should add the following lines to your `FileManager.kvp`
+Once you've obtained a PFX certificate, modify (or if needed add) the following lines to your `FileManagerPlugin.kvp` file (`FileManager.kvp` on AMP versions before 1.9.9.0):
 
 ```
-FTP.UseTLS=true
+FTP.UseTLS=True
 FTP.FTPSCertificatePath=/path/to/some/pfx/file.pfx
 FTP.FTPSCertificatePassword=y0urc0mplexpa5$word
 ```
 
 ## Windows
 
-Install the certificate to your system into the local machine store, and then view the certificate to get its serial number. Once you've done this add the following lines to your `FileManager.kvp` file.
+Install the certificate to your system into the local machine store, and then view the certificate to get its serial number. Once you've done this modify (or if needed add) the following lines to your `FileManagerPlugin.kvp` file (`FileManager.kvp` on AMP versions before 1.9.9.0):
 
 ```
-FTP.UseTLS=true
+FTP.UseTLS=True
 FTP.FTPSCertificateSerial=CERTIFICATESERIALNUMBERGOESHERE
 ```

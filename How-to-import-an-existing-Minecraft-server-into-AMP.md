@@ -4,10 +4,10 @@ If you have an existing Minecraft server that you want to manage with AMP, it's 
 
  * Make a zip of your server, making sure the top level of the zip contains your jar file, `server.properties`, world directories and other data.
  * Make a new Minecraft instance within AMP (or a McMyAdmin3 instance if you are using a legacy McMyAdmin2 licence key with AMP).
- * Manage the new instance and go to the File Manager.
- * Drag the zip into the File Manager to upload it (Alternatively, go to the datastore directory for that instance and extract it as the user that AMP is running as)
- * Extract the archive in-place (right click in the File Manager)
- * Right click the `server.properties` file and select the 'Import' option.
+ * Manage the new instance and go to the File Manager. This will reveal the contents of the `Minecraft` directory in the instance.
+ * Drag the zip into the File Manager to upload it. (Alternatively, go to the datastore directory for that instance and extract it as the user that AMP is running as.)
+ * Extract the archive in-place (right click in the File Manager).
+ * Right click the `server.properties` file and select the 'Import' option. Note that this option is only available when using the instance's File Manager, not the ADS File Manager.
  * Right click your server's jar file and select the 'Set as startup jar' option.
  * Start the server on the Status tab.
 

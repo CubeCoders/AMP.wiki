@@ -33,6 +33,8 @@ Shared-mode instances on Linux do not need upgrading separately, they update aut
 
 ADS can manage instances that are of a similar version, where all parts of the version number are the same except the last. For example ADS version 1.9.6.2 could manage an instance of version 1.9.6.0 or 1.9.6.4, but not of 1.9.7.0.
 
+When you do upgrade instances, do so as the user running AMP (such as `amp` on Linux or `AMP` on Windows). On Linux, switch to the `amp` user by running `sudo su -l amp`.
+
 You can run the following command line (on both platforms) to bulk-upgrade all of your AMP instances:
 
     ampinstmgr upgradeall

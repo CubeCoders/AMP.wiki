@@ -39,7 +39,7 @@ You can run the following command line (on both platforms) to bulk-upgrade all o
 
     ampinstmgr upgradeall
 
-If required, then run `ampinstmgr startboot` to restart all boot-time instances, or `ampinstmgr startall` to restart all instances.
+Then run `ampinstmgr startboot` to restart all boot-time instances, or `ampinstmgr startall` to restart all instances.
 
 If you only want to upgrade a single instance, you can run:
 

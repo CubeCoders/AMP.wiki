@@ -2,8 +2,6 @@ As of version 1.9.1.0 - AMP includes an integrated FTP server. It's not enabled 
 
 Note that like the file manager, there's no fine-grain permissions yet - so users have full access to the instances files when using this. The FTP gives the exact same level of access as the in-browser file manager.
 
-**04/18 - You must configure FTP on your ADS instance instead of your individual game instances at this time.**
-
 # Basic Setup
 
 To enable it, stop the instance you want to be able to connect to, and edit your `FileManagerPlugin.kvp` file (on AMP versions before 1.9.9.0 it was called `FileManager.kvp`).

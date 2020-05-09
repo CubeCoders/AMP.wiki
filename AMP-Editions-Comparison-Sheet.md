@@ -2,9 +2,9 @@
 
 |Edition|Instances Per Licence|Friends & Family Instances|Instance Templates|Commercial Usage|Custom Branding|[CI Build](AMP-Release-Streams) Access|
 |-|-|-|-|-|-|-|
-|Professional|5|❌|❌|❌|❌|❌|
-|Network Standard|50|✅|❌|❌|✅|❌|
-|Network Premium|Unlimited*|✅|✅|❌|✅|✅|
+|[Professional](https://cubecoders.com/AMP#buyAMP)|5|❌|❌|❌|❌|❌|
+|[Network Standard](https://cubecoders.com/AMPNetworkEdition)|50|✅|❌|❌|✅|❌|
+|[Network Premium](https://cubecoders.com/AMPNetworkEdition)|Unlimited*|✅|✅|❌|✅|✅|
 |[Patreon](https://patreon.com/cubecoders)|30|❌|❌|❌|✅|✅|
 |Enterprise|As-priced|✅|✅|✅|✅|✅|
 |Black|20|✅|✅|❌*|✅|✅|

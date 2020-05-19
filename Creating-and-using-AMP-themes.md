@@ -6,6 +6,8 @@ Theme files are simply CSS files with custom styling rules. You can write these 
 
 See the [w3c](https://www.w3schools.com/Css/) for an excellent beginners guide to CSS.
 
+If you wish to share your themes you're welcome to do so, the only rule is they must not remove or obscure any CubeCoders/AMP branding.
+
 # Installing Theme Files
 
 Themes are located in the WebRoot/Themes directory of your ADS01 instance. On a Linux system for example this will be in `~/.ampdata/instances/ADS01/WebRoot/Themes/` where you'll find an (empty) default.css file.

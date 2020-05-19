@@ -6,7 +6,7 @@ Theme files are simply CSS files with custom styling rules. You can write these 
 
 See the [w3c](https://www.w3schools.com/Css/) for an excellent beginners guide to CSS.
 
-If you wish to share your themes you're welcome to do so, the only rule is they must not remove or obscure any CubeCoders/AMP branding.
+If you wish to share your themes you're welcome to do so, the only rule is they must not remove or obscure any CubeCoders/AMP branding. If you wish to do so the best way to do this is to submit a pull request with your theme in from the Theme directory of the CubeCoders/AMP repo (https://github.com/CubeCoders/AMP/tree/master/Themes)
 
 # Installing Theme Files
 

@@ -4,7 +4,7 @@ Note that like the file manager, there's no fine-grain permissions yet - so user
 
 # Basic Setup
 
-To enable it, stop the instance you want to be able to connect to, and edit your `FileManagerPlugin.kvp` file (on AMP versions before 1.9.9.0 it was called `FileManager.kvp`).
+To enable it, **stop the instance you want to be able to connect to**, and edit your `FileManagerPlugin.kvp` file (on AMP versions before 1.9.9.0 it was called `FileManager.kvp`).
 
 Modify (or if needed add) the following line to read:
 

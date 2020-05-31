@@ -1,3 +1,4 @@
+### _This page was contributed by a member of the AMP community_
 
 # Purpose of the guide
 This is a small guide to showcase how AMP and Wordpress can coexist on the same system. This guide is based on a debian 10 (buster) system, so some of the configs may vary a little if you use another distribution.

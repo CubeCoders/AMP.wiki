@@ -14,7 +14,7 @@ Where 8080 is the port that ADS is currently bound to. This will automatically c
 
 Before running the command ensure that the required dependencies are installed:
 
-* for distros that use APT as the package manager, you need `nginx`, `certbot` and `python-certbot-nginx`
+* for distros that use APT as the package manager, you need `nginx`, `certbot` and `python-certbot-nginx`. In the case of Ubuntu 20.04, swap `python-certbot-nginx` for `python3-certbot-nginx`.
 * for distros that use YUM as the package manager, you need `epel-release` and `nginx`. You also need to manually install `certbot-auto` by running as root:
 
 ```

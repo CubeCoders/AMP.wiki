@@ -6,7 +6,7 @@
 |[Network Standard](https://cubecoders.com/AMPNetworkEdition)|50|✅|❌|❌|✅|❌|
 |[Network Premium](https://cubecoders.com/AMPNetworkEdition)|Unlimited*|✅|✅|❌|✅|✅|
 |[Patreon](https://patreon.com/cubecoders)|30|❌|❌|❌|✅|✅|
-|Enterprise|As-priced|✅|✅|✅|✅|✅|
+|[Enterprise](https://manage.cubecoders.com/AMPEnterprise)|As-priced|✅|✅|✅|✅|✅|
 |Black|20|✅|✅|❌*|✅|✅|
 |Platinum|Unlimited|✅|✅|✅|✅|✅|
 |Developer|N/A|N/A|N/A|N/A|N/A|N/A|

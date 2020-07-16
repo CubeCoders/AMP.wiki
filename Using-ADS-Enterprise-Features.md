@@ -39,6 +39,7 @@ The callback data is JSON formatted, containing the following:
     "Success": true,
     "Secret": "MySecretString",
     "TargetId": "60008d3c-cf4b-401a-9383-25694115781f",
+    "CreatedInstanceId": "1231ee16-5a1e-4fd3-bb3e-5f1ec3ee37ae"
 }
 ```
 

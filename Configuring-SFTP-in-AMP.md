@@ -2,6 +2,8 @@ As of version 2.0.2.0 - AMP includes an integrated SSH/SCP server, replacing the
 
 Note that like the file manager, there's no fine-grain permissions yet - so users have full access to the instances files when using this. The FTP gives the exact same level of access as the in-browser file manager.
 
+This can be used alongside your systems existing SFTP/SSH daemon without conflits.
+
 # Basic Setup
 
 To enable it, **stop the instance you want to be able to connect to**, and edit your `FileManagerPlugin.kvp` file. Modify (or if needed add) the following line to read:

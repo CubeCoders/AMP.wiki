@@ -15,7 +15,7 @@ SFTP.SFTPEnabled=True
 You can also change the IP/port binding by modifying (or if needed adding) the following lines:
 
 ```
-SFTP.SFTPPortNumber=2222
+SFTP.SFTPPortNumber=2223
 SFTP.SFTPIPBinding=0.0.0.0
 ```
 

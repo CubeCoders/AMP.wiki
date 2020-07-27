@@ -4,6 +4,8 @@ Note that like the file manager, there's no fine-grain permissions yet - so user
 
 This can be used alongside your systems existing SFTP/SSH daemon without conflits.
 
+These instructions apply to both Windows and Linux based systems.
+
 # Basic Setup
 
 To enable it, **stop the instance you want to be able to connect to**, and edit your `FileManagerPlugin.kvp` file. Modify (or if needed add) the following line to read:

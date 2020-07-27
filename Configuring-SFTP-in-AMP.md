@@ -4,7 +4,7 @@ Note that like the file manager, there's no fine-grain permissions yet - so user
 
 This can be used alongside your systems existing SFTP/SSH daemon without conflits.
 
-These instructions apply to both Windows and Linux based systems.
+**These instructions apply to both Windows and Linux based systems.**
 
 # Basic Setup
 

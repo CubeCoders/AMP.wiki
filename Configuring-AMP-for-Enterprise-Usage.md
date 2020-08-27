@@ -89,3 +89,23 @@ So the final node name is MinecraftModule.Java.MaxHeapSizeMB with a value of wha
 You should create a test instance for each type you intend to offer to customers and use that to pull the settings from the applicable configuration files to feed into the template.
 
 Once you've modified your template select "Apply Changes".
+
+Installing the AMP WHMCS module
+-
+
+1. Upload package content in your MAIN WHMCS DIRECTORY.
+
+2. Login to WHMCS Admin Area and go to Setup->Product/Services->Servers:
+- Add New Server with AMP module, hostname, username and password,
+- Test Connection and Save Changes,
+- Create New Server Group and add created server. Save Changes
+
+3. Go to Setup->Product/Services->Product/Services:
+- Create New Product Group ( or use existing one ),
+- Create New Product [ Other type ], select product group, name and AMP module, Continue
+- In Module Settings tab select created Server Group and module will list available templates. Select One and Save changes
+
+4. In AMP Control Panel -> Configuration -> ADS remember to set Template deployment callback URL as:
+"https://WHMCS_URL/index.php?ampCallback=1", eg. "https://example.com/index.php?ampCallback=1"
+
+5. Module is ready to use. After activation of ordered product, module will wait for callback - then Application URL will be show in client area.

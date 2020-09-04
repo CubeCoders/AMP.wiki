@@ -26,6 +26,12 @@ Also, you need port 80 forwarded and allowed through any firewall for certbot to
 
 If possible, it's highly desirable to let AMP set up the nginx reverse proxy for you. However, if your use case does not support that, see the [manual setup instructions](https://github.com/CubeCoders/AMP/wiki/Setting-up-secure-HTTP-with-AMP#manual-nginx-reverse-proxy-setup-advanced) below.
 
+### Note for users that have a distro that uses SELinux: (CentOS, RHEL, Fedora, etc.)
+In order for NGINX to talk to local services (such as AMP), it must be in the **permissive** domain. To set it as such, run the following as root:
+```
+semanage permissive -a httpd_t
+```
+For more information about NGINX and SELinux, visit [Modifying SELinux Settings for Full NGINX Functionality](https://www.nginx.com/blog/using-nginx-plus-with-selinux/) - (External Webpage)
 # Internal HTTPS implementation
 
 AMP has built in support for HTTPS with its internal application server. AMP requires a certificate in PFX format with a passphrase. You can use `ampinstmgr convertcertificate` to convert a standard .cert + .key file pair into a PFX on Linux systems.

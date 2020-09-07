@@ -31,6 +31,11 @@ In order for NGINX to talk to local services (such as AMP), it must be in the **
 ```
 semanage permissive -a httpd_t
 ```
+Additionally, you must allow NGINX to relay and connect to AMP's port. You can do this by running as root:
+```
+setsebool -P httpd_can_network_relay 1
+setsebool -P httpd_can_network_connect 1
+```
 For more information about NGINX and SELinux, visit [Modifying SELinux Settings for Full NGINX Functionality](https://www.nginx.com/blog/using-nginx-plus-with-selinux/) - (External Webpage)
 # Internal HTTPS implementation
 

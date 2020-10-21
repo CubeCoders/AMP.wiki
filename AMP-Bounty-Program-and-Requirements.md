@@ -4,7 +4,7 @@ The AMP Bounty programme is a way for independent developers to contribute to AM
 
 # Awards
 
-We are currently offering up to $500 per bounty for newly implemented AMP Modules and Plugins. The exact amount depends on the size and scope of the work undertaken. This is based upon an assumption of a $25/hour rate and approximately 20 man hours based on time taken previously by ourselves to implement new modules/features.
+We are currently offering up to $560 per bounty for newly implemented AMP Modules and Plugins. The exact amount depends on the size and scope of the work undertaken. This is based upon an assumption of a $25/hour rate and approximately 24 work hours, based loosely on time taken previously by ourselves to implement new modules/features.
 
 # Code Ownership
 

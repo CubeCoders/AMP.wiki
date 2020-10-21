@@ -4,7 +4,7 @@ The AMP Bounty programme is a way for independent developers to contribute to AM
 
 # Awards
 
-We are currently offering up to $560 per bounty for newly implemented AMP Modules and Plugins. The exact amount depends on the size and scope of the work undertaken. This is based upon an assumption of a $25/hour rate and approximately 24 work hours, based loosely on time taken previously by ourselves to implement new modules/features.
+We are currently offering up to $600 per bounty for newly implemented AMP Modules and Plugins. The exact amount depends on the size and scope of the work undertaken. This is based upon an assumption of a $25/hour rate and approximately 24 work hours, based loosely on time taken previously by ourselves to implement new modules/features. Smaller features/modules of course have a lower pay out in line with the work requirements.
 
 # Code Ownership
 
@@ -42,4 +42,4 @@ You can find bounties by looking at the [Bounty-Eligible](https://github.com/Cub
 
 Once you have produced a first working prototype (it needn't be a finished product, simply prove that it's viable and basically working), create a private repository on GitHub and then contact us to arrange for a CubeCoders staff member to have access and review the work in progress for you to receive early feedback and identify any issues.
 
-After the module has been completed, there will be a further review and verification process. You may well be asked to make further changes to fix any identified issues for example. After the code and feature set is judged to be of adequate quality by CubeCoders an IP Transfer agreement will be sent and a payout made available via PayPal.
+After the module has been completed, there will be a further review and verification process. You may well be asked to make further changes to fix any identified issues for example. After the code and feature set is judged to be of adequate quality by CubeCoders an IP Transfer agreement will be sent and a pay out made available via PayPal.

@@ -2,6 +2,10 @@
 
 The AMP Bounty programme is a way for independent developers to contribute to AMP and be financially rewarded for their work by taking advantage of AMPs open API and SDK to implement new modules and plugins for other users to use.
 
+# Awards
+
+We are currently offering up to $500 per bounty for newly implemented AMP Modules and Plugins. The exact amount depends on the size and scope of the work undertaken. This is based upon an assumption of a $25/hour rate and approximately 20 man hours based on time taken previously by ourselves to implement new modules/features.
+
 # Code Ownership
 
 It is important to be aware that where CubeCoders pays out a bounty for a submitted module, plugin or other code change - it is necessary for us to take ownership of the copyright to the code as we will be using it in our commercial software. As such you will be required to sign a contract giving us the intellectual property rights to the submitted code in perpetuity and forfeit the right to re-use the same code elsewhere or in other projects. Submitters will remain publicly listed however as the codes original author.

@@ -25,6 +25,7 @@ To qualify, you must personally meet the following requirements:
  * * Norway
  * * Switzerland
  * Be producing AMP modules/plugins on your own time using your own equipment such that you own the copyright to any code you produce. Doing it on an employers time using an employers equipment may result in them owning the copyright to your work if undertaken without special permission.
+ * Have an active PayPal account to receive payments.
 
 # Module Requirements
 

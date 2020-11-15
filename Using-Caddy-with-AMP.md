@@ -11,11 +11,11 @@ amp.yourdomain.com {
     }
     reverse_proxy @proxyamp localhost:8080
 
-route /shared/* {
-    root * /opt/cubecoders/amp/shared/WebRoot/
-    uri strip_prefix /shared
-    file_server
-}
+    route /shared/* {
+        root * /opt/cubecoders/amp/shared/WebRoot/
+        uri strip_prefix /shared
+        file_server
+    }
     
     handle_errors {
         @502 {

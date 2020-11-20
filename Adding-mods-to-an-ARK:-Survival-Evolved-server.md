@@ -22,6 +22,8 @@ As a result, to manually upload mods to an ARK:SE server on Linux:
 
 ARK:SE comes with a launch parameter option that is meant to automate the process of downloading, installing and updating mods. Unfortunately it does not work on Linux systems without manual intervention.
 
+**Warning: This option does not appear to work correctly if the ARK:SE instance is run in a Docker container.**
+
 To use this option:
 1. Run the following commands as the `amp` user. Replace `ARK01` in the first line with your ARK instance name as shown in `~/.ampdata/instances/` (NOT the “friendly name”):
 ```

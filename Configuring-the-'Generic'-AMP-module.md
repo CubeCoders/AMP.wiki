@@ -67,3 +67,4 @@ These settings don't affect the modules behaviour and are used purely for inform
 |OS|Which OSs are supported, 1 for Windows, 2 for Linux, 3 for both.|
 |Author|The name of the author/organisation that produced the configuration|
 |URL|A link to an address with further information about the configuration|
+|DisplayImageSource|Information on what AMP should use as the image for this application. Acceptable values are:<br/><br/>• steam:12345 (where 12345 is the app ID for the client from the Steam store)<br/>• url:http://example.com/image.png<br/>• none:|

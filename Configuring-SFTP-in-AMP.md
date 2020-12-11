@@ -1,5 +1,7 @@
 # As of version 2.0.6.6 - SFTP is enabled in AMP by default and no further setup is required.
 
+All that is required is that you connect with your SFTP client, by default it's on port 2223.
+
 ---
 
 As of version 2.0.2.0 - AMP includes an integrated SSH/SCP server, replacing the original 'plain' FTP server from 1.9.1.0. It's not enabled by default. When enabled you will be able to connect with standard SCP clients such as WinSCP or Filezilla using your AMP login details.

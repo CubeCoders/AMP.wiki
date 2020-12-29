@@ -1,4 +1,4 @@
-ADS (Application Deployment Service) has 4 different deployment modes depending on how it's going to be used. Standalone, Controller, Target and Hybrid.
+ADS (Application Deployment Service) is AMPs central management system for provisioning and providing access to server instances. It has 4 different deployment modes depending on how it's going to be used. Standalone, Controller, Target and Hybrid.
 
 When setting up ADS, the default is Standalone. If you are using a single computer/VPS for AMP - this is the option you should select.
 

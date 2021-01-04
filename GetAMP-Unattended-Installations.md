@@ -27,7 +27,7 @@ The GetAMP script accepts a number of arguments to perform individual tasks with
 |addRepo|Adds the CubeCoders repository to the system|
 |installAMP|Installs `ampinstmgr`, requires that the repository has already been added|
 |installDocker|Installs Docker, enables the Docker service, and adds the `amp` user to the `docker` group|
-|installJava|Installs Adopt OpenJDK 8 onto the system|
+|installJava|Installs Adopt OpenJDK 8 and 11 onto the system|
 |installSrcdsDeps|Installs 32-bit dependencies and libraries for games based on the Source engine or that use SteamCMD|
 |showSystemInfo|Displays information about the system gathered by GetAMP|
 |update|Updates `ampinstmgr` to the latest version, and upgrades all AMP instances to the latest version|

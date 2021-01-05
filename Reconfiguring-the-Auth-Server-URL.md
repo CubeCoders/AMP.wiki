@@ -30,7 +30,7 @@ The following commands should be run as the relevant AMP user, eg `amp` on Linux
 
 To change all local instances at once on the command line, first stop the ADS and all other instances (using `ampinstmgr stopall`). Then use the following:
 ```
-ampinstmgr reconfiguremultiple * +Core.Login.AuthServerURL http://ADS_IP:ADS_PORT
+ampinstmgr reconfiguremultiple "*" +Core.Login.AuthServerURL http://ADS_IP:ADS_PORT
 ```
 Substitute the relevant INSTANCENAME, ADS_IP and ADS_PORT as appropriate. Again, for Standalone instances, and for local instances on a Hybrid installation, use `localhost` as the ADS_IP (except if those instances are in Docker and not using host networking). **Note that `0.0.0.0` is not a valid IP.**
 

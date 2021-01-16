@@ -25,7 +25,7 @@ ARK:SE comes with a launch parameter option that is meant to automate the proces
 **Warning: This option does not appear to work correctly if the ARK:SE instance is run in a Docker container.**
 
 To use this option:
-1. Run the following commands as the `amp` user. Replace `ARK01` in the first line with your ARK instance name as shown in `~/.ampdata/instances/` (NOT the “friendly name”):
+1. **Run the following commands on the command line as the `amp` user.** If you are not already the `amp` user, first run `sudo  su -l amp` to switch. Also, substitute `ARK01` in the first line with your ARK instance name as shown in `~/.ampdata/instances/` (NOT the “friendly name”):
 ```
 INSTANCE=ARK01
 ln -s ~/.ampdata/instances/${INSTANCE}/arkSE/ ~/.ampdata/instances/${INSTANCE}/arkSE/376030/Engine/Binaries/ThirdParty/SteamCMD/Linux

@@ -13,7 +13,7 @@ While it is possible to download Steam workshop items, including mods, on Linux 
 As a result, to manually upload mods to an ARK:SE server on Linux:
 
 1. Install the mod on your client and run the client. 
-2. Upload the resulting mod directory and associated `.mod` file to the server. Place them in the `arkSE/376030/ShooterGame/Content/Mods` directory.
+2. Upload the resulting mod directory and associated `.mod` file to the server. Place them in the `arkSE/376030/ShooterGame/Content/Mods` directory. Use AMP’s File Manager or in-built SFTP to do this, to ensure correct permissions on the directory and file.
 3. To activate the mod for the server, either:
 * add `GameModIds` as a Custom Setting key for the ARK instance under Configuration->Server, with comma-separated numbers for the mods as the value (no spaces - for example, `731604991,680481868`); OR
 * add `ActiveMods=` with comma-separated numbers for the mods in `arkSE/376030/ShooterGame/Saved/Config/LinuxServer/GameUserSettings.ini`, in the `[ServerSettings]` section. For example, `ActiveMods=731604991,680481868`
@@ -68,5 +68,5 @@ ModIDS=680481868
 If the recommended approach above does not work, a more manual process can be used:
 
 1. Install the mod on your client and run the client. 
-2. Upload the resulting mod directory and associated `.mod` file to the server. Place them in the `arkSE\376030\ShooterGame\Content\Mods` directory.
+2. Upload the resulting mod directory and associated `.mod` file to the server. Place them in the `arkSE\376030\ShooterGame\Content\Mods` directory. Use AMP’s File Manager or in-built SFTP to do this, to ensure correct permissions on the directory and file.
 3. Follow Step 3 in the "Recommended approach" above to activate the mods for the server.

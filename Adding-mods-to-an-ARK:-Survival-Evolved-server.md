@@ -1,3 +1,11 @@
+<!---
+{
+    "Tags": ["CommunityContributed", "ARK"],
+    "ModuleSpecific": "ARK",
+    "Author": "Greenlan",
+}
+-->
+
 ### _This page was contributed by a member of the AMP community_
 
 **Note: Before doing any of the below instructions, your ARK:SE server must be started at least once. So, after creating the ARK:SE instance in AMP, manage the instance and click Update to install the ARK:SE server. Then click Start, wait until the server is running, and then stop it.**

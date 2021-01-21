@@ -43,7 +43,8 @@ AMP uses regular expressions to match incoming messages. All such expressions mu
 |UpdateSourceData|The data used by the UpdateSource method as described above|
 |UpdateSourceArgs|Executable arguments used when UpdateSource is set to Executable|
 |UpdateSourceVersion|Additional version information for update sources. Used as the 'beta' tag if the UpdateSource is SteamCMD|
-|SteamUpdateAnonymousLogin|true/false - whether or not the application can be downloaded anonymously when using SteamCMD|
+|SteamUpdateAnonymousLogin|true/false - Whether or not the application can be downloaded anonymously when using SteamCMD|
+|SteamForceWindowsVersion|true/false - If true, AMP will explicitly try and download a Windows version of the application, regardless of what platform it is running on|
 |UnzipUpdateSource|If the update source is FetchURL or CopyFilePath, AMP will unzip the target file after downloading/copying it|
 |OverwriteExistingFiles|If the update source is FetchURL or CopyFilePath, existing files will be overwritten if this is set to true|
 

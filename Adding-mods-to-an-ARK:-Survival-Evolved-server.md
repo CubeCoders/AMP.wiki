@@ -33,11 +33,14 @@ ARK:SE comes with a launch parameter option that is meant to automate the proces
 **Warning: This option does not appear to work correctly if the ARK:SE instance is run in a Docker container.**
 
 To use this option:
-1. **Run the following commands on the command line as the `amp` user.** If you are not already the `amp` user, first run `sudo  su -l amp` to switch. Also, substitute `ARK01` in the first line with your ARK instance name as shown in `~/.ampdata/instances/` (NOT the “friendly name”):
+1. **Run the following commands on the command line as the `amp` user.** If you are not already the `amp` user, first run `sudo su -l amp` to switch. Also, substitute `ARK01` in the first line with your ARK instance name as shown in `~/.ampdata/instances/` (NOT the “friendly name”):
 ```
 INSTANCE=ARK01
-ln -s ~/.ampdata/instances/${INSTANCE}/arkSE/ ~/.ampdata/instances/${INSTANCE}/arkSE/376030/Engine/Binaries/ThirdParty/SteamCMD/Linux
-ln -s ~/Steam/steamapps/ ~/.ampdata/instances/${INSTANCE}/arkSE/steamapps
+LINUXDIR=~/.ampdata/instances/${INSTANCE}/arkSE/376030/Engine/Binaries/ThirdParty/SteamCMD/Linux/
+mkdir -m 700 ${LINUXDIR}
+ln -s ~/.ampdata/instances/${INSTANCE}/arkSE/steamcmd.sh ${LINUXDIR}
+ln -s ~/.ampdata/instances/${INSTANCE}/arkSE/linux32 ${LINUXDIR}
+ln -s ~/Steam/steamapps ${LINUXDIR}
 ```
 2. Add `-automanagedmods` as a Custom Flag for the ARK instance under Configuration->Server.
 3. In `arkSE/376030/ShooterGame/Saved/Config/LinuxServer/Game.ini`, add a `[ModInstaller]` section with each mod listed on a separate line, for example:

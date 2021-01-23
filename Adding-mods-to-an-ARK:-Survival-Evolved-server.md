@@ -38,9 +38,7 @@ To use this option:
 INSTANCE=ARK01
 LINUXDIR=~/.ampdata/instances/${INSTANCE}/arkSE/376030/Engine/Binaries/ThirdParty/SteamCMD/Linux/
 mkdir -m 700 ${LINUXDIR}
-ln -s ~/.ampdata/instances/${INSTANCE}/arkSE/steamcmd.sh ${LINUXDIR}
-ln -s ~/.ampdata/instances/${INSTANCE}/arkSE/linux32 ${LINUXDIR}
-ln -s ~/Steam/steamapps ${LINUXDIR}
+ln -s ~/.ampdata/instances/${INSTANCE}/arkSE/steamcmd.sh ~/.ampdata/instances/${INSTANCE}/arkSE/linux32 ~/Steam/steamapps ${LINUXDIR}
 ```
 2. Add `-automanagedmods` as a Custom Flag for the ARK instance under Configuration->Server.
 3. In `arkSE/376030/ShooterGame/Saved/Config/LinuxServer/Game.ini`, add a `[ModInstaller]` section with each mod listed on a separate line, for example:

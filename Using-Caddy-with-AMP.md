@@ -29,3 +29,11 @@ amp.yourdomain.com {
     }
 }
 ```
+
+For Windows recovery mode isn't supported
+
+```
+amp.yourdomain.com {
+    reverse_proxy localhost:8080
+}
+```

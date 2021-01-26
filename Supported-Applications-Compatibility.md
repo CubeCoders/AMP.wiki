@@ -39,6 +39,7 @@ Dedicated modules allow applications to have additional functionality, for examp
 |Dota 2|✅|✅||
 |Dystopia|✅|✅||
 |E.Y.E|✅|✅||
+|Fistful of Frags|✅|✅||
 |Garry's Mod|✅|✅||
 |Half-Life Deathmatch: Source|✅|✅||
 |Half-Life: Opposing Force|✅|✅||
@@ -47,6 +48,7 @@ Dedicated modules allow applications to have additional functionality, for examp
 |Just Cause 2 Multiplayer|✅|✅||
 |Left 4 Dead|✅|✅||
 |Left 4 Dead 2|✅|✅||
+|No more room in hell|✅|✅||
 |Nuclear Dawn|✅|✅||
 |Ricochet|✅|✅||
 |Team Fortress 2|✅|✅||

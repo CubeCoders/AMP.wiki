@@ -16,13 +16,13 @@ Dedicated modules allow applications to have additional functionality, for examp
 |ARK: Survival Evolved|✅|✅||
 |ARMA III|✅|✅|No 64 bit version on Linux. RCON/Console unreliable on Linux due to bug in the game server itself.|
 |Factorio|✅|✅*|Not supported on CentOS 7, requires a newer version of GlibC. Windows version requires Steam account. Possible issues on Windows Server 2019|
-|FiveM/RedM|✅|✅|Recently Released. Cannot be used with AMP Enterprise.|
-|Minecraft Java Edition|✅|✅|Requires Java 8 - Ideally the `openjdk-8-jre-headless` (Debian/Ubuntu) or `java-1.8.0-openjdk-headless` (CentOS/Fedora) package. Newer versions of Java may cause the server not to start or to not function correctly when using mods/plugins.|
-|Minecraft Bedrock Edition|✅|✅*|Not supported on CentOS 7 - Requires a newer version of GlibC<br/>Not supported on Windows Server 2012 R2/Windows 8.1 - Requires Server 2016/newer or Windows 10|
+|FiveM/RedM|✅|✅|Cannot be used with AMP Enterprise licences due to licencing restrictions imposed by the developer.|
+|Minecraft Java Edition|✅|✅|Requires Java 8/11 (depending on mods usedn) - Ideally the `openjdk-8-jre-headless` (Debian/Ubuntu) or `java-1.8.0-openjdk-headless` (CentOS/Fedora) package.|
+|Minecraft Bedrock Edition|✅|✅*|Not supported on CentOS 7 or Debian 8/9 - Requires a newer version of GlibC<br/>Not supported on Windows Server 2012 R2/Windows 8.1 - Requires Server 2016/newer or Windows 10|
 |Rust|✅|✅||
 |Space Engineers|✅|❌|Limited configuration at this time|
 |Starbound|✅|✅||
-|Terraria|✅|✅|Work in progress, can be used with Generic module|
+|Terraria|✅|✅||
 |The Forest|✅|❌||
 
 # Applications running under the srcds module

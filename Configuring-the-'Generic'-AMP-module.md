@@ -70,3 +70,6 @@ These settings don't affect the modules behaviour and are used purely for inform
 |Author|The name of the author/organisation that produced the configuration|
 |URL|A link to an address with further information about the configuration|
 |DisplayImageSource|Information on what AMP should use as the image for this application. Acceptable values are:<br/><br/>• steam:12345 (where 12345 is the app ID for the client from the Steam store)<br/>• url:http://example.com/image.png<br/>• none:|
+|EndpointURIFormat|If the client can be connected to via a URI (e.g. steam connect URIs), what format it should take. {0} is substituted with the endpoint. E.g. steam://connect/{0}|
+|ConfigManifest|If the module has an available configuration manifest, what the default filename is within ADSs store|
+|ConfigRoot|The name of the kvp file containing this data as it appears within ADSs store|

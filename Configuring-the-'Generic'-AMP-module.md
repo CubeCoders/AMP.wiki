@@ -53,6 +53,8 @@ AMP uses regular expressions to match incoming messages. All such expressions mu
 
 |Field|Description|
 |-|-|
+|FilterMatchRegex|A regex that replaces any matched string with the string specified in `FilterMatchReplacement`. Useful to clean up messy console output.|
+|FilterMatchReplacement|The string to replace the matched string from `FilterMatchRegex` with. If left empty the text will only be removed.|
 |AppReadyRegex|A regex that if matched, will change the server state from 'Starting' to 'Running'|
 |UserJoinRegex|A regex that indicates when a user has joined. Must use named capture groups, supplying at a minimum a username. Also accepts a userid and a endpoint.|
 |UserLeaveRegex||

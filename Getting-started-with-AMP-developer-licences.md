@@ -36,7 +36,7 @@ The AMP instance will run through briefly to request the licence. On subsequent 
 Installing the SDK and templates
 ---
 
-The SDK is installed via the Extensions gallery in Visual Studio. You can find it by going to Tools -> Extensions and Updates. From there in the tree menu on the left, select Online > Visual Studio Gallery and search for 'CubeCoders' and install the extension. You may need to restart visual studio after installing the extension.
+The SDK is installed via the Extensions gallery in Visual Studio. You can find it by going to Tools -> Extensions and Updates. In newer versions of Visual Studio, you find it under Extensions > Manage Extensions. In the tree menu on the left, select Online > Visual Studio Gallery and search for 'CubeCoders' and install the extension. You may need to restart Visual Studio after installing the extension.
 
 ![The extension in the Visual Studio Gallery](https://github.com/CubeCoders/AMP/blob/master/WikiContent/SDK.png)
 

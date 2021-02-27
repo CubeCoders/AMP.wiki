@@ -1,3 +1,5 @@
+### _This page was contributed by a member of the AMP community_
+
 This is a guide on how to make AMP work with IIS
 
 **THIS CONFIGURATION IS CONFIGURED FOR SUBDOMAIN NOT SUBDIRECTORY**

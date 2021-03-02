@@ -25,6 +25,13 @@ Dedicated modules allow applications to have additional functionality, for examp
 |Terraria|✅|✅||
 |The Forest|✅|❌||
 
+# Applications running under the 'Generic' module
+
+|Application|Windows|Linux|Notes|
+|:------|:-----|:-----|:-----|
+|Valheim|✅|✅||
+|Valheim Plus|✅|✅||
+
 # Applications running under the srcds module
 
 |Application|Windows|Linux|Notes|

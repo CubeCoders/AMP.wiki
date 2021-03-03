@@ -12,6 +12,8 @@ On Linux, The AMP instance manager (ampinstmgr) is updated via your distribution
 
 ### Ubuntu/Debian/deb-based
 
+> [20201031] Reminder for Debian/Ubuntu/Other DEB based distro users, the certificate for the CubeCoders repo was renewed a couple of months ago. If you haven't already, Please run `sudo apt-key adv --fetch-keys https://repo.cubecoders.com/archive.key` (root access required) to fetch the latest key to continue getting updates. If you have already done this, please disregard this and proceed as normal.
+
     sudo apt update
     sudo apt upgrade
 

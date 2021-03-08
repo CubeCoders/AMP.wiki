@@ -6,7 +6,7 @@ There are a number of methods that can be used to set up secure HTTP (HTTPS) wit
 
 If you use the default `getamp.sh` setup script to install AMP, and you select the option to set up HTTPS when running that script, AMP installs and configures an nginx reverse proxy and Let's Encrypt certificate handled by certbot to provide secure HTTP for your AMP web panel.
 
-If you need to do this after installing AMP, then you have a couple of options. Before using these options, ensure that ports 80 and 443 are allowed through any firewall and (if relevant) port forwarded from your router to the host that nginx and certbot are being installed on. Also, you need a domain or subdomain to use for your AMP web panel - such as `mydomain.com` or `amp.mydomain.com`. **Note that subdirectories of a domain (for example `mydomdain.com/amp`) cannot be used for this purpose.**
+If you need to do this after installing AMP, then you have a couple of options. Before using these options, ensure that ports 80 and 443 are allowed through any firewall and (if relevant) port forwarded from your router to the host that nginx and certbot are being installed on. Also, you need a domain or subdomain to use for your AMP web panel - such as `mydomain.com` or `amp.mydomain.com`. **Note that subdirectories of a domain (for example `mydomain.com/amp`) cannot be used for this purpose.**
 
 The simplest option for distributions that support using the `getamp.sh` script is simply to run the following as `root`:
 

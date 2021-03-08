@@ -13,7 +13,7 @@ The simplest option for distributions that support using the `getamp.sh` script 
 ```
 bash <(wget -qO- getamp.sh) postSetupHTTPS
 ```
-This will run the HTTPS setup part of the `getamp.sh` script, installing and configuring nginx and certbot and ensuring all dependencies are installed. It will secure the main AMP web panel (the ADS instance).
+This will run the HTTPS setup part of the `getamp.sh` script, installing and configuring nginx and certbot and ensuring all dependencies are installed. It will secure the main AMP web panel (the ADS instance). The nginx configuration will be stored in `/etc/nginx/conf.d/`.
 
 If the `getamp.sh` script is not supported for your distribution, or if you have a special use case (for example, you want AMP to configure HTTPS for an individual game instance), then you can use the following command as `root`:
 

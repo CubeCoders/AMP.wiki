@@ -4,27 +4,36 @@ There are a number of methods that can be used to set up secure HTTP (HTTPS) wit
 
 # Reverse proxy via nginx (Recommended, Linux only)
 
-If you use the default GetAMP.sh setup script, this is handled for you automatically if you select the option to set up HTTPS when running that script. If you need to do this after the fact, then you simply run the following as root:
+If you use the default `getamp.sh` setup script to install AMP, and you select the option to set up HTTPS when running that script, AMP installs and configures an nginx reverse proxy and Let's Encrypt certificate handled by certbot to provide secure HTTP for your AMP web panel.
+
+If you need to do this after the fact, then you have a couple of options. Before using these options, ensure that ports 80 and 443 are allowed through any firewall and (if relevant) port forwarded from your router to the host that nginx and certbot are being installed on. Also, you need a domain or subdomain to use for your AMP web panel - such as `mydomain.com` or `amp.mydomain.com`. **Note that subdirectories of a domain (for example `mydomdain.com/amp`) cannot be used for this purpose.**
+
+The simplest option for distributions that support using the `getamp.sh` script is simply to run the following as `root`:
 
 ```
-ampinstmgr setupnginx my.domain.com 8080
+bash <(wget -qO- getamp.sh) postSetupHTTPS
+```
+This will run the HTTPS setup part of the `getamp.sh` script, installing and configuring nginx and certbot and ensuring all dependencies are installed. It will secure the main AMP web panel (the ADS instance).
+
+If the `getamp.sh` script is not supported for your distribution, or if you have a special use case (for example, you want AMP to configure HTTPS for an individual game instance), then you can use the following command as `root`:
+
+```
+ampinstmgr setupnginx YOUR_DOMAIN/SUBDOMAIN INSTANCE_PORT
 ```
 
-Where 8080 is the port that ADS is currently bound to. This will automatically configure nginx and run certbot to secure the domain.
+In this command `INSTANCE_PORT` is the port which the relevant instance is bound to - usually 8080 for ADS (the main AMP web panel) and 8081, 8082, etc for individual game instances.
 
-Before running the command ensure that the required dependencies are installed:
+Before running this command ensure that the required dependencies are installed:
 
 * for distros that use APT as the package manager, you need `nginx`, `certbot` and `python3-certbot-nginx`.
 * for distros that use YUM as the package manager, you need `epel-release`, `nginx` and `python3-certbot-nginx`. You also need to manually install `certbot-auto` by running as root:
 
-```
-wget -P /usr/local/bin https://dl.eff.org/certbot-auto
-chmod +x /usr/local/bin/certbot-auto
-```
+   ```
+   wget -P /usr/local/bin https://dl.eff.org/certbot-auto
+   chmod +x /usr/local/bin/certbot-auto
+   ```
 
-Also, you need port 80 forwarded and allowed through any firewall for certbot to be able to install the certificate. And of course port 443 must be forwarded and allowed through any firewall to access AMP externally via HTTPS, when this method is used.
-
-If possible, it's highly desirable to let AMP set up the nginx reverse proxy for you. However, if your use case does not support that, see the [manual setup instructions](https://github.com/CubeCoders/AMP/wiki/Setting-up-secure-HTTP-with-AMP#manual-nginx-reverse-proxy-setup-advanced) below.
+Whatever method is used, it's highly desirable to let AMP set up the nginx reverse proxy for you. However, if your use case does not support that, see the [manual setup instructions](https://github.com/CubeCoders/AMP/wiki/Setting-up-secure-HTTP-with-AMP#manual-nginx-reverse-proxy-setup-advanced) below.
 
 ### Note for users that have a distro that uses SELinux: (CentOS, RHEL, Fedora, etc.)
 In order for NGINX to talk to local services (such as AMP), it must be in the **permissive** domain. To set it as such, run the following as root:

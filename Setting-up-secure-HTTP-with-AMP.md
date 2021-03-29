@@ -154,6 +154,14 @@ server {
 }
 ```
 
+**IMPORTANT**
+When you go to the site manager (in this case your amp site) in IIS open **URL Rewrite** and go to **View Server Variables**
+Add the following variables, they are for proper rewrite and to enable proper caching
+* HTTP_ACCEPT_ENCODING
+* HTTP_HOST
+* HTTP_X_ORIGINAL_ACCEPT_ENCODING
+* HTTPS
+* REQUEST_URI
 ## AMP configuration changes
 
 The ADS must be stopped before making the following changes.
@@ -164,7 +172,7 @@ First (as the `amp` user):
 ampinstmgr reconfigure ADS01 +Core.Webserver.UsingReverseProxy True
 ```
 
-Then, if the nginx reverse proxy is **not** on the same host as the ADS, set the right IP (eg `10.1.1.10`):
+Then, if the Nginx reverse proxy is **not** on the same host as the ADS, set the right IP (eg `10.1.1.10`):
 
 ```
 ampinstmgr reconfigure ADS01 +Core.Webserver.ReverseProxyHost INSERT_IP

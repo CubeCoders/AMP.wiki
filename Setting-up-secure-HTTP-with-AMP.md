@@ -154,6 +154,8 @@ server {
 }
 ```
 
+## AMP configuration changes
+
 The ADS must be stopped before making the following changes.
 
 First (as the `amp` user):

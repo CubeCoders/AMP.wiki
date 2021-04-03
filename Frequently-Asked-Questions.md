@@ -9,3 +9,13 @@ On Windows, the datastore location is specified during setup. By default this wi
 This can be done by running `ampinstmgr resetlogin ADS01` on the command line (both Windows and Linux) as your amp user.
 
 Note that this will not reset any per-instance users created within individual instances.
+
+## Can I change the backup location?
+
+Yes! This can be done individually for each instance.
+
+First make sure the new backup location has the same ownership as the instance (such as the `amp` user on Linux). You should also have separate backup locations for each instance (subdirectories are fine), so that backups don’t mix.
+
+Then edit `LocalFileBackupPlugin.kvp` in the instance’s datastore, and change the location in `Storage.StorePath=’ so that it points to the full path of the new backup location.
+
+Finally, restart the instance. 

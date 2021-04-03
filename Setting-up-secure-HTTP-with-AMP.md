@@ -89,7 +89,7 @@ Login.LDAPAuthDomain=
 
 Where 8080 is the port that ADS is currently bound to. Also in ADS, under Configuration -> New Instance Defaults you need to update the Default Auth Server URL to be the new URL of your ADS installation.
 
-# Manual nginx reverse proxy setup (advanced)
+# Manual nginx reverse proxy setup on Linux (advanced)
 
 You may have a use case where you want to use an nginx reverse proxy but would prefer that AMP not set it up for you - for example, where you already have a certificate for your domain (such as a wildcard), or you prefer to use a tool other than certbot (such as `acme.sh`) to manage your certificates. In that case, you can configure things manually.
 
@@ -153,16 +153,6 @@ server {
     }
 }
 ```
-
-**IMPORTANT**
-When you go to the site manager (in this case your amp site) in IIS open **URL Rewrite** and go to **View Server Variables**
-Add the following variables, they are for proper rewrite and to enable proper caching
-* HTTP_ACCEPT_ENCODING
-* HTTP_HOST
-* HTTP_X_ORIGINAL_ACCEPT_ENCODING
-* HTTPS
-* REQUEST_URI
-## AMP configuration changes
 
 The ADS must be stopped before making the following changes.
 

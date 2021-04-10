@@ -47,7 +47,7 @@ after that paste in the following configuration in the website directory being i
                     <match url="(.*)" />
                     <action type="Rewrite" url="http://localhost:8080/{R:1}" />
                     <serverVariables>
-                        <set name="HTTP_X_ORIGINAL_ACCEPT_ENCODING" value="HTTP_ACCEPT_ENCODING" />
+                        <set name="HTTP_X_ORIGINAL_ACCEPT_ENCODING" value="{HTTP_ACCEPT_ENCODING}" />
                         <set name="HTTP_ACCEPT_ENCODING" value="" />
                     </serverVariables>
                 </rule>

@@ -1,10 +1,33 @@
+# Updating your AMP instances
+
+*These instructions apply to both Windows and Linux*
+
+Shared-mode instances on Linux do not need upgrading separately, they update automatically with updates to the instance manager.
+
+ADS can manage instances that are of a similar version, where all parts of the version number are the same except the last. For example ADS version 1.9.6.2 could manage an instance of version 1.9.6.0 or 1.9.6.4, but not of 1.9.7.0.
+
+When you do upgrade instances, do so as the user running AMP (such as `amp` on Linux or `AMP` on Windows). On Linux, switch to the `amp` user by running `sudo su -l amp`.
+
+You can run the following command line (on both platforms) to bulk-upgrade all of your AMP instances:
+
+    ampinstmgr upgradeall
+
+Then run `ampinstmgr startboot` to restart all boot-time instances, or `ampinstmgr startall` to restart all instances.
+
+If you only want to upgrade a single instance, you can run:
+
+    ampinstmgr upgrade INSTANCE
+
+Then, if you want to restart that instance, run `ampinstmgr start INSTANCE`.
+
+Sometimes you may wish to only update ADS, and then use the web interface to upgrade instances via the right-click context menu:
+
+    ampinstmgr upgrade ADS
+    ampinstmgr start ADS
+
 # Updating the instance manager
 
 It's not always necessary to upgrade the instance manager with each AMP version (unless using shared instances on Linux). Generally speaking it's only necessary to do this if the release notes for a given version specifically mention changes to the instance manager tools or the local instance manager (LIM)
-
-## Windows
-
-On Windows, The instance manager is updated by downloading a [fresh copy of the installer](https://cubecoders.com/Downloads/AMPSetup.msi) and running the setup as an upgrade.
 
 ## Linux
 
@@ -29,27 +52,8 @@ This will update all packages on your system. If you want to only update AMP the
 
     sudo yum update ampinstmgr
 
-# Updating your AMP instances
+## Windows
 
-Shared-mode instances on Linux do not need upgrading separately, they update automatically with updates to the instance manager.
-
-ADS can manage instances that are of a similar version, where all parts of the version number are the same except the last. For example ADS version 1.9.6.2 could manage an instance of version 1.9.6.0 or 1.9.6.4, but not of 1.9.7.0.
-
-When you do upgrade instances, do so as the user running AMP (such as `amp` on Linux or `AMP` on Windows). On Linux, switch to the `amp` user by running `sudo su -l amp`.
-
-You can run the following command line (on both platforms) to bulk-upgrade all of your AMP instances:
-
-    ampinstmgr upgradeall
-
-Then run `ampinstmgr startboot` to restart all boot-time instances, or `ampinstmgr startall` to restart all instances.
-
-If you only want to upgrade a single instance, you can run:
-
-    ampinstmgr upgrade INSTANCE
-
-Then, if you want to restart that instance, run `ampinstmgr start INSTANCE`.
-
-Sometimes you may wish to only update ADS, and then use the web interface to upgrade instances via the right-click context menu:
-
-    ampinstmgr upgrade ADS
-    ampinstmgr start ADS
+ * Make sure all instances are fully stopped. You can do this by running `ampinstmgr stopall`
+ * Download a [fresh copy of the installer](https://cubecoders.com/Downloads/AMPSetup.msi) and running the setup as an upgrade.
+ * **Reboot the system**

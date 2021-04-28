@@ -2,7 +2,7 @@ Most issues with AMP are usually caused by minor configuration issues that can b
 
 # Diagnosing application startup issues
 
-AMP can produce startup scripts equivalent to what it's trying to start to let you start applications from outside of AMP to view any extra console output.
+AMP can produce startup scripts equivalent to what it's trying to start to let you start applications from outside of AMP to view any extra console output and to reproduce behaviour outside of AMP.
 
 Stop the instance, and then in AMPConfig.conf for your instance turn on both `Monitoring.ProduceStartupScripts` and `Security.LogSensitiveProcArgs`.
 

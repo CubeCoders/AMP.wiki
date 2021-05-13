@@ -77,3 +77,9 @@ These settings don't affect the modules behaviour and are used purely for inform
 |EndpointURIFormat|If the client can be connected to via a URI (e.g. steam connect URIs), what format it should take. {0} is substituted with the endpoint. E.g. steam://connect/{0}|
 |ConfigManifest|If the module has an available configuration manifest, what the default filename is within ADSs store|
 |ConfigRoot|The name of the kvp file containing this data as it appears within ADSs store|
+
+# Configuration Manifest
+
+Configuration manifests allows AMP to automatically generate an appropriate user interface for an applications various settings.
+
+This section needs a detailed explanation, but you can find an example file here: https://github.com/CubeCoders/AMPTemplates/blob/main/valheimconfig.json

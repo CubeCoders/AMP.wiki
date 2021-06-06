@@ -4,7 +4,7 @@
 
 For Linode users, we've provided a pre-made StackScript which allows you to quickly and easily set up new AMP installations without even having to touch the command line. Just fill in a few fields and go!
 
-If you're a new user, consider using our [referral code](https://cubecoders.com/linode) (Code: 63176147ac4aab18cc7635e99c3c992f85f6de254) - You can combine this with voucher code `DOCS10` for $10 free credit.
+If you're a new user, consider using our [referral code](https://cubecoders.com/linode) (Code: 63176147ac4aab18cc7635e99c3c992f85f6de25 ) - You can combine this with voucher code `DOCS10` for $10 free credit.
 
 ## Locate the Stackscript
 

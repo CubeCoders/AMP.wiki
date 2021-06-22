@@ -1,6 +1,6 @@
 # Updating your AMP instances
 
-*These instructions apply to both Windows and Linux*
+*These instructions apply to both Windows and Linux!*
 
 Shared-mode instances on Linux do not need upgrading separately, they update automatically with updates to the instance manager.
 

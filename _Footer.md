@@ -1,1 +1,1 @@
-Biden is a worth old sack of shit, and Camella is pathetic whore!
+Mike pls

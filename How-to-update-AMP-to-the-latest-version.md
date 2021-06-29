@@ -25,6 +25,8 @@ Sometimes you may wish to only update ADS, and then use the web interface to upg
     ampinstmgr upgrade ADS
     ampinstmgr start ADS
 
+**On Windows, it may be necessary to reboot the system after updating AMP.**
+
 # Updating the instance manager
 
 It's not always necessary to upgrade the instance manager with each AMP version (unless using shared instances on Linux). Generally speaking it's only necessary to do this if the release notes for a given version specifically mention changes to the instance manager tools or the local instance manager (LIM)

@@ -78,6 +78,7 @@ These settings don't affect the modules behaviour and are used purely for inform
 |DisplayImageSource|Information on what AMP should use as the image for this application. Acceptable values are:<br/><br/>• steam:12345 (where 12345 is the app ID for the client from the Steam store)<br/>• url:http://example.com/image.png<br/>• none:|
 |EndpointURIFormat|If the client can be connected to via a URI (e.g. steam connect URIs), what format it should take. {0} is substituted with the endpoint. E.g. steam://connect/{0}|
 |ConfigManifest|If the module has an available configuration manifest, what the default filename is within ADSs store|
+|MetaConfigManifest|If the module has an available meta config manifest, what the default filename is within ADSs store|
 |ConfigRoot|The name of the kvp file containing this data as it appears within ADSs store|
 
 # Configuration Manifest
@@ -143,3 +144,45 @@ They consist of an array of setting objects. Below is a fictional example that c
 	]
 
 The `FieldName` field maps the setting to the matching key in the `App.CommandLineVars` dictionary. If the key doesn't exist then it'll be created automatically using the value supplied as the `DefaultValue`.
+
+# Meta Configuration Manifest
+
+Meta Manifests allow the generic module to produce configuration files in various formats for applications that don't accept command line arguments for configuration. At this time `ini` and kvp-style (`key=value`) formats are supported.
+
+This data is stored in `metaconfig.json` alongside `configmanifest.json`.
+
+	[
+		{
+			ConfigFile: "/Path/To/App/ConfigFile.ini", //AMP automatically guesses the type of file based on the extension	
+			Subsections: [
+				{
+					Heading: "Network",
+					SettingMappings: {
+						"IP": "ServerIP",		//The key maps to the key in App.CommandLineVars, the value is what 				
+						"Port": "ServerPort"	//will be used as the setting name in the resulting ini file.
+					}
+				},
+				{
+					Heading: "Gameplay",
+					SettingMappings: {
+						"MaxPlayers": "MaxPlayers",	
+						"EnableSomething": "SomethingIsEnabled"
+					}
+				}
+			]
+		},
+		{
+			ConfigFile: "/Path/To/App/server.properties",	//AMP can't guess the config file type, so we tell it on the next line
+			ConfigType: "kvp",								//Acceptable values are "auto", "ini" and "kvp"
+			ConfigSeparator: "=",
+			Subsections: [
+				{
+					Heading: "$root",			//Ini files have multiple headings, but KVP files don't. Use $root in
+					SettingMappings: {			//this cirucumstance and only have on set of categores.
+						"IP": "ServerIP",
+						"Port": "ServerPort"
+					}
+				}
+			]
+		}
+	]

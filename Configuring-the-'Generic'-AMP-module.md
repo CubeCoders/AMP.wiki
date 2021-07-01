@@ -24,9 +24,10 @@ AMP uses regular expressions to match incoming messages. All such expressions mu
 |ExecutableWin|The filename that is to be started if the OS is Windows. It can either be a relative path from RootDir or an absolute path|
 |ExecutableLinux|The filename that is to be started if the OS is Linux. It can either be a relative path from RootDir or an absolute path|
 |Compatibility|This setting applies special compatibility tweaks to allow AMP to work with certain misbehaving applications. Values can be combined by adding them together.<br/><br/>• 0 - None<br/>• 1 - Linux buffered console<br/>• 2 - Windows Buffered Console<br/>• 4 - Windows Unity Compatibility|
-|CommandLineArgs|The command line arguments to be used. Extra values from CommandLineVars can be substituted in by enclosing their names in double-curly braces. E.g. `-Map {{Map}}` - Settings from this table may be included by prefixing their name with a $ E.g. `-MaxPlayers {{$MaxUsers}} -Port {{$ApplicationPort1}}`|
+|CommandLineArgs|The command line arguments to be used. Extra values from CommandLineVars can be substituted in by enclosing their names in double-curly braces. E.g. `-Map {{Map}}` - Settings from this table may be included by prefixing their name with a $ E.g. `-MaxPlayers {{$MaxUsers}} -Port {{$ApplicationPort1}}. You can also use {{$FormattedArgs}} to have automatically generated command line flags`|
 |CommandLineVars|A JSON formatted dictionary of variable names and their values. E.g. `{"MaxPlayers": 4, "Port": 27100}`
 |EnvironmentVariables|A dictionary of environment variables and values, same syntax as CommandLineVars|
+|CommandLineParameterFormat|The format to be used for automatically generated command line flags, where {0} is the key and {1} is the value. By default this is `+{0} "{1}"` which might output for example `+ServerIP "0.0.0.0"`|
 |ExitMethod|Determines how to stop the application. Must be one of the following:<br/><br/>• Kill - Kills the process outright<br/>• EndStream - Closes the standard input stream<br/>• CtrlC - Sends a CTRL+C to the standard input stream<br/>• CtrlD - Sends a CTRL+D to the standard input stream<br/>• Esc - Sends an escape character to the standard input stream<br/>• String - Sends the value of the ExitString setting to standard input/rcon.<br/>• SIGTERM - Sends a SIGTERM signal to the process (Linux Only)<br/>• SIGKILL - Sends a SIGKILL signal to the process (Linux Only)<br/>• WM_CLOSE - Attempts to send a close signal to the applications main window (Windows Only)<br/>• OS_CLOSE - Sends a SIGINT on Linux, and a WM_EXIT on Windows.|
 |ExitString|The string to be sent the standard input or RCON to stop the application if the `ExitMethod` is set to `String`|
 |HasWriteableConsole|Whether or not the application can have its console written to via standard input. True or False|
@@ -81,6 +82,64 @@ These settings don't affect the modules behaviour and are used purely for inform
 
 # Configuration Manifest
 
-Configuration manifests allows AMP to automatically generate an appropriate user interface for an applications various settings.
+Configuration manifests allows AMP to automatically generate an appropriate user interface for an applications various settings. This takes the form of the `configmanifest.json` file in the instances datastore directory. You can find examples of these at the [AMPTemplates](https://github.com/CubeCoders/AMPTemplates) repository.
 
-This section needs a detailed explanation, but you can find an example file here: https://github.com/CubeCoders/AMPTemplates/blob/main/valheimconfig.json
+They consist of an array of setting objects. Below is a fictional example that covers all of the supported setting types: (Note: Comments are not valid in JSON, and exist in this example purely to document. If you copy any of the samples below you should remove any comments.
+
+	[
+		//Plain text field example:
+		{
+			"DisplayName": "Plain text",
+			"Description": "This setting accepts arbritary text as a value.",
+			"FieldName": "SomeField", 		// This maps to 'SomeField' in App.CommandLineVars
+			"InputType": "text",
+			"Category": "Setting Category", // Settings are automatically grouped together based on their category.
+			"IncludeInCommandLine": true,	// If this is true then it'll be included automatically by {{$FormattedArgs}}
+			"ParamFieldName": "somefield",	// If this setting is included in the formatted command line flags, what the name of the field is.
+			"DefaultValue": "Some sensible default",
+		},
+		//Numeric field example:
+		{
+			"DisplayName": "Numeric",
+			"Description": "This setting only accepts numbers.",
+			"FieldName": "SomeField", 		// This maps to 'SomeField' in App.CommandLineVars
+			"InputType": "number",
+			"Category": "Setting Category", 
+			"IncludeInCommandLine": true,	
+			"ParamFieldName": "somenumericfield",	
+			"DefaultValue": "5" 			// The default value still needs to be a string even though the input type is a number.
+		}
+		//Checkbox example:
+		{
+			"DisplayName": "Checkbox Example",
+			"Description": "Some applications need yes/no ",
+			"FieldName": "sometoggle",
+			"Category": "Setting Category",
+			"ParamFieldName": "sometoggle",
+			"InputType": "checkbox",
+			"EnumValues": {
+			  "1": "True",					// The values used here are always "True" and "False" - and the key maps to what should be
+			  "0": "False"					// used as the value in the settings. So this example would give 1 or 0 to the application.
+			},
+			"DefaultValue": "True"
+		}
+		//Drop down list example:
+		{
+			"DisplayName": "Single choice option",
+			"Description": "The user can select one of the following options",
+			"FieldName": "beverage",
+			"Category": "Dietary Options",
+			"ParamFieldName": "beverage",
+			"IncludeInCommandLine": true,
+			"InputType": "enum",
+			"EnumValues": {
+			  "0": "Water",					// The key is what will be given to the application
+			  "10": "Cola",					// the value is the human-friendly displayed name.
+			  "20": "Apple Juice",
+			  "999": "Other"
+			},
+			"DefaultValue": "10"
+		},
+	]
+
+The `FieldName` field maps the setting to the matching key in the `App.CommandLineVars` dictionary. If the key doesn't exist then it'll be created automatically using the value supplied as the `DefaultValue`.

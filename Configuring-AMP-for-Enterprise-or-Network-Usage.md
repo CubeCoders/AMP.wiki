@@ -1,5 +1,7 @@
 This guide assumes that AMP is being deployed for Enterprise Usage in a dedicated server environment with a direct internet connection with no NAT. We are not offering support for servers behind NAT'ed connections at this time.
 
+If you're using AMP Network Edition, skip to [Activating ADS](#Activating%20ADS).
+
 # Supported Platforms
 
 As part of the trial, only two platforms are supported at this time:
@@ -26,7 +28,7 @@ Additionally the following changes are recommended:
 
 # Activating ADS
 
-By default ADS can't be activated, and won't accept a key. To enable AMPs Enterprise features you need to set it up to allow activation, then activate it with your key. This will cause ADS to consume an activation same as an application instance.
+By default ADS can't be activated, and won't accept a key. To enable AMPs Enterprise or Network Edition features you need to set it up to allow activation, then activate it with your key. This will cause ADS to consume an activation same as an application instance.
 
 Run the following commands (Applies on any platform):
 

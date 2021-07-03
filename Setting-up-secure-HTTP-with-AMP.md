@@ -8,12 +8,18 @@ If you use the default `getamp.sh` setup script to install AMP, and you select t
 
 If you need to do this after installing AMP, then you have a couple of options. Before using these options, ensure that ports 80 and 443 are allowed through any firewall and (if relevant) port forwarded from your router to the host that nginx and certbot are being installed on. Also, you need a domain or subdomain to use for your AMP web panel - such as `mydomain.com` or `amp.mydomain.com`. **Note that subdirectories of a domain (for example `mydomain.com/amp`) cannot be used for this purpose.**
 
+Whatever method is used, it's highly desirable to let AMP set up the nginx reverse proxy for you. However, if your use case does not support that, see the [manual setup instructions](https://github.com/CubeCoders/AMP/wiki/Setting-up-secure-HTTP-with-AMP#manual-nginx-reverse-proxy-setup-advanced) below.
+
+## Option 1
+
 The simplest option for distributions that support using the `getamp.sh` script is simply to run the following as `root`:
 
 ```
 bash <(wget -qO- getamp.sh) postSetupHTTPS
 ```
 This will run the HTTPS setup part of the `getamp.sh` script, installing and configuring nginx and certbot and ensuring all dependencies are installed. It will secure the main AMP web panel (the ADS instance). The nginx configuration will be stored in `/etc/nginx/conf.d/`.
+
+## Option 2
 
 If the `getamp.sh` script is not supported for your distribution, or if you have a special use case (for example, you want AMP to configure HTTPS for an individual game instance), then you can use the following command as `root`:
 
@@ -34,19 +40,19 @@ Before running this command ensure that the required dependencies are installed:
    ```
 Again, the nginx configuration will be stored in `/etc/nginx/conf.d/`.
 
-Whatever method is used, it's highly desirable to let AMP set up the nginx reverse proxy for you. However, if your use case does not support that, see the [manual setup instructions](https://github.com/CubeCoders/AMP/wiki/Setting-up-secure-HTTP-with-AMP#manual-nginx-reverse-proxy-setup-advanced) below.
+## Note for users that have a distro that uses SELinux: (CentOS, RHEL, Fedora, etc.)
 
-### Note for users that have a distro that uses SELinux: (CentOS, RHEL, Fedora, etc.)
-In order for NGINX to talk to local services (such as AMP), it must be in the **permissive** domain. To set it as such, run the following as root:
+In order for nginx to talk to local services (such as AMP), it must be in the **permissive** domain. To set it as such, run the following as root:
 ```
 semanage permissive -a httpd_t
 ```
-Additionally, you must allow NGINX to relay and connect to AMP's port. You can do this by running as root:
+Additionally, you must allow nginx to relay and connect to AMP's port. You can do this by running as root:
 ```
 setsebool -P httpd_can_network_relay 1
 setsebool -P httpd_can_network_connect 1
 ```
-For more information about NGINX and SELinux, visit [Modifying SELinux Settings for Full NGINX Functionality](https://www.nginx.com/blog/using-nginx-plus-with-selinux/) - (External Webpage)
+For more information about nginx and SELinux, visit [Modifying SELinux Settings for Full NGINX Functionality](https://www.nginx.com/blog/using-nginx-plus-with-selinux/)
+
 # Internal HTTPS implementation
 
 AMP has built in support for HTTPS with its internal application server. AMP requires a certificate in PFX format with a passphrase. You can use `ampinstmgr convertcertificate` to convert a standard .cert + .key file pair into a PFX on Linux systems.

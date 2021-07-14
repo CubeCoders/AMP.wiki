@@ -31,7 +31,7 @@ Dedicated modules allow applications to have additional functionality, for examp
 |:------|:-----|:-----|:-----|
 |Valheim|✅|✅||
 |Valheim Plus|✅|✅||
-|The Forest|❌|✅|AMP Exclusive|
+|Kaboom!|❌|✅|AMP Exclusive|
 
 # Applications running under the srcds module
 

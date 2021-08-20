@@ -153,18 +153,18 @@ This data is stored in `metaconfig.json` alongside `configmanifest.json`.
 
 	[
 		{
-			ConfigFile: "/Path/To/App/ConfigFile.ini", //AMP automatically guesses the type of file based on the extension	
-			Subsections: [
+			"ConfigFile": "/Path/To/App/ConfigFile.ini", //AMP automatically guesses the type of file based on the extension	
+			"Subsections": [
 				{
-					Heading: "Network",
-					SettingMappings: {
+					"Heading": "Network",
+					"SettingMappings": {
 						"IP": "ServerIP",		//The key maps to the key in App.CommandLineVars, the value is what 				
 						"Port": "ServerPort"	//will be used as the setting name in the resulting ini file.
 					}
 				},
 				{
-					Heading: "Gameplay",
-					SettingMappings: {
+					"Heading": "Gameplay",
+					"SettingMappings": {
 						"MaxPlayers": "MaxPlayers",	
 						"EnableSomething": "SomethingIsEnabled"
 					}
@@ -172,13 +172,13 @@ This data is stored in `metaconfig.json` alongside `configmanifest.json`.
 			]
 		},
 		{
-			ConfigFile: "/Path/To/App/server.properties",	//AMP can't guess the config file type, so we tell it on the next line
-			ConfigType: "kvp",								//Acceptable values are "auto", "ini" and "kvp"
-			ConfigSeparator: "=",
-			Subsections: [
+			"ConfigFile": "/Path/To/App/server.properties",	//AMP can't guess the config file type, so we tell it on the next line
+			"ConfigType": "kvp",								//Acceptable values are "auto", "ini" and "kvp"
+			"ConfigSeparator": "=",
+			"Subsections": [
 				{
-					Heading: "$root",			//Ini files have multiple headings, but KVP files don't. Use $root in
-					SettingMappings: {			//this cirucumstance and only have on set of categores.
+					"Heading": "$root",			//Ini files have multiple headings, but KVP files don't. Use $root in
+					"SettingMappings": {			//this cirucumstance and only have on set of categores.
 						"IP": "ServerIP",
 						"Port": "ServerPort"
 					}

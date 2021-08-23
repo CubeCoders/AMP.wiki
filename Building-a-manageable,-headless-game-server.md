@@ -19,6 +19,7 @@ This document is a series of short bullet-point issues that game developers and 
  * Command line flags should be able to change the value of any setting, and take precedent over those found in any config file(s).
  * Config files should be human and machine readable/writable, using an appropriate format. XML for example is not suitable for basic key/value pairings. JSON isn't too bad, but a simple Key=Value settings file is ideal.
  * If possible the server should have an option to re-load its config file at runtime.
+ * Avoid mixing critical settings (networking settings, player limits) with gameplay settings in the same file. Use multiple config files if necessary.
 
 ## Running/Managing the server
 

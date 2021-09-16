@@ -1,3 +1,5 @@
+### _This page was contributed by a member of the AMP community_
+
 To use Caddy with AMP you can download the latest version from https://caddyserver.com/ or compile it yourself.
 
 The configuration file below is experimental but should work, just change the domain at the top to yours.  Caddy automatically handles Let's Encrypt certificates and requires port 80 or 443 to complete the challenge.

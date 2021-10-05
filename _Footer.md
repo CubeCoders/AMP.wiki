@@ -1,1 +1,1 @@
-© 2021 CubeCoders Limited (BTW Anyone can Edit this thing)
+©2021 CubeCoders Limited

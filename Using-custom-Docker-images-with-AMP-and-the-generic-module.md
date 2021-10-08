@@ -26,7 +26,7 @@ The `ENTRYPOINT` and `RUN` lines need to remain as-is to start the AMP instance 
 
 # Accessing data
 
-The AMP instance itself gets mounted at `/AMP/` inside the container. AMP uses mount binds so the base instance data exists within AMPs normal directory structure.
+The AMP instance itself gets mounted at `/AMP/` inside the container. AMP uses mount binds so the base instance data exists within AMPs normal directory structure on the host.
 
 So for example, if you had an instance called `NodeJSApp01` - it would likely be located at `/home/amp/.ampdata/instances/NodeJSApp01` on disk on the host, but within the container it will always be at `/AMP/` regardless.
 

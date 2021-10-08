@@ -22,7 +22,13 @@ The `ampbase` image dumps the apt cache, so it's necessary to run an `apt-get up
 
 After that you can install whatever other packages and dependencies you like. This script also then cleans the apt cache again to save on space.
 
-The `ENTRYPOINT` and `RUN` lines need to remain as-is to start the AMP instance that will be running inside the container. AMP itself will then take responsibility for actually running the application.
+The `ENTRYPOINT` and `RUN` lines need to remain as-is to start the AMP instance that will be running inside the container. AMP itself will then take responsibility for actually running the application. `ampstart.sh` comes from the base image and is responsible for taking care of dropping permissions and then invoking AMP with the appropriate arguments.
+
+# Accessing data
+
+The AMP instance itself gets mounted at `/AMP/` inside the container. AMP uses mount binds so the base instance data exists within AMPs normal directory structure.
+
+So for example, if you had an instance called `NodeJSApp01` - it would likely be located at `/home/amp/.ampdata/instances/NodeJSApp01` on disk on the host, but within the container it will always be at `/AMP/` regardless.
 
 # Using your custom image
 

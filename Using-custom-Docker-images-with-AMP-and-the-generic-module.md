@@ -6,6 +6,8 @@ This method makes it easier to leverage the 'common' AMP base while adding your 
 
 # Sample dockerfile
 
+Your dockerfile must be FROM the ampbase image. Existing images cannot be used unmodified.
+
 ```
 FROM cubecoders/ampbase
 

@@ -41,17 +41,67 @@ AMP uses regular expressions to match incoming messages. All such expressions mu
 |UseRandomAdminPassword|If set to true, a randomly generated admin password will be used each start, replacing the value in RandomAdminPassword - recommended for insecure protocols|
 |MaxUsers|The maximum number of users supported by the application|
 |AdminMethod|How AMP will interact with the application to provide a console. Must be one of the following:<br/><br/>• STDIO<br/>• SourceRCON<br/>• TelnetRCON<br/>• QuakeRCON<br/>• BattlEyeRCON<br/>• WebRCON<br/>• PinballWizard (Application is deaf, dumb and blind)|
-|UpdateSources|An array of Update Source objects to allow for applications that require multiple stages to perform an update. The update object fields are the exact same as the 'UpdateSource' settings that follow.|
-|UpdateSource|How AMP will update the application. Must be one of the following:<br/><br/>• None<br/>• FetchURL - Downloads from a fixed URL set by UpdateSourceData to the RootDir<br/>• CopyFilePath - Copies a file or a directory from UpdateSourceData to the RootDir.<br/>• SteamCMD - Downloads an application whose app ID is set in UpdateSourceData into the RootDir<br/>• Executable - Runs an executable/shell script (not bat files!) whose name is defined in UpdateSourceData and arguments from UpdateSourceArgs|
-|UpdateSourceData|The data used by the UpdateSource method as described above|
-|UpdateSourceArgs|Executable arguments used when UpdateSource is set to Executable|
-|UpdateSourceVersion|Additional version information for update sources. Used as the 'beta' tag if the UpdateSource is SteamCMD|
+|UpdateSources|An array of Update Source objects to allow for applications that require multiple stages to perform an update. See 'Update Sources' below.|
 |SteamUpdateAnonymousLogin|true/false - Whether or not the application can be downloaded anonymously when using SteamCMD|
 |SteamForceWindowsVersion|true/false - If true, AMP will explicitly try and download a Windows version of the application, regardless of what platform it is running on|
 |SteamForceLoginPrompt|true/false - If true, AMP will always try and prompt for a steam login without waiting to see if one is required.|
+|RapidStartup|true/false - If true, AMP will not show a progress indicator for startups or shutdowns. For applications that complete their startup sequence within a few seconds.|
+
+## Update Sources
+
+The update sources is a JSON object array defining a set of steps that AMP will perform when performing an update.
+
+|Field|Description|
+|-|-|
+|UpdateStageName|The name of this current update step as displayed to the user.|
+|UpdateSourcePlatform|The OS that this update stage is performed on. Used to allow different stages/steps for different OSs within the same configuration. Acceptable values are "Windows", "Linux" or "All"|
+|UpdateSource|How AMP will update the application. Must be one of the following:<br/><br/>• None<br/>• FetchURL - Downloads from a fixed URL set by UpdateSourceData to the RootDir<br/>• CopyFilePath - Copies a file or a directory from UpdateSourceData to the RootDir.<br/>• SteamCMD - Downloads an application whose app ID is set in UpdateSourceData into the RootDir<br/>• Executable - Runs an executable/shell script (not bat files!) whose name is defined in UpdateSourceData and arguments from UpdateSourceArgs<br/>• GithubRelease - Downloads the latest release from a Github repo where the repo author/name is defined in UpdateSourceArgs and the specific file to download is in UpdateSourceData.<br/• SetExecutableFlag - Linux only, marks the filename listed in UpdateSourceArgs as executable.<br/>• CreateSymlink - Linux only, Creates a symlink pointing to the file/directory listed in UpdateSourceArgs with the name/location specified in UpdateSourceData|
+|UpdateSourceData|The data used by the UpdateSource method as described above|
+|UpdateSourceArgs|Executable arguments used when UpdateSource is set to Executable|
+|UpdateSourceVersion|Additional version information for update sources. Used as the 'beta' tag if the UpdateSource is SteamCMD|
+|UpdateSourceTarget|For file downloads, where the downloaded file should be saved if it's not to be in the instances Root Directory|
 |UnzipUpdateSource|If the update source is FetchURL or CopyFilePath, AMP will unzip the target file after downloading/copying it|
 |OverwriteExistingFiles|If the update source is FetchURL or CopyFilePath, existing files will be overwritten if this is set to true|
-|RapidStartup|true/false - If true, AMP will not show a progress indicator for startups or shutdowns. For applications that complete their startup sequence within a few seconds.|
+
+Examples:
+
+A single-stage update step that downloads App ID 896660 from Steam:
+
+    App.UpdateSources=[{"UpdateStageName": "SteamCMD Download","UpdateSourcePlatform": "All", "UpdateSource": "SteamCMD", "UpdateSourceData": "896660"}]
+
+A multi-stage update that downloads App ID 896660 from Steam, and then downloads an extra file from the latest GitHub release for a mod - fetching a different file for each platform (WindowsServer.zip or UnixServer.zip) which get extracted once downloaded.
+
+    App.UpdateSources=[{"UpdateStageName": "SteamCMD Download","UpdateSourcePlatform": "All", "UpdateSource": "SteamCMD", "UpdateSourceData": "896660"},{"UpdateStageName": "Fetch ValheimPlus from Github","UpdateSourcePlatform": "Windows", "UpdateSource": "GithubRelease", "UpdateSourceArgs": "valheimPlus/ValheimPlus", "UpdateSourceData": "WindowsServer.zip", "UnzipUpdateSource": true, "OverwriteExistingFiles": true},{"UpdateSourcePlatform": "Linux", "UpdateSource": "GithubRelease", "UpdateSourceArgs": "valheimPlus/ValheimPlus", "UpdateSourceData": "UnixServer.zip", "UnzipUpdateSource": true, "OverwriteExistingFiles": true}]
+
+With the JSON pretty-printed, the data is as follows:
+
+```
+[
+  {
+    "UpdateStageName": "SteamCMD Download",
+    "UpdateSourcePlatform": "All",
+    "UpdateSource": "SteamCMD",
+    "UpdateSourceData": "896660"
+  },
+  {
+    "UpdateStageName": "Fetch ValheimPlus from Github",
+    "UpdateSourcePlatform": "Windows",
+    "UpdateSource": "GithubRelease",
+    "UpdateSourceArgs": "valheimPlus/ValheimPlus",
+    "UpdateSourceData": "WindowsServer.zip",
+    "UnzipUpdateSource": true,
+    "OverwriteExistingFiles": true
+  },
+  {
+    "UpdateSourcePlatform": "Linux",
+    "UpdateSource": "GithubRelease",
+    "UpdateSourceArgs": "valheimPlus/ValheimPlus",
+    "UpdateSourceData": "UnixServer.zip",
+    "UnzipUpdateSource": true,
+    "OverwriteExistingFiles": true
+  }
+]
+```
 
 ## Console
 

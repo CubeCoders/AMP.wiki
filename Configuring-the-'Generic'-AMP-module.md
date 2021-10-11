@@ -4,6 +4,10 @@ You can find existing configurations here: [Generic module templates](https://gi
 
 You'll need to edit `GenericModule.kvp` with a text editor such as Notepad++. The configuration is split into three sections: Application, Console and Meta
 
+## Online Configuration Generator
+
+We have supplied an online configuration tool to help you produce these configurations at https://config.getamp.sh/ - Not all features of the Generic module are supported at this time, but it can handle many use cases and is a great starting point to then expand upon.
+
 ## Information about using SteamCMD to update
 
 The SteamCMD plugin will place the actual downloaded server data in a directory whose name is the app ID. This means you'll need to include this in your working directory and executable filenames.

@@ -6,7 +6,11 @@ You'll need to edit `GenericModule.kvp` with a text editor such as Notepad++. Th
 
 ## Online Configuration Generator
 
-We have supplied an online configuration tool to help you produce these configurations at https://config.getamp.sh/ - Not all features of the Generic module are supported at this time, but it can handle many use cases and is a great starting point to then expand upon.
+We have supplied an [online configuration tool](https://config.getamp.sh/) to help you produce these configurations - Not all features of the Generic module are supported at this time, but it can handle many use cases and is a great starting point to then expand upon.
+
+## Using custom Docker images
+
+On Linux, if your application has a high number of extra dependencies that may be undesirable to install on the host system (such as NodeJS or extra databases/caching layers such as MongoDB or Redis) you can build your own Docker containers based on the standard base image and have AMP use that: See [Using custom Docker images with AMP and the generic module](Using-custom-Docker-images-with-AMP-and-the-generic-module).
 
 ## Information about using SteamCMD to update
 
@@ -67,7 +71,7 @@ The update sources is a JSON object array defining a set of steps that AMP will 
 |UnzipUpdateSource|If the update source is FetchURL or CopyFilePath, AMP will unzip the target file after downloading/copying it|
 |OverwriteExistingFiles|If the update source is FetchURL or CopyFilePath, existing files will be overwritten if this is set to true|
 
-Examples:
+### Examples:
 
 A single-stage update step that downloads App ID 896660 from Steam:
 
@@ -134,6 +138,7 @@ These settings don't affect the modules behaviour and are used purely for inform
 |ConfigManifest|If the module has an available configuration manifest, what the default filename is within ADSs store|
 |MetaConfigManifest|If the module has an available meta config manifest, what the default filename is within ADSs store|
 |ConfigRoot|The name of the kvp file containing this data as it appears within ADSs store|
+|SpecificDockerImage|If using a custom docker image for this instance, the name of the image to use. Setting this automatically makes the instance depend on Docker and makes it only usable on Linux.|
 
 # Configuration Manifest
 

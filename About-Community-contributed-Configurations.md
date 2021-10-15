@@ -4,4 +4,4 @@ CubeCoders validates that the templates are reasonably safe and follow the same 
 
 If you have concerns about using these configurations, then we'd recommend making use of AMPs  Docker functionality on Linux to isolate these instances from the rest of your system.
 
-[Read more about custom AMP templates](https://github.com/CubeCoders/AMPTemplates)
+[Read more about custom AMP templates](https://github.com/CubeCoders/AMPTemplates#readme)

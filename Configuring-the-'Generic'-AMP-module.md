@@ -210,9 +210,17 @@ Meta Manifests allow the generic module to produce configuration files in variou
 
 This data is stored in `metaconfig.json` alongside `configmanifest.json`.
 
+
 	[
 		{
-			"ConfigFile": "/Path/To/App/ConfigFile.ini", //AMP automatically guesses the type of file based on the extension	
+			"ConfigFile": "ConfigFile.json",
+				//If AutoMap is enabled, it is required that the file alreaady exists for AMP to use as a template.
+				//AMP will then automatically map the field values based on the ParamFieldName. You can use 
+				//The JPath syntax (foo.bar.baz) to use if you need to access a nested structure.
+			"AutoMap": true
+		},
+		{
+			"ConfigFile": "ConfigFile.ini", //AMP automatically guesses the type of file based on the extension	
 			"Subsections": [
 				{
 					"Heading": "Network",
@@ -231,13 +239,13 @@ This data is stored in `metaconfig.json` alongside `configmanifest.json`.
 			]
 		},
 		{
-			"ConfigFile": "/Path/To/App/server.properties",	//AMP can't guess the config file type, so we tell it on the next line
-			"ConfigType": "kvp",								//Acceptable values are "auto", "ini" and "kvp"
+			"ConfigFile": "server.properties",	//AMP can't guess the config file type, so we tell it on the next line
+			"ConfigType": "kvp",				//Acceptable values are "auto", "ini" and "kvp"
 			"ConfigSeparator": "=",
 			"Subsections": [
 				{
 					"Heading": "$root",			//Ini files have multiple headings, but KVP files don't. Use $root in
-					"SettingMappings": {			//this cirucumstance and only have on set of categores.
+					"SettingMappings": {		//this cirucumstance and only have on set of categores.
 						"IP": "ServerIP",
 						"Port": "ServerPort"
 					}

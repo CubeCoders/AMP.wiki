@@ -206,7 +206,7 @@ The `FieldName` field maps the setting to the matching key in the `App.CommandLi
 
 # Meta Configuration Manifest
 
-Meta Manifests allow the generic module to produce configuration files in various formats for applications that don't accept command line arguments for configuration. At this time `ini` and kvp-style (`key=value`), and simple JSON (no nested structures) formats are supported.
+Meta Manifests allow the generic module to produce configuration files in various formats for applications that don't accept command line arguments for configuration. At this time `ini` and kvp-style (`key=value`). If using AutoMap then nested JSON structures are supported.
 
 This data is stored in `metaconfig.json` alongside `configmanifest.json`.
 

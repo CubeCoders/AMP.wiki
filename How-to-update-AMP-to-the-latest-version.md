@@ -56,6 +56,8 @@ This will update all packages on your system. If you want to only update AMP the
 
 ## Windows
 
+It is not usually necessary to update the Windows instance manager. We advise against doing this unless there is a particular change that affects you.
+
  * Make sure all instances are fully stopped. You can do this by running `ampinstmgr stopall` in the command prompt
  * Download a [fresh copy of the installer](https://cubecoders.com/Downloads/AMPSetup.msi) and running the setup as an upgrade.
  * **Reboot the system**

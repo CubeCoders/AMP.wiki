@@ -32,6 +32,7 @@ Dedicated modules allow applications to have additional functionality, for examp
 |Avorion|❌|✅|Community contributed configuration|
 |Kaboom!|❌|✅|AMP Exclusive|
 |Last Oasis|✅|✅|Additional account required via https://myrealm.lastoasis.gg/|
+|Satisfactory|✅|✅||
 |Squad|✅|✅|Community contributed configuration|
 |Valheim|✅|✅||
 |Valheim Plus|✅|✅||

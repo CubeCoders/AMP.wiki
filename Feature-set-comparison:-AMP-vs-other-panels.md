@@ -11,8 +11,9 @@ Only features that are officially supported by the applications developers are i
 | SDK and sample code for new features | ✅ SDK available for Visual Studio, plus sample source code for modules and sample configurations | ❌ No SDK | ❌ No SDK |
 | Fine-grain permissions system | ✅ On a global or per-instance basis, all AMP features or individual settings can be locked out from users | ❌ Limited selection of fixed roles with zero customization | ❌ No roles, limited user-driven permissions system | 
 | Docker Support for games | ✅ Optional on Linux, instances can run either inside or outside of containers. | ✅ Optional | ✅ Mandatory, games must run inside of containers even if unwanted ⚠️ |
-| Automatic firewall configuration | ✅ Automatic firewall configuration for new instances available for UFW, FirewallD, iptables and Windows Defender Firewall | ❌ No automatic firewall configuration | ❌ No automatic firewall configuration |
+| Automatic firewall configuration | ✅ Automatic firewall configuration available for UFW, FirewallD, iptables and Windows Defender Firewall | ❌ No automatic firewall configuration | ❌ No automatic firewall configuration |
 | Updates via system package manager | ✅ Maintained DEB and RPM package repositories for installation and updates. | ❌ Updates applied by re-running setup, no repository | ❌ Multiple steps required to update, no repository |
 | Automatic HTTPS setup | ✅ Available on Linux via LetsEncrypt, configured automatically by setup script when given a domain. | ❌ Manual configuration required | ❌ Manual configuration required |
 | Mobile App | ✅ Progressive web app, offers to install when visiting panel on mobile devices (HTTPS required) | ❌ No mobile app | ❌ No mobile app |
 | Single-Sign-On Support | ✅ SSO provided via LDAP support. Provides group integration so users added to specific LDAP groups are automatically assigned AMP roles. | ❌ No SSO Support  | ❌ No SSO Support |
+| ARM64/AArch64 Support | ✅ Native AArch64/ARM64 builds available. Supported on Raspberry Pi, Neoverse-N1 and other ARM64 platforms. | ❌ No ARM support. |❌ No ARM support. |

@@ -1,15 +1,15 @@
 # Feature Comparison
 
-|Edition|Instances Per Licence|Friends & Family Instances|Instance Templates|Commercial Usage|Custom Branding|[CI Build](AMP-Release-Streams) Access|
-|-|-|-|-|-|-|-|
-|[Professional](https://cubecoders.com/AMP#buyAMP)|5|❌|❌|❌|❌|❌|
-|[Network Standard](https://cubecoders.com/AMPNetworkEdition)|50|✅|❌|❌|✅|❌|
-|[Network Premium](https://cubecoders.com/AMPNetworkEdition)|Unlimited*|✅|✅|❌|✅|✅|
-|[Patreon](https://patreon.com/cubecoders)|30|❌|❌|❌|✅|✅|
-|[Enterprise](https://manage.cubecoders.com/AMPEnterprise)|As-priced|✅|✅|✅|✅|✅|
-|Black|20|✅|✅|❌*|✅|✅|
-|Platinum|Unlimited|✅|✅|✅|✅|✅|
-|Developer|N/A|N/A|N/A|N/A|N/A|N/A|
+|Edition|Instances Per Licence|Friends & Family Instances|Instance Templates|Commercial Usage|Custom Branding|[CI Build](AMP-Release-Streams) Access|SSO/LDAP support|
+|-|-|-|-|-|-|-|-|
+|[Professional](https://cubecoders.com/AMP#buyAMP)|5|❌|❌|❌|❌|❌|❌|
+|[Network Standard](https://cubecoders.com/AMPNetworkEdition)|50|✅|❌|❌|✅|❌|✅|
+|[Network Premium](https://cubecoders.com/AMPNetworkEdition)|Unlimited*|✅|✅|❌|✅|✅|✅|
+|[Patreon](https://patreon.com/cubecoders)|30|❌|❌|❌|✅|✅|✅|
+|[Enterprise](https://manage.cubecoders.com/AMPEnterprise)|As-priced|✅|✅|✅|✅|✅|✅|
+|Black|20|✅|✅|❌*|✅|✅|✅|
+|Platinum|Unlimited|✅|✅|✅|✅|✅|✅|
+|Developer|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
 
 # About AMP Editions
 

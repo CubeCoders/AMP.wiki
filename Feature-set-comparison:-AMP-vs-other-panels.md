@@ -1,5 +1,7 @@
 AMP of course isn't the only game server panel. This table lists some core features, and which available panels support each.
 
+Only features that are officially supported by the applications developers are included. Unsupported or 3rd party modifications are not taken into account.
+
 | Feature | AMP | Multicraft | Pterodactyl |
 |--------------------------------------|-----------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
 | Easy Installation | ✅ Single-command install script | ✅ Mostly automated, some manual steps required | ❌ Multiple dependencies, long and complex installation process |

@@ -14,5 +14,5 @@ Only features that are officially supported by the applications developers are i
 | Automatic firewall configuration | ✅ Automatic firewall configuration for new instances available for UFW, FirewallD and iptables | ❌ No automatic firewall configuration | ❌ No automatic firewall configuration |
 | Updates via system package manager | ✅ Maintained DEB and RPM package repositories for installation and updates. | ❌ Updates applied by re-running setup, no repository | ❌ Multiple steps required to update, no repository |
 | Automatic HTTPS setup | ✅ Available on Linux via LetsEncrypt, configured automatically by setup script when given a domain. | ❌ Manual configuration required | ❌ Manual configuration required |
-| Mobile App | ✅ Progressive web app, offers to install when visiting panel on mobile devices (HTTPS required) | ❌ No mobile app | ❌ No mobile app, unofficial discontinued app |
+| Mobile App | ✅ Progressive web app, offers to install when visiting panel on mobile devices (HTTPS required) | ❌ No mobile app | ❌ No mobile app |
 | Single-Sign-On Support | ✅ SSO provided via LDAP support. Provides group integration so users added to specific LDAP groups are automatically assigned AMP roles. | ❌ No SSO Support  | ❌ No SSO Support |

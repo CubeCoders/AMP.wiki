@@ -2,6 +2,8 @@ AMP itself runs natively on AArch64 / ARM64 systems - but most applications do n
 
 Applications that only run using Cross-Platform eXecution (CPx) have a large performance overhead, and are not recommended on low-power ARM systems such as the Raspberry Pi and generally perform best on server-class hardware.
 
+As a general rule, applications that run via Java or Mono can be made to run on ARM hardware without significant work.
+
 |Application|Native|Notes|
 |-|-|-|
 |Minecraft - Java Edition|✅|Runs normally using standard Java packages|

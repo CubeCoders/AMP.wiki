@@ -21,7 +21,7 @@ Configuration
  * [Backup Exclusions](Backup-Exclusions) to omit unwanted files or directories from AMP backups.
  * [Managing user permissions in AMP](Managing-user-permissions-in-AMP) to control what users can do.
  * [Reconfiguring the Auth Server URL](Reconfiguring-the-Auth-Server-URL).
-* [Using-LDAP-authentication-with-AMP](Using LDAP authentication with AMP) for single-sign-on.
+ * [Using LDAP authentication with AMP](Using-LDAP-authentication-with-AMP) for single-sign-on.
 
 Deployment
 ---

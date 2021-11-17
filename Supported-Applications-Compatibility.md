@@ -8,6 +8,8 @@ Dedicated modules allow applications to have additional functionality, for examp
 
 ## List of applications/games supported by AMP and their support on each platform.
 
+ARM64 and AArch64 compatibility are [listed separately](AArch64-%5C-ARM64-Compatibility).
+
 <!--= |Cube World|✅|❌|Only the original Alpha. The Beta does not include a standalone headless server at this time.| !--->
 
 |Application|Windows|Linux|Notes|

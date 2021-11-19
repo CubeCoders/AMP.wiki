@@ -253,3 +253,34 @@ This data is stored in `metaconfig.json` alongside `configmanifest.json`.
 			]
 		}
 	]
+
+# Using Proton to run Windows-only servers on Linux
+
+You can adapt a Windows-only configuration to run on Linux by using Proton - VALVe's Windows compatibility layer.
+
+## Command line flags
+
+Add a Linux-specific command line flag to invoke Proton with:
+
+    App.LinuxCommandLineArgs=run {{$ExecutableWin}}
+    App.ExecutableLinux=1580130/proton
+
+Then add `{{$PlatformArgs}}` to the start of your main arguments:
+
+    App.CommandLineArgs={{$PlatformArgs}} .......
+
+Assuming we're using Proton 6.3 which has a Steam App ID of **_1580130_**, we then adjust `App.EnvironmentVariables` to add the `STEAM_COMPAT_DATA_PATH` and  `STEAM_COMPAT_CLIENT_INSTALL_PATH` variables as follows:
+
+    App.EnvironmentVariables={"LD_LIBRARY_PATH": "./linux64:%LD_LIBRARY_PATH%", "SteamAppId": "{{$SteamAppID}}", "STEAM_COMPAT_DATA_PATH": "{{$FullRootDir}}/1580130", "STEAM_COMPAT_CLIENT_INSTALL_PATH", "{{$FullRootDir}}/1580130"}
+
+## Update Stages
+
+If the application is downloaded using SteamCMD, then you need to add the `"ForceDownloadPlatform": "Windows"` flag to the existing download stage to force SteamCMD to download the Windows Version. E.g.
+
+    {"UpdateStageName": "SteamCMD Download","UpdateSourcePlatform": "All", "UpdateSource": "SteamCMD", "UpdateSourceData": "728470", "ForceDownloadPlatform": "Windows"}
+
+Then we need to add an additional platform-specific stage to download Proton using the same AppID as before:
+
+    {"UpdateStageName": "Proton Compatibility Layer", "UpdateSourcePlatform": "Linux", "UpdateSource": "SteamCMD", "UpdateSourceData":"1580130"}
+
+This should go at the end so the first update stage remains the actual game server itself.

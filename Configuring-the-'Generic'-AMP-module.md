@@ -258,6 +258,8 @@ This data is stored in `metaconfig.json` alongside `configmanifest.json`.
 
 You can adapt a Windows-only configuration to run on Linux by using Proton - VALVe's Windows compatibility layer.
 
+This example assumes we're using Proton 6.3 which has a Steam App ID of **_1580130_**. If the application requires a different version, you should look up the steam app ID for it and replace that number with it everywhere in the below samples.
+
 ## Command line flags
 
 Add a Linux-specific command line flag to invoke Proton with:
@@ -269,7 +271,7 @@ Then add `{{$PlatformArgs}}` to the start of your main arguments:
 
     App.CommandLineArgs={{$PlatformArgs}} .......
 
-Assuming we're using Proton 6.3 which has a Steam App ID of **_1580130_**, we then adjust `App.EnvironmentVariables` to add the `STEAM_COMPAT_DATA_PATH` and  `STEAM_COMPAT_CLIENT_INSTALL_PATH` variables as follows:
+We then adjust `App.EnvironmentVariables` to add the `STEAM_COMPAT_DATA_PATH` and  `STEAM_COMPAT_CLIENT_INSTALL_PATH` variables as follows:
 
     App.EnvironmentVariables={"LD_LIBRARY_PATH": "./linux64:%LD_LIBRARY_PATH%", "SteamAppId": "{{$SteamAppID}}", "STEAM_COMPAT_DATA_PATH": "{{$FullRootDir}}/1580130", "STEAM_COMPAT_CLIENT_INSTALL_PATH", "{{$FullRootDir}}/1580130"}
 

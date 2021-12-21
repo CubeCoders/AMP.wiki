@@ -241,7 +241,7 @@ This data is stored in `metaconfig.json` alongside `configmanifest.json`.
 		{
 			"ConfigFile": "server.properties",	//AMP can't guess the config file type, so we tell it on the next line
 			"ConfigType": "kvp",				//Acceptable values are "auto", "ini" and "kvp"
-			"ConfigSeparator": "=",
+			"ConfigFormat": "{0}={1}",   //{0} is replaced with the setting key and {1} with the value.
 			"Subsections": [
 				{
 					"Heading": "$root",			//Ini files have multiple headings, but KVP files don't. Use $root in

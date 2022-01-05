@@ -158,7 +158,7 @@ They consist of an array of setting objects. Below is a fictional example that c
 			"Category": "Setting Category", // Settings are automatically grouped together based on their category.
 			"IncludeInCommandLine": true,	// If this is true then it'll be included automatically by {{$FormattedArgs}}
 			"ParamFieldName": "somefield",	// If this setting is included in the formatted command line flags, what the name of the field is.
-			"Hidden": false,		// If this is true the input will be read-only.
+			"Hidden": false,		// If this is true the input will not be displayed and set to read-only for API calls.
 			"DefaultValue": "Some sensible default",
 		},
 		//Numeric field example:

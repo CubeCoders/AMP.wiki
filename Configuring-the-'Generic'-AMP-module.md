@@ -32,9 +32,9 @@ AMP uses regular expressions to match incoming messages. All such expressions mu
 |ExecutableWin|The filename that is to be started if the OS is Windows. It can either be a relative path from RootDir or an absolute path|
 |ExecutableLinux|The filename that is to be started if the OS is Linux. It can either be a relative path from RootDir or an absolute path|
 |Compatibility|This setting applies special compatibility tweaks to allow AMP to work with certain misbehaving applications. Values can be combined by adding them together.<br/><br/>• 0 - None<br/>• 1 - Linux buffered console<br/>• 2 - Windows Buffered Console<br/>• 4 - Windows Unity Compatibility|
-|CommandLineArgs|The command line arguments to be used. Extra values from CommandLineVars can be substituted in by enclosing their names in double-curly braces. E.g. `-Map {{Map}}` - Settings from this table may be included by prefixing their name with a $ E.g. `-MaxPlayers {{$MaxUsers}} -Port {{$ApplicationPort1}}. You can also use {{$FormattedArgs}} to have automatically generated command line flags`|
-|CommandLineVars|A JSON formatted dictionary of variable names and their values. E.g. `{"MaxPlayers": 4, "Port": 27100}`
-|EnvironmentVariables|A dictionary of environment variables and values, same syntax as CommandLineVars|
+|CommandLineArgs|The command line arguments to be used. Extra values from AppSettings can be substituted in by enclosing their names in double-curly braces. E.g. `-Map {{Map}}` - Settings from this table may be included by prefixing their name with a $ E.g. `-MaxPlayers {{$MaxUsers}} -Port {{$ApplicationPort1}}. You can also use {{$FormattedArgs}} to have automatically generated command line flags`|
+|AppSettings|A JSON formatted dictionary of variable names and their values. These can be useful in CommandLineArgs and metaconfig files (Will not work with AutoMap). E.g. `App.AppSettings={"MaxPlayers": 4, "Port": 27100}`
+|EnvironmentVariables|A dictionary of environment variables and values, same syntax as AppSettings|
 |CommandLineParameterFormat|The format to be used for automatically generated command line flags, where {0} is the key and {1} is the value. By default this is `+{0} "{1}"` which might output for example `+ServerIP "0.0.0.0"`|
 |ExitMethod|Determines how to stop the application. Must be one of the following:<br/><br/>• Kill - Kills the process outright<br/>• EndStream - Closes the standard input stream<br/>• CtrlC - Sends a CTRL+C to the standard input stream<br/>• CtrlD - Sends a CTRL+D to the standard input stream<br/>• Esc - Sends an escape character to the standard input stream<br/>• String - Sends the value of the ExitString setting to standard input/rcon.<br/>• SIGTERM - Sends a SIGTERM signal to the process (Linux Only)<br/>• SIGKILL - Sends a SIGKILL signal to the process (Linux Only)<br/>• WM_CLOSE - Attempts to send a close signal to the applications main window (Windows Only)<br/>• OS_CLOSE - Sends a SIGINT on Linux, and a WM_EXIT on Windows.|
 |ExitString|The string to be sent the standard input or RCON to stop the application if the `ExitMethod` is set to `String`|
@@ -153,22 +153,24 @@ They consist of an array of setting objects. Below is a fictional example that c
 		{
 			"DisplayName": "Plain text",
 			"Description": "This setting accepts arbritary text as a value.",
-			"FieldName": "SomeField", 		// This maps to 'SomeField' in App.CommandLineVars
+			"FieldName": "SomeField", 		// This maps to 'SomeField' in App.AppSettings
 			"InputType": "text",
 			"Category": "Setting Category", // Settings are automatically grouped together based on their category.
 			"IncludeInCommandLine": true,	// If this is true then it'll be included automatically by {{$FormattedArgs}}
 			"ParamFieldName": "somefield",	// If this setting is included in the formatted command line flags, what the name of the field is.
+			"Hidden": false,		// If this is true the input will be read-only.
 			"DefaultValue": "Some sensible default",
 		},
 		//Numeric field example:
 		{
 			"DisplayName": "Numeric",
 			"Description": "This setting only accepts numbers.",
-			"FieldName": "SomeField", 		// This maps to 'SomeField' in App.CommandLineVars
+			"FieldName": "SomeField", 		// This maps to 'SomeField' in App.AppSettings
 			"InputType": "number",
 			"Category": "Setting Category", 
 			"IncludeInCommandLine": true,	
 			"ParamFieldName": "somenumericfield",	
+			"Hidden": false,
 			"DefaultValue": "5" 			// The default value still needs to be a string even though the input type is a number.
 		}
 		//Checkbox example:
@@ -204,7 +206,7 @@ They consist of an array of setting objects. Below is a fictional example that c
 		},
 	]
 
-The `FieldName` field maps the setting to the matching key in the `App.CommandLineVars` dictionary. If the key doesn't exist then it'll be created automatically using the value supplied as the `DefaultValue`.
+The `FieldName` field maps the setting to the matching key in the `App.AppSettings` dictionary. If the key doesn't exist then it'll be created automatically using the value supplied as the `DefaultValue`.
 
 # Meta Configuration Manifest
 
@@ -227,7 +229,7 @@ This data is stored in `metaconfig.json` alongside `configmanifest.json`.
 				{
 					"Heading": "Network",
 					"SettingMappings": {
-						"IP": "ServerIP",		//The key maps to the key in App.CommandLineVars, the value is what 				
+						"IP": "ServerIP",		//The key maps to the key in App.AppSettings, the value is what 				
 						"Port": "ServerPort"	//will be used as the setting name in the resulting ini file.
 					}
 				},

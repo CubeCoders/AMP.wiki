@@ -8,6 +8,8 @@ This method makes it easier to leverage the 'common' AMP base while adding your 
 
 Your dockerfile must be FROM the ampbase image. Existing images cannot be used unmodified.
 
+The following dockerfile expands upon the standard base image to add NodeJS, which would allow you to run applications that depend on it.
+
 ```
 FROM cubecoders/ampbase
 

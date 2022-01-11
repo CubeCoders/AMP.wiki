@@ -45,8 +45,8 @@ This unit is enabled automatically when you install AMP using GetAMP, but is not
 
 You can enable this service by running:
 
-    systemctl enable ampfirewall.timer
+    systemctl enable ampfirewall.service
 
 And disable it via:
 
-    systemctl stop ampfirewall.timer
+    systemctl stop ampfirewall.service

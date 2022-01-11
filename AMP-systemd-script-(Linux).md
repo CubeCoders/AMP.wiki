@@ -35,3 +35,18 @@ And disable it via:
 
     systemctl stop ampfirewall.timer
     systemctl disable ampfirewall.timer
+
+`ampfirewall.service`
+---
+
+This unit is used by AMP to automatically apply new firewall rules for your AMP instances during boot. **It runs `ampinstmgr --silent updatefirewall amp` as the `root` user**. It only considers instances owned by the `amp` system user.
+
+This unit is enabled automatically when you install AMP using GetAMP, but is not enabled by default when using the deb/rpm repository.
+
+You can enable this service by running:
+
+    systemctl enable ampfirewall.timer
+
+And disable it via:
+
+    systemctl stop ampfirewall.timer

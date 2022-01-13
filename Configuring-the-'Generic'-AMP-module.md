@@ -182,8 +182,8 @@ They consist of an array of setting objects. Below is a fictional example that c
 			"ParamFieldName": "sometoggle",
 			"InputType": "checkbox",
 			"EnumValues": {
-			  "1": "True",					// The values used here are always "True" and "False" - and the key maps to what should be
-			  "0": "False"					// used as the value in the settings. So this example would give 1 or 0 to the application.
+			  "False": "0",					// The keys used here are always "True" and "False" - and the value maps to what should be.
+			  "True": "1"					// used as the value in the settings. So this example would give 0 or 1 to the application.
 			},
 			"DefaultValue": "True"
 		}

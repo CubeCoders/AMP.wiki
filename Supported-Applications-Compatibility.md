@@ -52,6 +52,8 @@ ARM64 and AArch64 compatibility are [listed separately](AArch64-%5C-ARM64-Compat
 |Application|Windows|Linux|Notes|
 |:------|:-----|:-----|:-----|
 |Alien Swarm|✅|✅||
+|Alien Swarm: Reactive Drop|✅|✅||
+|Black Mesa|✅|✅||
 |Counter-Strike 1.6|✅|✅||
 |Counter-Strike Global Offensive|✅|✅||
 |Counter-Strike: Condition Zero|✅|✅||

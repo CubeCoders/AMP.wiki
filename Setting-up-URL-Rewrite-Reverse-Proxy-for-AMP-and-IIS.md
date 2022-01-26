@@ -20,28 +20,6 @@ after that paste in the following configuration in the website directory being i
 <configuration>
     <system.webServer>
         <rewrite>
-            <outboundRules>
-                <rule name="ReverseProxyOutboundRule1" preCondition="ResponseIsHtml1">
-                    <match filterByTags="None" pattern="href=(.*?)http://localhost:8080/(.*?)\s" />
-                    <action type="Rewrite" value="href={R:1}https://amp.example.com/{R:2}" />
-                </rule>
-                <rule name="ReverseProxyOutboundRule2" preCondition="ResponseIsHtml1">
-                    <match filterByTags="None" pattern="action=(.*?)http://localhost:8080/(.*?)\\" />
-                    <action type="Rewrite" value="action={R:1}https://amp.example.com/{R:2}\" />
-                </rule>
-                <rule name="RestoreAcceptEncoding" preCondition="NeedsRestoringAcceptEncoding">
-                    <match serverVariable="HTTP_ACCEPT_ENCODING" pattern="^(.*)" />
-                    <action type="Rewrite" value="{HTTP_X_ORIGINAL_ACCEPT_ENCODING}" />
-                </rule>
-                <preConditions>
-                    <preCondition name="ResponseIsHtml1">
-                        <add input="{RESPONSE_CONTENT_TYPE}" pattern="^text/(.+)" />
-                    </preCondition>
-                    <preCondition name="NeedsRestoringAcceptEncoding">
-                        <add input="{HTTP_X_ORIGINAL_ACCEPT_ENCODING}" pattern=".+" />
-                    </preCondition>
-                </preConditions>
-            </outboundRules>
             <rules>
                 <rule name="ReverseProxyInboundRule1" stopProcessing="true">
                     <match url="(.*)" />

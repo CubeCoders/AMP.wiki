@@ -47,6 +47,7 @@ AMP uses regular expressions to match incoming messages. All such expressions mu
 |RemoteAdminPort|When using RCON based Admin Methods, this is the port AMP will connect to the appplication on|
 |RemoteAdminPassword|Password used for RCON connections|
 |UseRandomAdminPassword|If set to true, a randomly generated admin password will be used each start, replacing the value in RandomAdminPassword - recommended for insecure protocols|
+|AdminLoginTransform|None/MD5 - Converts the RemoteAdminPassword to an MD5 hash. This is only used when the RCON method requires it.|
 |MaxUsers|The maximum number of users supported by the application|
 |AdminMethod|How AMP will interact with the application to provide a console. Must be one of the following:<br/><br/>• STDIO<br/>• SourceRCON<br/>• TelnetRCON<br/>• QuakeRCON<br/>• BattlEyeRCON<br/>• WebRCON<br/>• PinballWizard (Application is deaf, dumb and blind)|
 |UpdateSources|An array of Update Source objects to allow for applications that require multiple stages to perform an update. See 'Update Sources' below.|

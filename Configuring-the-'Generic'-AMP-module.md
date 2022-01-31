@@ -214,6 +214,7 @@ The `FieldName` field maps the setting to the matching key in the `App.AppSettin
 |checkbox|A toggle switch with a value mapped for False and True (off and on). Populated by "EnumValues". The left side matches the toggle, the right side is the value assigned. "DefaultValue" matches a value on the right.|
 |enum|A drop-down list that is populated by "EnumValues". The left side is the value assigned, the right side is displayed to the user. "DefaultValue" matches a value on the left.|
 |number|This input type allows numeric (positive and negative) values.|
+|password|This input type allows alphanumeric values. It's recommended to use "RandomPassword" when able. This may be needed for games that only allow certain characters or password lengths.|
 |RandomPassword|Provides two buttons: Generate Password and Clear Password. This creates a strong password that is displayed to the user once.|
 |text|The most common input type that allows alphanumeric values.|
 |HTML Input Types|Any HTML input type may be used (date, email, URL), but functionality may vary.|

@@ -209,6 +209,15 @@ They consist of an array of setting objects. Below is a fictional example that c
 
 The `FieldName` field maps the setting to the matching key in the `App.AppSettings` dictionary. If the key doesn't exist then it'll be created automatically using the value supplied as the `DefaultValue`.
 
+|InputType|Description|
+|-|-|
+|checkbox|A toggle switch with a value mapped for False and True (off and on). Populated by "EnumValues". The left side matches the toggle, the right side is the value assigned. "DefaultValue" matches a value on the right.|
+|enum|A drop-down list that is populated by "EnumValues". The left side is the value assigned, the right side is displayed to the user. "DefaultValue" matches a value on the left.|
+|number|This input type allows numeric (positive and negative) values.|
+|RandomPassword|Provides two buttons: Generate Password and Clear Password. This creates a strong password that is displayed to the user once.|
+|text|The most common input type that allows alphanumeric values.|
+|HTML Input Types|Any HTML input type may be used (date, email, URL), but functionality may vary.|
+
 # Meta Configuration Manifest
 
 Meta Manifests allow the generic module to produce configuration files in various formats for applications that don't accept command line arguments for configuration. At this time `ini` and kvp-style (`key=value`). If using AutoMap then nested JSON structures are supported.

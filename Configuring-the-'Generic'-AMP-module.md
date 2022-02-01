@@ -224,8 +224,8 @@ They consist of an array of setting objects. Below is a fictional example that c
 |Hidden|true/false - If true, the input is not visible to the user and not accessible through the API. Useful for mapping AMP variables to config files.|
 |Required|true/false - If true, the field must be supplied for the server to start.|
 |SkipIfEmpty|true/false - If true, and "IncludeInCommandLine" is true, the key/pair will not be included if the input has a blank value entered.|
-|placeholder|A greyed out value that will display as a hint for users. This value is not the same as a DefaultValue and is not applied.|
-|suffix|This is listed inside the input box on the right side. Should be used for measurements (ms/min/hr/etc).|
+|Placeholder|A greyed out value that will display as a hint for users. This value is not the same as a DefaultValue and is not applied.|
+|Suffix|This is listed inside the input box on the right side. Should be used for measurements (ms/min/hr/etc).|
 
 
 

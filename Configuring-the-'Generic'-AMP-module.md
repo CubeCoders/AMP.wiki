@@ -216,8 +216,9 @@ They consist of an array of setting objects. Below is a fictional example that c
 |FieldName|This maps the setting to the matching key in the `App.AppSettings` dictionary. If the key doesn't exist, then it'll be created automatically using the value supplied as the `DefaultValue`.|
 |Category|This determines what tab the setting will appear under in the left side menu. Settings are automatically grouped together based on their category.|
 |InputType|The type of input depends on what values need entered. See the table below for options.|
-|IncludeInCommandLine|true/false - If this is true then it'll be included automatically by {{$FormattedArgs}}.|
-|ParamFieldName|If this setting is included in the formatted command line flags, what the name of the field is.|
+|IncludeInCommandLine|true/false - If true, then it'll be included automatically by {{$FormattedArgs}}.|
+|IsFlagArgument|true/false - If true, for checkbox based settings, the checkbox being on will add the 'True' value as a flag without using the field name as a key.|
+|ParamFieldName|If this setting is included in the formatted command line flags, what the name of the field is. This links to the value in the config file defined in the metaconfig.json file. XPath (XML) and JPath (JSON) may be used for nested values.|
 |DefaultValue|The initial value set for the variable when the server is first created.|
 |EnumValues|Values to be applied for the "enum" and "checkbox" InputTypes.|
 |Hidden|true/false - If true, the input is not visible to the user and not accessible through the API. Useful for mapping AMP variables to config files.|

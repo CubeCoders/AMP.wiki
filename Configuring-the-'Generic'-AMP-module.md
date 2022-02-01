@@ -41,6 +41,7 @@ AMP uses regular expressions to match incoming messages. All such expressions mu
 |HasWriteableConsole|Whether or not the application can have its console written to via standard input. True or False|
 |HasReadableConsole|Whether or not the application can have its console read from via standard output. True or False|
 |ApplicationIPBinding|The IP Address that the application will be bound to|
+|ExternalIP|The External IP Address of the server|
 |ApplicationPort1|The first port that the application needs to use. AMP will reserve both TCP and UDP|
 |ApplicationPort2|The second port that the application needs to use. AMP will reserve both TCP and UDP|
 |ApplicationPort3|The third port that the application needs to use. AMP will reserve both TCP and UDP|

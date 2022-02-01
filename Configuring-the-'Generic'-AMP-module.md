@@ -154,25 +154,25 @@ They consist of an array of setting objects. Below is a fictional example that c
 		{
 			"DisplayName": "Plain text",
 			"Description": "This setting accepts arbritary text as a value.",
-			"FieldName": "SomeField", 		// This maps to 'SomeField' in App.AppSettings
+			"FieldName": "SomeField",
 			"InputType": "text",
-			"Category": "Setting Category", // Settings are automatically grouped together based on their category.
-			"IncludeInCommandLine": true,	// If this is true then it'll be included automatically by {{$FormattedArgs}}
-			"ParamFieldName": "somefield",	// If this setting is included in the formatted command line flags, what the name of the field is.
-			"Hidden": false,		// If this is true the input will not be displayed and set to read-only for API calls.
+			"Category": "Setting Category",
+			"IncludeInCommandLine": true,
+			"ParamFieldName": "somefield",
+			"Hidden": false,
 			"DefaultValue": "Some sensible default",
 		},
 		//Numeric field example:
 		{
 			"DisplayName": "Numeric",
 			"Description": "This setting only accepts numbers.",
-			"FieldName": "SomeField", 		// This maps to 'SomeField' in App.AppSettings
+			"FieldName": "SomeField",
 			"InputType": "number",
 			"Category": "Setting Category", 
 			"IncludeInCommandLine": true,	
 			"ParamFieldName": "somenumericfield",	
 			"Hidden": false,
-			"DefaultValue": "5" 			// The default value still needs to be a string even though the input type is a number.
+			"DefaultValue": "5"
 		}
 		//Checkbox example:
 		{
@@ -183,8 +183,8 @@ They consist of an array of setting objects. Below is a fictional example that c
 			"ParamFieldName": "sometoggle",
 			"InputType": "checkbox",
 			"EnumValues": {
-			  "False": "0",					// The keys used here are always "True" and "False" - and the value maps to what should be.
-			  "True": "1"					// used as the value in the settings. So this example would give 0 or 1 to the application.
+			  "False": "0",
+			  "True": "1"
 			},
 			"DefaultValue": "True"
 		}
@@ -198,8 +198,8 @@ They consist of an array of setting objects. Below is a fictional example that c
 			"IncludeInCommandLine": true,
 			"InputType": "enum",
 			"EnumValues": {
-			  "0": "Water",					// The key is what will be given to the application
-			  "10": "Cola",					// the value is the human-friendly displayed name.
+			  "0": "Water",
+			  "10": "Cola",
 			  "20": "Apple Juice",
 			  "999": "Other"
 			},
@@ -207,7 +207,26 @@ They consist of an array of setting objects. Below is a fictional example that c
 		},
 	]
 
-The `FieldName` field maps the setting to the matching key in the `App.AppSettings` dictionary. If the key doesn't exist then it'll be created automatically using the value supplied as the `DefaultValue`.
+
+
+|Settings Object|Description|
+|-|-|
+|DisplayName|The title displayed for the input.|
+|Description|Details of what the input is for.|
+|FieldName|This maps the setting to the matching key in the `App.AppSettings` dictionary. If the key doesn't exist, then it'll be created automatically using the value supplied as the `DefaultValue`.|
+|Category|This determines what tab the setting will appear under in the left side menu. Settings are automatically grouped together based on their category.|
+|InputType|The type of input depends on what values need entered. See the table below for options.|
+|IncludeInCommandLine|true/false - If this is true then it'll be included automatically by {{$FormattedArgs}}.|
+|ParamFieldName|If this setting is included in the formatted command line flags, what the name of the field is.|
+|DefaultValue|The initial value set for the variable when the server is first created.|
+|EnumValues|Values to be applied for the "enum" and "checkbox" InputTypes.|
+|Hidden|true/false - If true, the input is not visible to the user and not accessible through the API. Useful for mapping AMP variables to config files.|
+|Required|true/false - If true, the field must be supplied for the server to start.|
+|SkipIfEmpty|true/false - If true, and "IncludeInCommandLine" is true, the key/pair will not be included if the input has a blank value entered.|
+|placeholder|A greyed out value that will display as a hint for users. This value is not the same as a DefaultValue and is not applied.|
+|suffix|This is listed inside the input box on the right side. Should be used for measurements (ms/min/hr/etc).|
+
+
 
 |InputType|Description|
 |-|-|

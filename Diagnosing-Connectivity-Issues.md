@@ -1,44 +1,37 @@
 If you've set up a game server in AMP but are having issues connecting, there are a handful of things you should check.
 
-# What error are you getting?
+All of these instructions apply to both Windows and Linux
 
-When failing to connect, the two most common errors will be "Connection Refused", or "Connection Timed Out".
+# Is the application running?
 
-_Connection Refused_ means that the other party explicitly refused the connection, and commonly means the application you're trying to connect to isn't running. It does however usually mean that your firewall rules are indeed set up correctly for that port.
+First, check the Status tab for the specific game server instance - and make sure that you have the green light with the text "Application State: Running"
 
-_Connection Timed Out_ means that the other party simply didn't answer the request. There's no way to know exactly why, as a party that deliberately declines to answer is indistinguishable from say a completely turned off system.
+If it's not running, hit start to start the application and check that it remains running.
 
-# Is the server listening?
+If the application is running, continue to the next step.
 
-First thing to check is that the application you're trying to connect to is actually running, listening and accepting connections.
+# Is the application listening?
 
-You can run `ampinstmgr ports INSTANCENAME` on the command line to check if a given instance and the given application are currently listening and accepting connections.
+Next we need to check that the application is listening on the ports we're expecting it to.
 
-Alternatively, You can use the `netstat` utility to see which ports are currently listening on your system.
+Open up a command prompt on Windows or a SSH session for Linux servers. Linux users should switch over to the `amp` user by running `sudo su -l amp` first.
 
-### Linux
+Then run `ampinstmgr ports` - and give it the name of the instance you're wanting to check. If you don't know the name of the instance, press CTRL+C to stop and run `ampinstmgr table` to see a list of instances and their names.
 
-    netstat -lntu
+If the application is listening (it has a tick at the end of each port) - go to the next section. If not, ask the community for assistance.
 
-### Windows
+# Are the firewall rules correct?
 
-    netstat -an | find "LISTENING"
-    netstat -anp UDP
+Open up a command prompt on Windows or a *root* SSH session on Linux and run `ampinstmgr dumpfirewall` and check that it lists a firewall rule for each port the application needs. If they're missing - first try simply waiting a few minutes for the sync to complete. Otherwise you can run `ampinstmgr updatefirewall` to sync it immediately.
 
-Ensure that the port you're expecting the game server to be using is shown by the netstat output. If it's not then it's not listening or has failed to start, and you should consult its log file for more information on why.
+If no rules are showing up at all, you should ask the community for assistance.
 
-# Firewall rules
+# Port Forwarding (Home hosting only)
 
-Most systems by default ship with their firewall configured to not allow incoming connections. If you're on a Home network, then a good test is to try connecting to the server from another computer on the same network.
+If you're hosting at home - an excellent step to check where the problem lies is to try and connect to the game server using another device on the same network using your internal IP. If that works, then the game server, firewall and AMP are functioning correctly.
 
-If another computer on the same network cannot connect after you've verified that the server is listening, then the issue likely lies with the firewall rules on the server.
+In which case, the problem lies with your port forwarding rules on your router. Check that:
 
-On Windows systems you should use the "Windows Defender Firewall with Advanced Security" control panel and add an exception for the specific port number. Don't add rules based on the executable.
-
-For Linux you may need to consult your distributions documentation for the specific command required to allow a port. Generally speaking it'll be via either `ufw`, `firewalld`, `firewall-cmd` or `iptables` (root access required)
-
-# Port Forwarding (Home users only)
-
-It is good practice to configure your network so that any computers running servers are given a static IP address. This means that any port forwarding rules you set up won't suddenly stop working if the servers internal IP address changes.
-
-Some home ISPs also block certain ports. It's not uncommon for HTTP traffic over ports 80 and 8080 to be blocked, or to not be forwarded correctly if the routers web admin uses the same port.
+* All of the ports your game requires have been forwarded
+* That the correct ports *types* have been forwarded, paying attention to TCP/UDP/Both as per `ampinstmgr ports`
+* That the ports are forwarded to the correct IP address (Your internal IP may change from time to time)

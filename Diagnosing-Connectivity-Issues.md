@@ -26,6 +26,10 @@ Open up a command prompt on Windows or a *root* SSH session on Linux and run `am
 
 If no rules are showing up at all, you should ask the community for assistance.
 
+## Linux Users - UFW
+
+If in the output it says "Using UFW Firewall" - run `ufw status` - if it says that it's inactive then this is the source of your problem. AMP is trying to use the UFW firewall but it's not active. UFW either needs enabling, or removing.
+
 # Port Forwarding (Home hosting only)
 
 If you're hosting at home - an excellent step to check where the problem lies is to try and connect to the game server using another device on the same network using your internal IP. If that works, then the game server, firewall and AMP are functioning correctly.

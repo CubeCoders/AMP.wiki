@@ -206,19 +206,19 @@ They consist of an array of setting objects. Below is a fictional example that c
 			},
 			"DefaultValue": "10"
 		},
-                //Flag argument example
-                {
-                        "DisplayName": "Flagarg",
-                        "Category": "Flagargs",
-                        "Description": "Sets a flag",
-                        "Keywords": "",
-                        "FieldName": "flag",
-                        "InputType": "checkbox",
-                        "IsFlagArgument": true,
-                        "ParamFieldName": "flag",
-                        "IncludeInCommandLine": true,
-                        "DefaultValue": "-flag"
-                },
+		//Flag argument example
+		{
+			"DisplayName": "Flagarg",
+			"Category": "Flagargs",
+			"Description": "Sets a flag",
+			"Keywords": "",
+			"FieldName": "flag",
+			"InputType": "checkbox",
+			"IsFlagArgument": true,
+			"ParamFieldName": "flag",
+			"IncludeInCommandLine": true,
+			"DefaultValue": "-flag"
+		},
 	]
 
 

@@ -206,6 +206,19 @@ They consist of an array of setting objects. Below is a fictional example that c
 			},
 			"DefaultValue": "10"
 		},
+                //Flag argument example
+                {
+                        "DisplayName": "Flagarg",
+                        "Category": "Flagargs",
+                        "Description": "Sets a flag",
+                        "Keywords": "",
+                        "FieldName": "flag",
+                        "InputType": "checkbox",
+                        "IsFlagArgument": true,
+                        "ParamFieldName": "flag",
+                        "IncludeInCommandLine": true,
+                        "DefaultValue": "-flag"
+                },
 	]
 
 
@@ -218,7 +231,7 @@ They consist of an array of setting objects. Below is a fictional example that c
 |Category|This determines what tab the setting will appear under in the left side menu. Settings are automatically grouped together based on their category.|
 |InputType|The type of input depends on what values need entered. See the table below for options.|
 |IncludeInCommandLine|true/false - If true, then it'll be included automatically by {{$FormattedArgs}}.|
-|IsFlagArgument|true/false - If true, for checkbox based settings, the checkbox being on will add the 'True' value as a flag without using the field name as a key.|
+|IsFlagArgument|true/false - If true, for checkbox based settings, the checkbox being on will add the DefaultValue into {{$FormattedArgs}} as-is |
 |ParamFieldName|If this setting is included in the formatted command line flags, what the name of the field is. This links to the value in the config file defined in the metaconfig.json file. XPath (XML) and JPath (JSON) may be used for nested values.|
 |DefaultValue|The initial value set for the variable when the server is first created.|
 |EnumValues|Values to be applied for the "enum" and "checkbox" InputTypes.|

@@ -31,19 +31,23 @@ ARM64 and AArch64 compatibility are [listed separately](AArch64-%5C-ARM64-Compat
 
 |Application|Windows|Linux|Notes|
 |:------|:-----|:-----|:-----|
-|Avorion|❌|✅|Community contributed configuration|
 |Astroneer|✅|❌|Community contributed configuration|
+|Avorion|❌|✅|Community contributed configuration|
 |Broke Protokol|❌|✅|Community contributed configuration|
 |Craftopia|✅|✅|Community contributed configuration|
 |Don't Starve Together|✅|✅|Community contributed configuration|
+|Insurgency Sandstorm|✅|✅|Community contributed configuration|
 |Kaboom!|❌|✅|AMP Exclusive|
 |Last Oasis|✅|✅|Additional account required via https://myrealm.lastoasis.gg/|
+|Pavlov VR|❌|✅|Community contributed configuration|
 |Project Zomboid|✅|✅|Community contributed configuration|
 |Risk of Rain 2|✅|❌|Community contributed configuration|
 |Satisfactory|✅|✅||
 |Squad|✅|✅|Community contributed configuration|
 |Starmade|✅|✅|Community contributed configuration|
+|Stationeers|✅|✅|Community contributed configuration|
 |Sven Co-op|✅|✅|Community contributed configuration|
+|Unturned|✅|✅|Community contributed configuration|
 |Valheim|✅|✅||
 |Valheim Plus|✅|✅||
 

@@ -1,6 +1,6 @@
 # Updating your AMP instances
 
-*These instructions apply to both Windows and Linux!*
+## Windows and Linux
 
 Shared-mode instances on Linux do not need upgrading separately, they update automatically with updates to the instance manager.
 
@@ -12,18 +12,9 @@ You can run the following command line (on both platforms) to bulk-upgrade all o
 
     ampinstmgr upgradeall
 
-Then run `ampinstmgr startboot` to restart all boot-time instances, or `ampinstmgr startall` to restart all instances.
-
-If you only want to upgrade a single instance, you can run:
-
-    ampinstmgr upgrade INSTANCE
-
-Then, if you want to restart that instance, run `ampinstmgr start INSTANCE`.
-
 Sometimes you may wish to only update ADS, and then use the web interface to upgrade instances via the right-click context menu:
 
     ampinstmgr upgrade ADS
-    ampinstmgr start ADS
 
 **On Windows, it may be necessary to reboot the system after updating AMP.**
 

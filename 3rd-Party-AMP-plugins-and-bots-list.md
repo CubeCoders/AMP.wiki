@@ -1,4 +1,4 @@
-**Note: These not plugins are not reviewed or endorsed by CubeCoders. We cannot make any claim as to their quality, safety or security. Users should use them solely at their own risk. CubeCoders are not responsible for any damage caused to your system(s) as a result of using these packages.**
+**Note: These plugins are not reviewed or endorsed by CubeCoders. We cannot make any claim as to their quality, safety or security. Users should use them solely at their own risk. CubeCoders are not responsible for any damage caused to your system(s) as a result of using these packages.**
 
 |Name|Description|Link|
 |---|---|---|

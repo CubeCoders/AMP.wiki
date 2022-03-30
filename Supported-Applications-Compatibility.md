@@ -36,9 +36,12 @@ ARM64 and AArch64 compatibility are [listed separately](AArch64-%5C-ARM64-Compat
 |Broke Protokol|❌|✅|Community contributed configuration|
 |Craftopia|✅|✅|Community contributed configuration|
 |Don't Starve Together|✅|✅|Community contributed configuration|
+|Eco|✅|✅|Community contributed configuration|
 |Insurgency Sandstorm|✅|✅|Community contributed configuration|
 |Kaboom!|❌|✅|AMP Exclusive|
+|Killing Floor 2|✅|✅|Community contributed configuration|
 |Last Oasis|✅|✅|Additional account required via https://myrealm.lastoasis.gg/|
+|Mordhau|✅|✅|Community contributed configuration|
 |Pavlov VR|❌|✅|Community contributed configuration|
 |Project Zomboid|✅|✅|Community contributed configuration|
 |Risk of Rain 2|✅|❌|Community contributed configuration|
@@ -47,9 +50,11 @@ ARM64 and AArch64 compatibility are [listed separately](AArch64-%5C-ARM64-Compat
 |Starmade|✅|✅|Community contributed configuration|
 |Stationeers|✅|✅|Community contributed configuration|
 |Sven Co-op|✅|✅|Community contributed configuration|
+|The Isle (Legacy)|✅|❌|Community contributed configuration|
 |Unturned|✅|✅|Community contributed configuration|
 |Valheim|✅|✅||
 |Valheim Plus|✅|✅||
+|Wurm Unlimited|✅|✅|Community contributed configuration|
 
 # Applications running under the srcds module
 

@@ -9,3 +9,4 @@ As a general rule, applications that run via Java or Mono can be made to run on 
 |Minecraft - Java Edition|✅|Runs normally using standard Java packages|
 |Minecraft - Bedrock Edition|❌|Runs using AMP CPx emulation|
 |Factorio|❌|Runs using AMP CPx emulation|
+|Valheim|❌|Runs using AMP CPx emulation (CPx2 required)|

@@ -13,9 +13,8 @@ sudo chmod 775 /PATH/amp
 sudo su -l amp
 ampinstmgr -o
 ```
-3. Then do *either* of the following:
 
-*Option 1 - If you are using AMP v1.9.6.2 or later and want to move the entire datastore*
+3. Move existing data and symlink back to its original location
 ```
 mv /home/amp/.ampdata /PATH/amp/
 ln -s /PATH/amp/.ampdata /home/amp/.ampdata

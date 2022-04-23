@@ -22,21 +22,8 @@ ampinstmgr -o
 *Option 1 - If you are using AMP v1.9.6.2 or later and want to move the entire datastore*
 ```
 mv /home/amp/.ampdata /PATH/amp/
-ln -s /PATH/amp/.ampdata /home/amp/
+ln -s /PATH/amp/.ampdata /home/amp/.ampdata
 ```
-*Option 2 - If you are using AMP v1.9.6.0 or earlier, or just want to move individual instances*
-
-For each instance that you want to relocate (referred to as 'INSTANCEXX' below):
-```
-mv /home/amp/.ampdata/instances/INSTANCEXX /PATH/amp/
-ln -s /PATH/amp/INSTANCEXX /home/amp/.ampdata/instances/
-```
-4. Then restart AMP (if you want to start all instances, not just boot-time instances, then use `ampinstmgr -a`):
-```
-ampinstmgr -b
-exit
-```
-Note that if an instance (rather than the entire datastore) is symlinked, and then later deleted through AMP, only the symlink is removed. The actual data directory to which it was symlinked will remain, and needs to be manually deleted.
 
 ## Windows
 

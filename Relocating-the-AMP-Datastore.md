@@ -2,10 +2,6 @@ If you need to relocate the AMP datastore, the best way to do this on both platf
 
 ## Linux
 
-**Starting with AMP v1.9.6.2, you have the option on Linux of symlinking the entire datastore, or instead individual instances.**
-
-**Before AMP v1.9.6.2, the only option was to symlink individual instances.**
-
 1. As root or sudoer, make a new directory (call it whatever you want) for the datastore or instance(s) in the new /PATH (eg in `/mnt` or `/srv`, or wherever you want the datastore or instance(s) to be moved to) - substitute the full path for '/PATH' in the commands below:
 ```
 sudo mkdir -p /PATH/amp

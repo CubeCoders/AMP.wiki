@@ -10,6 +10,7 @@ If "Honeypot" mode is turned on for SFTP, AMP will automatically ban IP addresse
 * pi
 * postgres
 * root
+* sshd
 * test
 * ubuntu
 * user

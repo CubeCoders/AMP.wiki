@@ -2,7 +2,9 @@ If you need to relocate the AMP datastore, the best way to do this on both platf
 
 ## Linux
 
-1. As root or sudoer, make a new directory (call it whatever you want) for the datastore or instance(s) in the new /PATH (eg in `/mnt` or `/srv`, or wherever you want the datastore or instance(s) to be moved to) - substitute the full path for '/PATH' in the commands below:
+1. As root or sudoer, make a new directory (call it whatever you want) for the datastore or instance(s) in the new /PATH. This could be for example in `/mnt` or `/srv`, or wherever you want the datastore or instance(s) to be moved to. The `amp` user must have access to /PATH, although it does not need to be the owner - `755` permissions are sufficient.
+
+   In the commands below, substitute the full path for `/PATH`:
 ```
 sudo mkdir -p /PATH/amp
 sudo chown amp. /PATH/amp
@@ -14,7 +16,7 @@ sudo su -l amp
 ampinstmgr -o
 ```
 
-3. Move existing data and symlink back to its original location
+3. Still as the `amp` user, move the existing data and then symlink it back to its original location:
 ```
 mv /home/amp/.ampdata /PATH/amp/
 ln -s /PATH/amp/.ampdata /home/amp/.ampdata

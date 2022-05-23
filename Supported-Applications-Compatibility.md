@@ -35,6 +35,7 @@ ARM64 and AArch64 compatibility are [listed separately](AArch64-%5C-ARM64-Compat
 |Avorion|❌|✅|Community contributed configuration|
 |Broke Protokol|❌|✅|Community contributed configuration|
 |Craftopia|✅|✅|Community contributed configuration|
+|Conan Exiles|✅|❌|Community contributed configuration|
 |Don't Starve Together|✅|✅|Community contributed configuration|
 |Eco|✅|✅|Community contributed configuration|
 |Insurgency Sandstorm|✅|✅|Community contributed configuration|
@@ -52,6 +53,7 @@ ARM64 and AArch64 compatibility are [listed separately](AArch64-%5C-ARM64-Compat
 |Sven Co-op|✅|✅|Community contributed configuration|
 |The Isle (Legacy)|✅|❌|Community contributed configuration|
 |Unturned|✅|✅|Community contributed configuration|
+|V Rising|✅|❌|Community contributed configuration|
 |Valheim|✅|✅||
 |Valheim Plus|✅|✅||
 |Wurm Unlimited|✅|✅|Community contributed configuration|

@@ -35,7 +35,7 @@ ARM64 and AArch64 compatibility are [listed separately](AArch64-%5C-ARM64-Compat
 |Avorion|❌|✅|Community contributed configuration|
 |Broke Protokol|❌|✅|Community contributed configuration|
 |Craftopia|✅|✅|Community contributed configuration|
-|Conan Exiles|✅|❌|Community contributed configuration|
+|Conan Exiles|✅|✅|Community contributed configuration. Linux support via Proton.|
 |Don't Starve Together|✅|✅|Community contributed configuration|
 |Eco|✅|✅|Community contributed configuration|
 |Insurgency Sandstorm|✅|✅|Community contributed configuration|

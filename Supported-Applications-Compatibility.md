@@ -45,7 +45,7 @@ ARM64 and AArch64 compatibility are [listed separately](AArch64-%5C-ARM64-Compat
 |Mordhau|✅|✅|Community contributed configuration|
 |Pavlov VR|❌|✅|Community contributed configuration|
 |Project Zomboid|✅|✅|Community contributed configuration|
-|Risk of Rain 2|✅|❌|Community contributed configuration|
+|Risk of Rain 2|✅|✅|Community contributed configuration. Linux support via Proton.|
 |Satisfactory|✅|✅||
 |Squad|✅|✅|Community contributed configuration|
 |Starmade|✅|✅|Community contributed configuration|

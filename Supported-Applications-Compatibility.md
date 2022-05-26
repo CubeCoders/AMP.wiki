@@ -53,7 +53,7 @@ ARM64 and AArch64 compatibility are [listed separately](AArch64-%5C-ARM64-Compat
 |Sven Co-op|✅|✅|Community contributed configuration|
 |The Isle (Legacy)|✅|❌|Community contributed configuration|
 |Unturned|✅|✅|Community contributed configuration|
-|V Rising|✅|❌|Community contributed configuration|
+|V Rising|✅|✅|Community contributed configuration|
 |Valheim|✅|✅||
 |Valheim Plus|✅|✅||
 |Wurm Unlimited|✅|✅|Community contributed configuration|

@@ -3,7 +3,7 @@ In Enterprise mode, ADS will raise a callback at the supplied callback URL whene
 It is a JSON blob in a POST message with the following fields:
 
 |Field|Type|Description|
-|-|-|
+|-|-|-|
 |Action|string|Either 'Modify' or 'Create'|
 |Success|bool|Whether or not the modify or create action succeeded|
 |Secret|string|The same secret supplied as part of the original request|
@@ -14,7 +14,7 @@ It is a JSON blob in a POST message with the following fields:
 EndpointInfo:
 
 |Field|Type|Description|
-|-|-|
+|-|-|-|
 |DisplayName|string|The human-friendly name of the given endpoint|
 |Endpoint|string|The IP:Port of the endpoint|
 |Uri|string|If applicable, the endpoint in URI format. Used for games that can connect via steam://connect/...|

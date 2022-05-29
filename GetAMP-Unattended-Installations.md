@@ -28,7 +28,8 @@ The GetAMP script accepts a number of arguments to perform individual tasks with
 |installAMP|Installs `ampinstmgr`, requires that the repository has already been added|
 |installDocker|Installs Docker, enables the Docker service, and adds the `amp` user to the `docker` group|
 |installJava|Installs Adopt OpenJDK 8 and 11 onto the system|
-|installSrcdsDeps|Installs 32-bit dependencies and libraries for games based on the Source engine or that use SteamCMD|
+|installSrcdsDeps|Installs 32-bit dependencies and libraries for games based on the Source engine or that use SteamCMD|t
+|postSetupHTTPS|Installs and configures nginx and certbot for use with AMP|
 |showSystemInfo|Displays information about the system gathered by GetAMP|
 |update|Updates `ampinstmgr` to the latest version, and upgrades all AMP instances to the latest version|
 |updateSystem|Applies any pending system updates using the systems package manager|

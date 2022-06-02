@@ -1,1 +1,0 @@
-See: [AMP-Dependencies: Git](AMP-Dependencies---Git)

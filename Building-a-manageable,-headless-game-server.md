@@ -28,12 +28,12 @@ This document is a series of short bullet-point issues that game developers and 
  * Implementing a standard/common remote administration protocol is essential. Source RCON is well documented, and widely supported. Log output should be piped out to connected remote admin clients (in the case of Source RCON, you can send packets out with an ID of 0) Careful with line ending differences. Recommending accepting \n and ignoring any \r characters.
  * Log output should be in a consistent format regardless of the message so that it can be parsed reliably.
  * Server should log as a minimum:
- * * Once startup has completed, including information on listening sockets.
- * * When any user joins/leaves - including their name, account ID, and IP address.
- * * When any chat message is sent by a user.
- * * When any action is performed via remote admin.
+   * Once startup has completed, including information on listening sockets.
+   * When any user joins/leaves - including their name, account ID, and IP address.
+   * When any chat message is sent by a user.
+   * When any action is performed via remote admin.
  * Basic commands should be included for:
- * * Kicking/banning users by name/id/ip
- * * Chatting with users
- * * Displaying a prevalent 'banner' to all users.
- * * Stopping the server
+   * Kicking/banning users by name/id/ip
+   * Chatting with users
+   * Displaying a prevalent 'banner' to all users.
+   * Stopping the server

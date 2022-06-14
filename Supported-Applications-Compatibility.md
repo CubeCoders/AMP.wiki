@@ -34,10 +34,12 @@ ARM64 and AArch64 compatibility are [listed separately](AArch64-%5C-ARM64-Compat
 |Astroneer|✅|❌|Community contributed configuration|
 |Avorion|❌|✅|Community contributed configuration|
 |Broke Protokol|❌|✅|Community contributed configuration|
+|CoreKeeper|✅|✅|Community contributed configuration|
 |Craftopia|✅|✅|Community contributed configuration|
 |Conan Exiles|✅|✅|Community contributed configuration. Linux support via Proton.|
 |Don't Starve Together|✅|✅|Community contributed configuration|
 |Eco|✅|✅|Community contributed configuration|
+|HurtWorld|✅|✅|Community contributed configuration|
 |Insurgency Sandstorm|✅|✅|Community contributed configuration|
 |Kaboom!|❌|✅|AMP Exclusive|
 |Killing Floor 2|✅|✅|Community contributed configuration|
@@ -52,11 +54,13 @@ ARM64 and AArch64 compatibility are [listed separately](AArch64-%5C-ARM64-Compat
 |Stationeers|✅|✅|Community contributed configuration|
 |Sven Co-op|✅|✅|Community contributed configuration|
 |The Isle (Legacy)|✅|❌|Community contributed configuration|
+|The Isle (EVRIMA)|✅|✅|Community contributed configuration|
 |Unturned|✅|✅|Community contributed configuration|
 |V Rising|✅|✅|Community contributed configuration|
 |Valheim|✅|✅||
 |Valheim Plus|✅|✅||
 |Wurm Unlimited|✅|✅|Community contributed configuration|
+|Xonotic|✅|✅|Community contributed configuration|
 
 # Applications running under the srcds module
 

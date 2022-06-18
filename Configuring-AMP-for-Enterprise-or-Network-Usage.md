@@ -43,8 +43,6 @@ This will need doing on all of your controllers and targets.
 
 ## On each target/standalone server:
 
- * Configuration / Networking / Default Application IP Binding - Should be set to that machines external IP address.
- * Configuration / Networking / Default AMP IP Binding - If you want users to log into their instances directly without going via ADS you should set this to your machines external IP. The WHMCS module assumes that this is not available and will always give users their panel URL such that it goes via your controller.
  * Configuration / Networking / Use Host Networking for Containers - It is recommended that this is disabled if you're using Docker as customers would be able to start listening on unauthorised ports. When using the default networking mode AMP will only allow through those ports which are specifically assigned to that instance.
  * Configuration / New Instance Defaults / Default Settings - It is recommended you add the following key/value pairs:
 

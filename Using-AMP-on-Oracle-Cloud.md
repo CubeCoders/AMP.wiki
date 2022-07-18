@@ -13,7 +13,7 @@ Oracle Cloud Infrastructure offers a number of free instance types that are popu
     ```
   - If you see a rule like the below in the INPUT chain, then you need to fix the rules. It might be a different line number:
     ```
-    6. REJECT  All  -- anywhere   anywhere   reject-with icmp-host-prohibited
+    6 REJECT  All  -- anywhere   anywhere   reject-with icmp-host-prohibited
     ```
   - If you have a rule like the above, run the following as `root` (change 6 in the below to whatever line number you identified above):
     ```

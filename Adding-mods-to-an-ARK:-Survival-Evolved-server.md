@@ -2,7 +2,7 @@
 {
     "Tags": ["CommunityContributed", "ARK"],
     "ModuleSpecific": "ARK",
-    "Author": "Greenlan",
+    "Author": "Greelan",
 }
 -->
 

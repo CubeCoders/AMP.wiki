@@ -1,3 +1,5 @@
+### _This page was contributed by a member of the AMP community_
+
 Oracle Cloud Infrastructure offers a number of free instance types that are popular for running AMP. But the default Oracle Cloud setup can cause issues for getting AMP to work properly. This article helps resolve those issues.
 
 1. You must select Ubuntu (not minimal). **Do not use Oracle Linux.**
@@ -25,4 +27,4 @@ Oracle Cloud Infrastructure offers a number of free instance types that are popu
    ```
    iptables -A INPUT -p tcp -m tcp --dport 8080 -j ACCEPT && iptables-save > /etc/iptables/rules.v4
    ```
-6. As well as configuring the OS firewall, you also need to allow any required ports (such as 8080/TCP or 80/TCP and 443/TCP for AMP’s web interface, and 25565/TCP for a Minecraft server) on Oracle Cloud’s instance firewall. Instructions are [here](https://docs.oracle.com/en-us/iaas/Content/Network/Concepts/securitylists.htm).
+6. As well as configuring the OS firewall, you also need to allow any required ports (such as 8080/TCP or 80/TCP and 443/TCP for AMP’s web interface, and 25565/TCP for a Minecraft server) on Oracle Cloud’s instance firewall. Instructions are [here](https://docs.oracle.com/en-us/iaas/Content/Network/Concepts/securitylists.htm) - see in particular the section `Using the Console` near the bottom for step-by-step instructions for adding rules to an existing security list or creating a new security list.

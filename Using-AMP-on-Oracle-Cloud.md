@@ -11,7 +11,7 @@ Oracle Cloud Infrastructure offers a number of free instance types that are popu
 4. The default iptables rules on Oracle Cloud’s Ubuntu instances are set up badly, and will prevent most of AMP’s automatic firewall rules from working.
   - First, check that the rules are improperly configured. As `root` run:
     ```
-    iptables -L --line-numbers
+    iptables -L INPUT --line-numbers
     ```
   - If you see a rule like the below in the INPUT chain, then you need to fix the rules. It might be a different line number:
     ```

@@ -6,4 +6,4 @@ This will prompt you for your existing username and a new password. On controlle
 
 **Important** if you renamed your AMP instance use your custom name, `ADS01` is the default one.
 
-     ampinstmgr reset login myamazingname
+     ampinstmgr resetlogin myamazingname

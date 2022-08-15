@@ -16,4 +16,4 @@ Only features that are officially supported by the applications developers are i
 | Automatic HTTPS setup | ✅ Available on Linux via LetsEncrypt, configured automatically by setup script when given a domain. | ❌ Manual configuration required | ❌ Manual configuration required |
 | Mobile App | ✅ Progressive web app, offers to install when visiting panel on mobile devices (HTTPS required) | ❌ No mobile app | ❌ No mobile app |
 | Single-Sign-On Support | ✅ SSO provided via LDAP support. Provides group integration so users added to specific LDAP groups are automatically assigned AMP roles. | ❌ No SSO Support  | ❌ No SSO Support |
-| ARM64/AArch64 Support | ✅ Native AArch64/ARM64 builds available. Supported on Raspberry Pi, Neoverse-N1 and other ARM64 platforms. | ❌ No ARM support. |❌ No ARM support. |
+| ARM64/AArch64 Support | ✅ Native AArch64/ARM64 builds available. Supported on Raspberry Pi, Neoverse-N1 and other ARM64 platforms. | ❌ No ARM support. |✅ Native AArch64/ARM64 builds available. Supported on Raspberry Pi, Neoverse-N1 and other ARM64 platforms. |

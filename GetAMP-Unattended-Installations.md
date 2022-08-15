@@ -33,3 +33,4 @@ The GetAMP script accepts a number of arguments to perform individual tasks with
 |showSystemInfo|Displays information about the system gathered by GetAMP|
 |update|Updates `ampinstmgr` to the latest version, and upgrades all AMP instances to the latest version|
 |updateSystem|Applies any pending system updates using the systems package manager|
+|upgradeCPX|Upgrades an existing ARM system to CPx2|

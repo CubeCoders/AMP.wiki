@@ -10,3 +10,12 @@ As a general rule, applications that run via Java or Mono can be made to run on 
 |Minecraft - Bedrock Edition|❌|✅|Runs using AMP CPx emulation|
 |Factorio|❌|✅|Runs using AMP CPx emulation|
 |Valheim|❌|✅|Runs using AMP CPx emulation (CPx2 required)|
+
+
+
+
+*Note from a community member:*
+
+Factorio runs fine with Ubuntu 20.04 but I could not get it to work on Ubuntu 22.04 - it crashes due `segmentation faults`
+
+I tested it on a Pi and Oracle cloud (Aug 2022)

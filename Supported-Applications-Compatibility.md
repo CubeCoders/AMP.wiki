@@ -34,6 +34,7 @@ ARM64 and AArch64 compatibility are [listed separately](AArch64-%5C-ARM64-Compat
 |Astroneer|✅|❌|Community contributed configuration|
 |Avorion|❌|✅|Community contributed configuration|
 |Broke Protokol|❌|✅|Community contributed configuration|
+|Carrier Command 2|✅|✅|Community contributed configuration|
 |CoreKeeper|✅|✅|Community contributed configuration|
 |Craftopia|✅|✅|Community contributed configuration|
 |Conan Exiles|✅|✅|Community contributed configuration. Linux support via Proton.|
@@ -44,6 +45,7 @@ ARM64 and AArch64 compatibility are [listed separately](AArch64-%5C-ARM64-Compat
 |Kaboom!|❌|✅|AMP Exclusive|
 |Killing Floor 2|✅|✅|Community contributed configuration|
 |Last Oasis|✅|✅|Additional account required via https://myrealm.lastoasis.gg/|
+|Longvinter|✅|✅|Community contributed configuration|
 |Mordhau|✅|✅|Community contributed configuration|
 |Pavlov VR|❌|✅|Community contributed configuration|
 |Project Zomboid|✅|✅|Community contributed configuration|
@@ -59,6 +61,8 @@ ARM64 and AArch64 compatibility are [listed separately](AArch64-%5C-ARM64-Compat
 |V Rising|✅|✅|Community contributed configuration|
 |Valheim|✅|✅||
 |Valheim Plus|✅|✅||
+|Veloren|✅|✅|Community contributed configuration|
+|Wreckfest|✅|✅|Community contributed configuration|
 |Wurm Unlimited|✅|✅|Community contributed configuration|
 |Xonotic|✅|✅|Community contributed configuration|
 

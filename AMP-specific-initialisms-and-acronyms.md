@@ -6,6 +6,7 @@
 |APIGen|API Generator|An AMP tool that generates code for interacting with the AMP API from other applications|
 |FBP|File backup plugin|The AMP plugin that allows for creating/restoring/managing backups|
 |FM|File Manager|The AMP plugin that allows uploading/downloading files via the web interface|
+|FTS|First Time Setup|The wizard that users are presented the first time they configure AMP.|
 |IMP|Instance Manager Plugin|The AMP plugin that contains LIM/RIM and used by ADS/AIM|
 |KVP|Key-Value Pair|A configuration file format used by AMP. Uses the syntax of `Section.Key=Value`|
 |LIM|Local Instance Manager|An internal AMP component common to both ADS and AIM.|

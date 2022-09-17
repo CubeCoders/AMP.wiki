@@ -1,3 +1,6 @@
+# This topic has been moved to the Discourse KB - [How do I Configure AMP to Use Docker?](https://discourse.cubecoders.com/t/how-do-i-configure-amp-to-use-docker/1957)
+
+
 AMP allows you to deploy individual instances inside containers in order to isolate them from the host.
 
 Note that `ampinstmgr` and ADS based instances cannot be run inside containers, as they need the ability to create them.

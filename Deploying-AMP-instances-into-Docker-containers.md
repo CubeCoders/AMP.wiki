@@ -1,4 +1,4 @@
-# This topic has been moved to the Discourse KB - [How do I Configure AMP to Use Docker?](https://discourse.cubecoders.com/t/how-do-i-configure-amp-to-use-docker/1957)
+# _This topic has been moved to the Discourse KB - [How do I Configure AMP to Use Docker?](https://discourse.cubecoders.com/t/how-do-i-configure-amp-to-use-docker/1957)_
 
 
 AMP allows you to deploy individual instances inside containers in order to isolate them from the host.

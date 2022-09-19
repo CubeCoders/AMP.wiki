@@ -32,15 +32,15 @@ ARM64 and AArch64 compatibility are [listed separately](AArch64-%5C-ARM64-Compat
 |Application|Windows|Linux|Notes|
 |:------|:-----|:-----|:-----|
 |Astroneer|✅|❌|Community contributed configuration|
-|Avorion|❌|✅|Community contributed configuration|
-|Broke Protokol|❌|✅|Community contributed configuration|
+|Avorion|✅|✅|Community contributed configuration|
+|Broke Protocol|✅|✅|Community contributed configuration|
 |Carrier Command 2|✅|✅|Community contributed configuration|
 |CoreKeeper|✅|✅|Community contributed configuration|
 |Craftopia|✅|✅|Community contributed configuration|
-|Conan Exiles|✅|✅|Community contributed configuration. Linux support via Proton.|
+|Conan Exiles|✅|✅|Community contributed configuration|
 |Don't Starve Together|✅|✅|Community contributed configuration|
 |Eco|✅|✅|Community contributed configuration|
-|HurtWorld|✅|✅|Community contributed configuration|
+|Hurtworld|✅|✅|Community contributed configuration|
 |Insurgency Sandstorm|✅|✅|Community contributed configuration|
 |Kaboom!|❌|✅|AMP Exclusive|
 |Killing Floor 2|✅|✅|Community contributed configuration|
@@ -49,7 +49,7 @@ ARM64 and AArch64 compatibility are [listed separately](AArch64-%5C-ARM64-Compat
 |Mordhau|✅|✅|Community contributed configuration|
 |Pavlov VR|❌|✅|Community contributed configuration|
 |Project Zomboid|✅|✅|Community contributed configuration|
-|Risk of Rain 2|✅|✅|Community contributed configuration. Linux support via Proton.|
+|Risk of Rain 2|✅|✅|Community contributed configuration|
 |Satisfactory|✅|✅||
 |Squad|✅|✅|Community contributed configuration|
 |Starmade|✅|✅|Community contributed configuration|
@@ -62,6 +62,7 @@ ARM64 and AArch64 compatibility are [listed separately](AArch64-%5C-ARM64-Compat
 |Valheim|✅|✅||
 |Valheim Plus|✅|✅||
 |Veloren|✅|✅|Community contributed configuration|
+|Vintage Story|✅|✅|Community contributed configuration|
 |Wreckfest|✅|✅|Community contributed configuration|
 |Wurm Unlimited|✅|✅|Community contributed configuration|
 |Xonotic|✅|✅|Community contributed configuration|

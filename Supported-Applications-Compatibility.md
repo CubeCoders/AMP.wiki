@@ -35,11 +35,12 @@ ARM64 and AArch64 compatibility are [listed separately](AArch64-%5C-ARM64-Compat
 |Avorion|✅|✅|Community contributed configuration|
 |Broke Protocol|✅|✅|Community contributed configuration|
 |Carrier Command 2|✅|✅|Community contributed configuration|
-|CoreKeeper|✅|✅|Community contributed configuration|
+|Core Keeper|✅|✅|Community contributed configuration|
 |Craftopia|✅|✅|Community contributed configuration|
 |Conan Exiles|✅|✅|Community contributed configuration|
 |Don't Starve Together|✅|✅|Community contributed configuration|
 |Eco|✅|✅|Community contributed configuration|
+|Geyser|✅|✅|Community contributed configuration|
 |Hurtworld|✅|✅|Community contributed configuration|
 |Insurgency Sandstorm|✅|✅|Community contributed configuration|
 |Kaboom!|❌|✅|AMP Exclusive|

@@ -1,5 +1,9 @@
 AMP has a number of different release streams that are available at any given time. Generally speaking users should stay with the Mainline release stream unless they have a particular reason to use a different one.
 
+Long-Term-Support (LTS)
+---
+LTS builds are highly stable builds that receive extended testing and a much slower update interval. Using these builds requires that you own either a Patreon Supporter, Network Premium, Enterprise, Black or Platinum edition licence.
+
 Mainline
 ---
 These builds are the main releases that get shipped to all users by default, and are announced on the Forums/Discord/Twitter etc. They have both a version number and a codename (the same codename is used for multiple releases within a given feature set). These releases are tested before release and what most users should be using at any given time.

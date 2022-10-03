@@ -31,6 +31,7 @@ ARM64 and AArch64 compatibility are [listed separately](AArch64-%5C-ARM64-Compat
 
 |Application|Windows|Linux|Notes|
 |:------|:-----|:-----|:-----|
+|Assetto Corsa|✅|✅|Community contributed configuration|
 |Assetto Corsa Competizione|✅|✅|Community contributed configuration|
 Astroneer|✅|❌|Community contributed configuration|
 |Avorion|✅|✅|Community contributed configuration|

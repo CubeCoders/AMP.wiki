@@ -41,6 +41,7 @@ Astroneer|✅|❌|Community contributed configuration|
 |Core Keeper|✅|✅|Community contributed configuration|
 |Craftopia|✅|✅|Community contributed configuration|
 |Conan Exiles|✅|✅|Community contributed configuration|
+|Day of Dragons|✅|✅|Community contributed configuration|
 |Don't Starve Together|✅|✅|Community contributed configuration|
 |Eco|✅|✅|Community contributed configuration|
 |Geyser|✅|✅|Community contributed configuration|

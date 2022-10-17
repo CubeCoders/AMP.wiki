@@ -4,23 +4,56 @@ You can find existing configurations here: [Generic module templates](https://gi
 
 You'll need to edit `GenericModule.kvp` with a text editor such as Notepad++. The configuration is split into three sections: Application, Console and Meta
 
+***
+
 ## Online Configuration Generator
 
 We have supplied an [online configuration tool](https://config.getamp.sh/) to help you produce these configurations - Not all features of the Generic module are supported at this time, but it can handle many use cases and is a great starting point to then expand upon.
+
+***
+
+## Adding custom templates to Github
+
+Community Contributors can upload their templates to Github in order to use them within AMP, share directly, or create a pull request to merge into the official CubeCoders repo. The template will be included in a default AMP install if the pull request is accepted.
+
+1. Fork the [Generic module templates](https://github.com/CubeCoders/AMPTemplates) repo.
+2. Modify the `manifest.json` inside the repo. The following must be unique to your setup: `id`, `origin`, `url`, and `prefix`. This file must be reverted or excluded from a pull request if merging into the main CubeCoders repo.
+3. Using Github Desktop, or a similar tool, upload the new files/changes to your repository.
+
+***
+
+## Adding custom templates to AMP
+
+If the template creator has followed the steps above, you can add the files into your own AMP install.
+
+1. Grab the URL of the repository you are wanting to add. We'll use the experimental branch in this example: `https://github.com/CubeCoders/AMPTemplates/tree/experimental`
+2. In AMP, navigate to `Configuration -> Instance Deployment` and `Add` a `Configuration Repository`.
+3. Paste in the new repository in this format - user/repo:branch. This would be CubeCoders/AMPTemplates:experimental in the example above.
+4. Click the `Fetch` button.
+5. Refresh the browser.
+6. Any configs that are new will show up when adding a new instance with a prefix determined by the config's creator.
+
+***
 
 ## Using custom Docker images
 
 On Linux, if your application has a high number of extra dependencies that may be undesirable to install on the host system (such as NodeJS or extra databases/caching layers such as MongoDB or Redis) you can build your own Docker containers based on the standard base image and have AMP use that: See [Using custom Docker images with AMP and the generic module](Using-custom-Docker-images-with-AMP-and-the-generic-module).
 
+***
+
 ## Information about using SteamCMD to update
 
 The SteamCMD plugin will place the actual downloaded server data in a directory whose name is the app ID. This means you'll need to include this in your working directory and executable filenames.
+
+***
 
 ## Regular Expressions
 
 AMP uses regular expressions to match incoming messages. All such expressions must capture the entire string to be valid, so they must always start with a `^` and end with a `$`. AMP uses the Javascript Regex flavour and so supports (and in cases requires) the use of named capture groups. For example `^(?<username>.+?) has joined\.$` creates a capture group called `username` that contains any text from the start of the line up until the first space.
 
 [Regex101](https://regex101.com) is an excellent in-browser tool for writing and testing regular expressions.
+
+***
 
 ## Application
 
@@ -57,6 +90,8 @@ AMP uses regular expressions to match incoming messages. All such expressions mu
 |SteamForceLoginPrompt|true/false - If true, AMP will always try and prompt for a steam login without waiting to see if one is required.|
 |RapidStartup|true/false - If true, AMP will not show a progress indicator for startups or shutdowns. For applications that complete their startup sequence within a few seconds.|
 
+***
+
 ## Update Sources
 
 The update sources is a JSON object array defining a set of steps that AMP will perform when performing an update.
@@ -74,6 +109,8 @@ The update sources is a JSON object array defining a set of steps that AMP will 
 |UpdateSourceConditionValue|The value that the setting specified in UpdateSourceConditionSetting should have for this update stage to be applicable.|
 |UnzipUpdateSource|If the update source is FetchURL or CopyFilePath, AMP will unzip the target file after downloading/copying it|
 |OverwriteExistingFiles|If the update source is FetchURL or CopyFilePath, existing files will be overwritten if this is set to true|
+
+***
 
 ### Examples:
 
@@ -115,6 +152,8 @@ With the JSON pretty-printed, the data is as follows:
 ]
 ```
 
+***
+
 ## Console
 
 |Field|Description|
@@ -126,6 +165,8 @@ With the JSON pretty-printed, the data is as follows:
 |UserLeaveRegex||
 |UserChatRegex|Regex needs 'username' and 'message' capture groups.|
 |ThrowawayMessageRegex|If matched, lines matching this will simply be disposed of, and will not show up in the console or log.|
+
+***
 
 ## Meta
 
@@ -143,6 +184,8 @@ These settings don't affect the modules behaviour and are used purely for inform
 |MetaConfigManifest|If the module has an available meta config manifest, what the default filename is within ADSs store|
 |ConfigRoot|The name of the kvp file containing this data as it appears within ADSs store|
 |SpecificDockerImage|If using a custom docker image for this instance, the name of the image to use. Setting this automatically makes the instance depend on Docker and makes it only usable on Linux.|
+
+***
 
 # Configuration Manifest
 
@@ -253,6 +296,8 @@ They consist of an array of setting objects. Below is a fictional example that c
 |text|The most common input type that allows alphanumeric values.|
 |HTML Input Types|Any HTML input type may be used (date, email, URL), but functionality may vary.|
 
+***
+
 # Meta Configuration Manifest
 
 Meta Manifests allow the generic module to produce configuration files in various formats for applications that don't accept command line arguments for configuration. At this time `ini` and kvp-style (`key=value`). If using AutoMap then nested JSON structures are supported.
@@ -302,6 +347,8 @@ This data is stored in `metaconfig.json` alongside `configmanifest.json`.
 			]
 		}
 	]
+
+***
 
 # Using Proton to run Windows-only servers on Linux
 

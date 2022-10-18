@@ -2,5 +2,5 @@
 
 |Name|Description|Link|
 |---|---|---|
-|AMP Discord Bot|A basic Discord bot plugin for AMP that can be used to display the server status along with the ability to manage the server directly from Discord (start / stop / restart / kill / update).|https://github.com/winglessraven/AMP-Discord-Bot|
-|Gatekeeperv2|A encompassing Discord bot to bring AMP features to Discord such as Console and in-game Server Chat along with the ability to manage each instance via slash commands.|https://github.com/k8thekat/GatekeeperV2|
+|AMP Discord Bot|A basic Discord bot plugin for AMP that can be used to display the server status along with the ability to manage the server directly from Discord (start / stop / restart / kill / update). Instructions to install as a plugin available at the link. (Developer key required)|https://github.com/winglessraven/AMP-Discord-Bot|
+|Gatekeeperv2|An encompassing Discord bot to bring AMP features to Discord such as Console and in-game Server Chat along with the ability to manage each instance via slash commands. Available in a standard AMP install in the instance creation drop-down. (No developer key required)|https://github.com/k8thekat/GatekeeperV2|

@@ -1,9 +1,1 @@
-If you have lost/forgotten your AMP login details, you can reset them via the `ampinstmgr` command line tool.
-
-     ampinstmgr resetlogin ADS01
-
-This will prompt you for your existing username and a new password. On controller/target setups this needs to be done on the Controller.
-
-**Important** if you renamed your AMP instance use your custom name, `ADS01` is the default one.
-
-     ampinstmgr resetlogin myamazingname
+# _This topic has been moved to the Discourse KB - [How to reset your AMP login details](https://discourse.cubecoders.com/t/ive-installed-amp-for-the-first-time-on-linux-but-its-not-accepting-my-login-details/1817#applying-the-password-change-4)_

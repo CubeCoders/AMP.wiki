@@ -1,2 +1,1 @@
-# _This topic has been moved to the Discourse KB - [
-How do I connect to AMP via SFTP to move files around? ](https://discourse.cubecoders.com/t/how-do-i-connect-to-amp-via-sftp-to-move-files-around/1823)_
+# _This topic has been moved to the Discourse KB - [How do I connect to AMP via SFTP to move files around?](https://discourse.cubecoders.com/t/how-do-i-connect-to-amp-via-sftp-to-move-files-around/1823)_

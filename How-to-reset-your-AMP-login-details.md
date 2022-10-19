@@ -1,1 +1,1 @@
-# _This topic has been moved to the Discourse KB - [How to reset your AMP login details](https://discourse.cubecoders.com/t/ive-installed-amp-for-the-first-time-on-linux-but-its-not-accepting-my-login-details/1817#applying-the-password-change-4)_
+# _This topic has been moved to the Discourse KB - [How to reset your AMP login details](https://discourse.cubecoders.com/t/ive-installed-amp-for-the-first-time-on-linux-but-its-not-accepting-my-login-details/1817)_

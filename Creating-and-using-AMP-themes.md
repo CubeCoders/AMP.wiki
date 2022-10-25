@@ -10,8 +10,4 @@ If you wish to share your themes you're welcome to do so, the only rule is they 
 
 # Installing Theme Files
 
-Themes are located in the WebRoot/Themes directory of your ADS01 instance. On a Linux system for example this will be in `~/.ampdata/instances/ADS01/WebRoot/Themes/` where you'll find an (empty) default.css file.
-
-Place your new CSS files here and then restart your ADS instance. Once that's running you'll be able to access your new theme by its name under Configuration -> Branding -> Theme (or search for 'Theme' in the top-right search box).
-
-Changing your theme requires a refresh of the page to take effect. This theme will be applied to all users of your AMP installation. It will also apply to any instances that are managed by ADS as they share the same front-end.
+See: [Using AMP Themes](https://discourse.cubecoders.com/t/using-amp-themes/2288)_

@@ -10,4 +10,4 @@ If you wish to share your themes you're welcome to do so, the only rule is they 
 
 # Installing Theme Files
 
-See: [Using AMP Themes](https://discourse.cubecoders.com/t/using-amp-themes/2288)_
+See: [Using AMP Themes](https://discourse.cubecoders.com/t/using-amp-themes/2288)

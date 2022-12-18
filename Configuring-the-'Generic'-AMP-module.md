@@ -215,6 +215,8 @@ They consist of an array of setting objects. Below is a fictional example that c
 			"Category": "Setting Category", 
 			"IncludeInCommandLine": true,	
 			"ParamFieldName": "somenumericfield",	
+			"minValue": "0",
+			"maxValue": "100",
 			"Hidden": false,
 			"DefaultValue": "5"
 		}
@@ -273,6 +275,8 @@ They consist of an array of setting objects. Below is a fictional example that c
 |FieldName|This maps the setting to the matching key in the `App.AppSettings` dictionary. If the key doesn't exist, then it'll be created automatically using the value supplied as the `DefaultValue`.|
 |Category|This determines what tab the setting will appear under in the left side menu. Settings are automatically grouped together based on their category.|
 |InputType|The type of input depends on what values need entered. See the table below for options.|
+|minValue|The lowest value allowed for a `number` InputType. Must be a whole number between -2,147,483,648 to 2,147,483,647.|
+|maxValue|The highest value allowed for a `number` InputType. Must be a whole number between -2,147,483,648 to 2,147,483,647.|
 |IncludeInCommandLine|true/false - If true, then it'll be included automatically by {{$FormattedArgs}}.|
 |IsFlagArgument|true/false - If true, for checkbox based settings, the checkbox being on will add the DefaultValue into {{$FormattedArgs}} as-is |
 |ParamFieldName|If this setting is included in the formatted command line flags, what the name of the field is. This links to the value in the config file defined in the metaconfig.json file. XPath (XML) and JPath (JSON) may be used for nested values.|

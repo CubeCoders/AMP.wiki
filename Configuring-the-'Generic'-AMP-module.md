@@ -87,6 +87,7 @@ AMP uses regular expressions to match incoming messages. All such expressions mu
 |MaxUsers|The maximum number of users supported by the application|
 |AdminMethod|How AMP will interact with the application to provide a console. Must be one of the following:<br/><br/>• STDIO<br/>• SourceRCON<br/>• TelnetRCON<br/>• QuakeRCON<br/>• BattlEyeRCON<br/>• WebRCON<br/>• PinballWizard (Application is deaf, dumb and blind)|
 |UpdateSources|An array of Update Source objects to allow for applications that require multiple stages to perform an update. See 'Update Sources' below.|
+|SRCDSUDPLogger|true/false - For SRCDS games that are able to utilize the `+logaddress_add` parameter. AMP will automatically add the parameter. Disable 'HasReadableConsole' to avoid duplicated output.|
 |SteamUpdateAnonymousLogin|true/false - Whether or not the application can be downloaded anonymously when using SteamCMD|
 |SteamForceWindowsVersion|true/false - If true, AMP will explicitly try and download a Windows version of the application, regardless of what platform it is running on|
 |SteamForceLoginPrompt|true/false - If true, AMP will always try and prompt for a steam login without waiting to see if one is required.|

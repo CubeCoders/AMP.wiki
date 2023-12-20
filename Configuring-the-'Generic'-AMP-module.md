@@ -112,6 +112,7 @@ The update sources is a JSON object array defining a set of steps that AMP will 
 |UpdateSourceConditionValue|The value that the setting specified in UpdateSourceConditionSetting should have for this update stage to be applicable.|
 |UnzipUpdateSource|If the update source is FetchURL or CopyFilePath, AMP will unzip the target file after downloading/copying it|
 |OverwriteExistingFiles|If the update source is FetchURL or CopyFilePath, existing files will be overwritten if this is set to true|
+|HLDSModName|Used to specify the mod to download when using HLDS (app 90)|
 
 ***
 

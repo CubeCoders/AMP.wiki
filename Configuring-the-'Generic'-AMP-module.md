@@ -108,11 +108,11 @@ The update sources is a JSON object array defining a set of steps that AMP will 
 |UpdateSourceArgs|Executable arguments used when UpdateSource is set to Executable, or the Client App ID when the UpdateSource is SteamCMD|
 |UpdateSourceVersion|Additional version information for update sources. Acts as a release tag for GitHub. Used as the 'beta' tag if the UpdateSource is SteamCMD|
 |UpdateSourceTarget|For file downloads, where the downloaded file should be saved if it's not to be in the instances Root Directory|
+|UpdateSourceExtra|Used to specify the mod to download when using the SteamCMD UpdateSource and HLDS (app 90) as the UpdateSourceData|
 |UpdateSourceConditionSetting|Makes the update stage conditional on a particular setting. This is the FieldName of the setting as per the setting spec that you want to check|
 |UpdateSourceConditionValue|The value that the setting specified in UpdateSourceConditionSetting should have for this update stage to be applicable.|
 |UnzipUpdateSource|If the update source is FetchURL or CopyFilePath, AMP will unzip the target file after downloading/copying it|
 |OverwriteExistingFiles|If the update source is FetchURL or CopyFilePath, existing files will be overwritten if this is set to true|
-|HLDSModName|Used to specify the mod to download when using HLDS (app 90)|
 
 ***
 

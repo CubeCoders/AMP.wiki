@@ -91,6 +91,7 @@ AMP uses regular expressions to match incoming messages. All such expressions mu
 |SteamUpdateAnonymousLogin|true/false - Whether or not the application can be downloaded anonymously when using SteamCMD|
 |SteamForceWindowsVersion|true/false - If true, AMP will explicitly try and download a Windows version of the application, regardless of what platform it is running on|
 |SteamForceLoginPrompt|true/false - If true, AMP will always try and prompt for a steam login without waiting to see if one is required.|
+|SupportsIPv6|true/false - If true, AMP will allow the use of IPv6 addresses. If false, users receive an alert when attempting to start the app with an IPv6 address binding.
 |RapidStartup|true/false - If true, AMP will not show a progress indicator for startups or shutdowns. For applications that complete their startup sequence within a few seconds.|
 
 ***

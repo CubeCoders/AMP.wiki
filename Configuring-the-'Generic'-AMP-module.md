@@ -75,7 +75,10 @@ AMP uses regular expressions to match incoming messages. All such expressions mu
 |ExitString|The string to be sent the standard input or RCON to stop the application if the `ExitMethod` is set to `String`|
 |HasWriteableConsole|Whether or not the application can have its console written to via standard input. True or False|
 |HasReadableConsole|Whether or not the application can have its console read from via standard output. True or False|
+|IgnoreSTDOUTAfterRCON|After the app reaches a ready state and RCON is connected this will disable HasReadableConsole to remove duplicated output from console and RCON.|
 |ApplicationIPBinding|The IP Address that the application will be bound to|
+|ForceIPBinding|This requires the user to select an IP before startup on apps that need an IP to be set rather than 0.0.0.0 or 127.0.0.1.|
+|SupportsIPv6|Allows the app to be bound to an IPv6 address. Only IPv4 is able to be used by default.|
 |ExternalIP|The External IP Address of the server|
 |ApplicationPort1|The first port that the application needs to use. AMP will reserve both TCP and UDP|
 |ApplicationPort2|The second port that the application needs to use. AMP will reserve both TCP and UDP|
@@ -87,12 +90,13 @@ AMP uses regular expressions to match incoming messages. All such expressions mu
 |MaxUsers|The maximum number of users supported by the application|
 |AdminMethod|How AMP will interact with the application to provide a console. Must be one of the following:<br/><br/>• STDIO<br/>• SourceRCON<br/>• TelnetRCON<br/>• QuakeRCON<br/>• BattlEyeRCON<br/>• WebRCON<br/>• PinballWizard (Application is deaf, dumb and blind)|
 |UpdateSources|An array of Update Source objects to allow for applications that require multiple stages to perform an update. See 'Update Sources' below.|
-|SRCDSUDPLogger|true/false - For SRCDS games that are able to utilize the `+logaddress_add` parameter. AMP will automatically add the parameter. Disable 'HasReadableConsole' to avoid duplicated output.|
+|UDPLogger|true/false - For SRCDS/HLDS games that are able to utilize the `+logaddress_add` parameter. AMP will automatically add the parameter. Disable 'HasReadableConsole' to avoid duplicated output.|
 |SteamUpdateAnonymousLogin|true/false - Whether or not the application can be downloaded anonymously when using SteamCMD|
 |SteamForceWindowsVersion|true/false - If true, AMP will explicitly try and download a Windows version of the application, regardless of what platform it is running on|
 |SteamForceLoginPrompt|true/false - If true, AMP will always try and prompt for a steam login without waiting to see if one is required.|
 |SupportsIPv6|true/false - If true, AMP will allow the use of IPv6 addresses. If false, users receive an alert when attempting to start the app with an IPv6 address binding.
 |RapidStartup|true/false - If true, AMP will not show a progress indicator for startups or shutdowns. For applications that complete their startup sequence within a few seconds.|
+|MonitorChildProcessName|When using Wine, allows a second process to be monitored for CPU/Memory usage, as well as, for shutting down the server cleanly.|
 
 ***
 
@@ -189,6 +193,7 @@ These settings don't affect the modules behaviour and are used purely for inform
 |MetaConfigManifest|If the module has an available meta config manifest, what the default filename is within ADSs store|
 |ConfigRoot|The name of the kvp file containing this data as it appears within ADSs store|
 |SpecificDockerImage|If using a custom docker image for this instance, the name of the image to use. Setting this automatically makes the instance depend on Docker and makes it only usable on Linux.|
+|ExtraContainerPackages|A space delimited list of extra apps to install in the container on startup. `Meta.ExtraContainerPackages=app1 app2 app3`|
 
 ***
 
@@ -320,7 +325,9 @@ This data is stored in `metaconfig.json` alongside `configmanifest.json`.
 				//If AutoMap is enabled, it is required that the file alreaady exists for AMP to use as a template.
 				//AMP will then automatically map the field values based on the ParamFieldName. You can use 
 				//The JPath syntax (foo.bar.baz) to use if you need to access a nested structure.
-			"AutoMap": true
+			"AutoMap": true,
+			"Importable": true
+				//If AutoMap and Importable are enabled this will allow users to import settings from an existing config file into AMP. This setting is experimental and supports INI, KVP, JSON, and XML.
 		},
 		{
 			"ConfigFile": "ConfigFile.ini", //AMP automatically guesses the type of file based on the extension	

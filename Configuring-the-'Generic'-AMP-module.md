@@ -193,7 +193,7 @@ These settings don't affect the modules behaviour and are used purely for inform
 |MetaConfigManifest|If the module has an available meta config manifest, what the default filename is within ADSs store|
 |ConfigRoot|The name of the kvp file containing this data as it appears within ADSs store|
 |SpecificDockerImage|If using a custom docker image for this instance, the name of the image to use. Setting this automatically makes the instance depend on Docker and makes it only usable on Linux.|
-|ExtraContainerPackages|A space delimited list of extra apps to install in the container on startup. `Meta.ExtraContainerPackages=app1 app2 app3`|
+|ExtraContainerPackages|A JSON list of extra apps to install in the container on startup. `Meta.ExtraContainerPackages=["app1", "app2", "app3"]`|
 
 ***
 

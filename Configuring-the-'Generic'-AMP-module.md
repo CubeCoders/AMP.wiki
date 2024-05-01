@@ -118,6 +118,8 @@ The update sources is a JSON object array defining a set of steps that AMP will 
 |UpdateSourceConditionValue|The value that the setting specified in UpdateSourceConditionSetting should have for this update stage to be applicable.|
 |UnzipUpdateSource|If the update source is FetchURL or CopyFilePath, AMP will unzip the target file after downloading/copying it|
 |OverwriteExistingFiles|If the update source is FetchURL or CopyFilePath, existing files will be overwritten if this is set to true|
+|RunInBackground|If true, subsequent update tasks will not wait for this stage to complete before executing.|
+|SkipOnFailure|Whether the update tasks should stop if this stage fails. Useful for cleanup stages that aren't required for the server to function.|
 
 ***
 
@@ -185,6 +187,7 @@ These settings don't affect the modules behaviour and are used purely for inform
 |-|-|
 |DisplayName|The name of the configuration is it will appear in lists of modules.|
 |OS|Which OSs are supported, 1 for Windows, 2 for Linux, 3 for both.|
+|AppConfigId|A unique UUID for the app.|
 |Author|The name of the author/organisation that produced the configuration|
 |URL|A link to an address with further information about the configuration|
 |DisplayImageSource|Information on what AMP should use as the image for this application. Acceptable values are:<br/><br/>• steam:12345 (where 12345 is the app ID for the client from the Steam store)<br/>• url:http://example.com/image.png<br/>• none:|

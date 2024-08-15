@@ -127,15 +127,19 @@ The update sources is a JSON object array defining a set of steps that AMP will 
 
 A single-stage update step that downloads App ID 896660 from Steam:
 
-    App.UpdateSources=[{"UpdateStageName": "SteamCMD Download","UpdateSourcePlatform": "All", "UpdateSource": "SteamCMD", "UpdateSourceData": "896660"}]
+```ini
+App.UpdateSources=[{"UpdateStageName": "SteamCMD Download","UpdateSourcePlatform": "All", "UpdateSource": "SteamCMD", "UpdateSourceData": "896660"}]
+```
 
 A multi-stage update that downloads App ID 896660 from Steam, and then downloads an extra file from the latest GitHub release for a mod - fetching a different file for each platform (WindowsServer.zip or UnixServer.zip) which get extracted once downloaded.
 
-    App.UpdateSources=[{"UpdateStageName": "SteamCMD Download","UpdateSourcePlatform": "All", "UpdateSource": "SteamCMD", "UpdateSourceData": "896660"},{"UpdateStageName": "Fetch ValheimPlus from Github","UpdateSourcePlatform": "Windows", "UpdateSource": "GithubRelease", "UpdateSourceArgs": "valheimPlus/ValheimPlus", "UpdateSourceData": "WindowsServer.zip", "UnzipUpdateSource": true, "OverwriteExistingFiles": true},{"UpdateSourcePlatform": "Linux", "UpdateSource": "GithubRelease", "UpdateSourceArgs": "valheimPlus/ValheimPlus", "UpdateSourceData": "UnixServer.zip", "UnzipUpdateSource": true, "OverwriteExistingFiles": true}]
+```ini
+App.UpdateSources=[{"UpdateStageName": "SteamCMD Download","UpdateSourcePlatform": "All", "UpdateSource": "SteamCMD", "UpdateSourceData": "896660"},{"UpdateStageName": "Fetch ValheimPlus from Github","UpdateSourcePlatform": "Windows", "UpdateSource": "GithubRelease", "UpdateSourceArgs": "valheimPlus/ValheimPlus", "UpdateSourceData": "WindowsServer.zip", "UnzipUpdateSource": true, "OverwriteExistingFiles": true},{"UpdateSourcePlatform": "Linux", "UpdateSource": "GithubRelease", "UpdateSourceArgs": "valheimPlus/ValheimPlus", "UpdateSourceData": "UnixServer.zip", "UnzipUpdateSource": true, "OverwriteExistingFiles": true}]
+```
 
 With the JSON pretty-printed, the data is as follows:
 
-```
+```json
 [
   {
     "UpdateStageName": "SteamCMD Download",
@@ -206,6 +210,7 @@ Configuration manifests allows AMP to automatically generate an appropriate user
 
 They consist of an array of setting objects. Below is a fictional example that covers all of the supported setting types: (Note: Comments are not valid in JSON, and exist in this example purely to document. If you copy any of the samples below you should remove any comments.
 
+```json
 	[
 		//Plain text field example:
 		{
@@ -278,7 +283,7 @@ They consist of an array of setting objects. Below is a fictional example that c
 			"DefaultValue": "-flag"
 		},
 	]
-
+```
 
 
 |Settings Object|Description|
@@ -321,7 +326,7 @@ Meta Manifests allow the generic module to produce configuration files in variou
 
 This data is stored in `metaconfig.json` alongside `configmanifest.json`.
 
-
+```json
 	[
 		{
 			"ConfigFile": "ConfigFile.json",
@@ -366,6 +371,7 @@ This data is stored in `metaconfig.json` alongside `configmanifest.json`.
 			]
 		}
 	]
+```
 
 ***
 
@@ -379,25 +385,31 @@ This example assumes we're using Proton 6.3 which has a Steam App ID of **_15801
 
 Add a Linux-specific command line flag to invoke Proton with:
 
-    App.LinuxCommandLineArgs=run {{$ExecutableWin}}
-    App.ExecutableLinux=1580130/proton
+```ini
+App.LinuxCommandLineArgs=run {{$ExecutableWin}}
+App.ExecutableLinux=1580130/proton
+```
 
 Then add `{{$PlatformArgs}}` to the start of your main arguments:
 
-    App.CommandLineArgs={{$PlatformArgs}} .......
+```ini
+App.CommandLineArgs={{$PlatformArgs}} .......
+```
 
 We then adjust `App.EnvironmentVariables` to add the `STEAM_COMPAT_DATA_PATH` and  `STEAM_COMPAT_CLIENT_INSTALL_PATH` variables as follows:
 
-    App.EnvironmentVariables={"LD_LIBRARY_PATH": "./linux64:%LD_LIBRARY_PATH%", "SteamAppId": "{{$SteamAppID}}", "STEAM_COMPAT_DATA_PATH": "{{$FullRootDir}}1580130", "STEAM_COMPAT_CLIENT_INSTALL_PATH": "{{$FullRootDir}}1580130"}
+```ini
+App.EnvironmentVariables={"LD_LIBRARY_PATH": "./linux64:%LD_LIBRARY_PATH%", "SteamAppId": "{{$SteamAppID}}", "STEAM_COMPAT_DATA_PATH": "{{$FullRootDir}}1580130", "STEAM_COMPAT_CLIENT_INSTALL_PATH": "{{$FullRootDir}}1580130"}
+```
 
 ## Update Stages
 
 If the application is downloaded using SteamCMD, then you need to add the `"ForceDownloadPlatform": "Windows"` flag to the existing download stage to force SteamCMD to download the Windows Version. E.g.
-
-    {"UpdateStageName": "SteamCMD Download","UpdateSourcePlatform": "All", "UpdateSource": "SteamCMD", "UpdateSourceData": "728470", "ForceDownloadPlatform": "Windows"}
-
+```json
+{"UpdateStageName": "SteamCMD Download","UpdateSourcePlatform": "All", "UpdateSource": "SteamCMD", "UpdateSourceData": "728470", "ForceDownloadPlatform": "Windows"}
+```
 Then we need to add an additional platform-specific stage to download Proton using the same AppID as before:
-
-    {"UpdateStageName": "Proton Compatibility Layer", "UpdateSourcePlatform": "Linux", "UpdateSource": "SteamCMD", "UpdateSourceData":"1580130"}
-
+```json
+{"UpdateStageName": "Proton Compatibility Layer", "UpdateSourcePlatform": "Linux", "UpdateSource": "SteamCMD", "UpdateSourceData":"1580130"}
+```
 This should go at the end so the first update stage remains the actual game server itself.

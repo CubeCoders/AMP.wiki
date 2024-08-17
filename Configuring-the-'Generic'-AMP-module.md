@@ -166,6 +166,7 @@ With the JSON pretty-printed, the data is as follows:
   }
 ]
 ```
+A schema is available [here](https://github.com/Bluscream/AMPTemplates/raw/dev/schemas/updates.schema.json)
 
 ***
 
@@ -284,7 +285,7 @@ They consist of an array of setting objects. Below is a fictional example that c
 		},
 	]
 ```
-
+A schema is available [here](https://github.com/Bluscream/AMPTemplates/raw/dev/schemas/config.schema.json)
 
 |Settings Object|Description|
 |-|-|
@@ -372,6 +373,7 @@ This data is stored in `metaconfig.json` alongside `configmanifest.json`.
 		}
 	]
 ```
+A schema is available [here](https://github.com/Bluscream/AMPTemplates/raw/dev/schemas/metaconfig.schema.json)
 
 ***
 

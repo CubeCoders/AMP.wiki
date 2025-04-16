@@ -202,7 +202,7 @@ These settings don't affect the modules behaviour and are used purely for inform
 |ConfigRoot|The name of the kvp file containing this data as it appears within ADSs store|
 |SpecificDockerImage|If using a custom docker image for this instance, the name of the image to use. Setting this automatically makes the instance depend on Docker and makes it only usable on Linux.|
 |ExtraContainerPackages|A JSON list of extra apps to install in the container on startup. `Meta.ExtraContainerPackages=["app1", "app2", "app3"]`|
-|ContainerPolicy|Determines whether the application needs to run within Docker to work properly. This can be a requirement if there's no native application or it requires special pre-setup that can't be achieved without a special image. Supported values are: NoPreference, NotSupported, SupportedOnLinux, SupportedOnWindows, Supported, RecommendedOnLinux, RecommendedOnWindows, Recommended, RequiredOnLinux, RequiredOnWindows, Required|
+|ContainerPolicy|Determines whether the application needs to run within Docker to work properly. This can be a requirement if there's no native application or it requires special pre-setup that can't be achieved without a special image. Supported values: `NoPreference, NotSupported, SupportedOnLinux, SupportedOnWindows, Supported, RecommendedOnLinux, RecommendedOnWindows, Recommended, RequiredOnLinux, RequiredOnWindows, Required`|
 
 ***
 

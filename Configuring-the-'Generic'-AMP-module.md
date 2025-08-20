@@ -181,7 +181,10 @@ A schema is available [here](https://github.com/Bluscream/AMPTemplates/raw/dev/s
 |UserLeaveRegex||
 |UserChatRegex|Regex needs 'username' and 'message' capture groups.|
 |ThrowawayMessageRegex|If matched, lines matching this will simply be disposed of, and will not show up in the console or log.|
-
+|MetricsRegex|A regex that matches metrics data (FPS,TPS,etc) produced automatically by the server. The names of the metrics are automatically extracted by using the name of the regex capture group that matches each metric, as such the regex must have at least one capture group and all capture groups must be named.|
+|ServerInfoRegex|A regex used to capture additional information that may need to be presented to the user to connect to the server or provide other information. Like the Metrics regex, the name of the capture group is used to determine what to call the information (with underscores in the name being replaced by spaces)|
+|ConnectIPRegex|Used to capture the joining users IP address when it's not part of UserJoinRegex. It contains the "ip" capture group for the IP address, and optionally an "id" capture group to match the id or name of the user. If no id capture group is supplied, then it is assumed to belong to the most recently joined user.|
+|PreConnectRegex|Used in conjunction with ConnectIPRegex for situations where only partial user information is supplied during the connection process or when it spans over multiple lines. It takes a single 'id' capture group for use when ConnectIPRegex doesn't contain an "id" group to use later.|
 ***
 
 ## Meta

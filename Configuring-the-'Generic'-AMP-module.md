@@ -8,9 +8,11 @@ You'll need to edit `GenericModule.kvp` with a text editor such as Notepad++. Th
 
 ## Online Configuration Generator
 
-We have supplied an [online configuration tool](https://config.getamp.sh/)* to help you produce these configurations - Not all features of the Generic module are supported at this time, but it can handle many use cases and is a great starting point to then expand upon.
+We have supplied an [online configuration tool](https://config.getamp.sh/)* to help you produce these configurations.
 
 *There is a much more robust version of the [online configuration tool](https://iceofwraith.github.io/GenericConfigGen/) that is still in beta. This should provide much better results than the above even so. If you have any feedback, please contact IceOfWraith in the CubeCoders Discord.
+
+**The online configurator can be used as a starting point for making templates. However, it will not generally produce a fully functioning template. Templates produced using the generator can be deployed for personal use but will not be accepted into the CubeCoders repository.**
 
 ***
 

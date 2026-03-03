@@ -99,6 +99,9 @@ AMP uses regular expressions to match incoming messages. All such expressions mu
 |SupportsIPv6|true/false - If true, AMP will allow the use of IPv6 addresses. If false, users receive an alert when attempting to start the app with an IPv6 address binding.
 |RapidStartup|true/false - If true, AMP will not show a progress indicator for startups or shutdowns. For applications that complete their startup sequence within a few seconds.|
 |MonitorChildProcessName|Some applications start a second process that needs to be monitored for CPU/Memory usage and shutting down the application cleanly. You can use the `ps aux` command as the amp user to find the COMMAND which is what AMP will look for when starting the application. To ensure AMP is tracking the correct process, you would use a regex format. Starting with `^` and end with `$`. You may also use templated values (Things like `{{$Workingdir}} or {{$GamePort}}`)|
+|QuiesceCommand|If the application can be quiesced, the command that should be run to silence the application.|
+|DequiesceCommand|The command to resume normal operation.|
+|QuiesceSettleDelayMilliseconds|After quiescing the application, how long to wait for IO operations to settle before returning control to AMP.|
 
 ***
 

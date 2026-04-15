@@ -102,6 +102,9 @@ AMP uses regular expressions to match incoming messages. All such expressions mu
 |QuiesceCommand|If the application can be quiesced, the command that should be run to silence the application.|
 |DequiesceCommand|The command to resume normal operation.|
 |QuiesceSettleDelayMilliseconds|After quiescing the application, how long to wait for IO operations to settle before returning control to AMP.|
+|StoresSupported|A comma separated list of stores this game server can use. Options are: `CurseForge, Modrinth, PaperHangar, Spiget, SteamWorkshop`|
+|StoreSpecificSettings|An array of settings catered to individual stores. Currently only supports CurseForgeGameId. e.g. `{"CurseForgeGameId":"1234","OtherSetting","ABC"}`|
+|StoreDownloadLocations|An array of locations specific to each store. Store names must match StoresSupported. e.g. `{"CurseForge":"{{$FullBaseDir}}mods","SteamWorkshop":"{{$FullBaseDir}}workshop"}`|
 
 ***
 

@@ -37,6 +37,11 @@ If the template creator has followed the steps above, you can add the files into
 5. Refresh the browser.
 6. Any configs that are new will show up when adding a new instance with a prefix determined by the config's creator.
 
+
+If you are unable to use GitHub or would prefer to keep all changes local only, you can create a folder under `/__VDS__ADS01/Plugins/ADSModule/DeploymentTemplates` with the prefix `LOCAL` to manually apply any template changes.
+
+<img width="909" height="478" alt="image" src="https://github.com/user-attachments/assets/3f5adf5c-2fa8-48a0-8599-cb541ea9ffcf" />
+
 ***
 
 ## Using custom Docker images

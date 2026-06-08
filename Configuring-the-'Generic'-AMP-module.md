@@ -8,7 +8,7 @@ You'll need to edit `GenericModule.kvp` with a text editor such as Notepad++. Th
 
 ## Online Configuration Generator
 
-We have supplied an [online configuration tool](https://config.getamp.sh/)* to help you produce these configurations.
+We have supplied an [~~online configuration tool~~](https://config.getamp.sh/)* to help you produce these configurations.
 
 *There is a much more robust version of the [online configuration tool](https://iceofwraith.github.io/GenericConfigGen/) that is still in beta. This should provide much better results than the above even so. If you have any feedback, please contact IceOfWraith in the CubeCoders Discord.
 
@@ -38,7 +38,7 @@ If the template creator has followed the steps above, you can add the files into
 6. Any configs that are new will show up when adding a new instance with a prefix determined by the config's creator.
 
 
-If you are unable to use GitHub or would prefer to keep all changes local only, you can create a folder under `/__VDS__ADS01/Plugins/ADSModule/DeploymentTemplates` with the prefix `LOCAL` to manually apply any template changes.
+If you are unable to use GitHub or would prefer to keep all changes local only, you can create a folder under `/__VDS__ADS01/Plugins/ADSModule/DeploymentTemplates` with the prefix `LOCAL` and suffix `-main` to manually apply any template changes.
 
 <img width="909" height="478" alt="image" src="https://github.com/user-attachments/assets/3f5adf5c-2fa8-48a0-8599-cb541ea9ffcf" />
 

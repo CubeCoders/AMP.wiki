@@ -40,7 +40,7 @@ If the template creator has followed the steps above, you can add the files into
 
 If you are unable to use GitHub or would prefer to keep all changes local only, you can create a folder under `/__VDS__ADS01/Plugins/ADSModule/DeploymentTemplates` with the prefix `LOCAL` and suffix `-main` to manually apply any template changes.
 
-<img width="909" height="478" alt="image" src="https://github.com/user-attachments/assets/3f5adf5c-2fa8-48a0-8599-cb541ea9ffcf" />
+<img width="886" height="466" alt="image" src="https://github.com/user-attachments/assets/1f2e9f58-b4a0-4505-92d1-e64b947484a5" />
 
 ***
 

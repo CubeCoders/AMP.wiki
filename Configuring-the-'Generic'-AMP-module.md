@@ -32,7 +32,7 @@ If the template creator has followed the steps above, you can add the files into
 
 1. Grab the URL of the repository you are wanting to add. We'll use the experimental branch in this example: `https://github.com/CubeCoders/AMPTemplates/tree/experimental`
 2. In AMP, navigate to `Configuration -> Instance Deployment` and `Add` a `Configuration Repository`.
-3. Paste in the new repository in this format - user/repo:branch. This would be CubeCoders/AMPTemplates:experimental in the example above.
+3. Paste in the new repository in this format - user/repo:branch. This would be CubeCoders/AMPTemplates:experimental in the example above. If using a LOCAL folder match the format of the folder. If you named it `LOCAL-IceOfWraith-main` it'd be `LOCAL/IceOfWraith:main`.
 4. Click the `Fetch` button.
 5. Refresh the browser.
 6. Any configs that are new will show up when adding a new instance with a prefix determined by the config's creator.
